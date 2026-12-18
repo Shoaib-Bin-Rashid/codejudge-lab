@@ -1,10 +1,10 @@
-# Candidate Solution Reviews Index (60 Evaluated Candidates)
+# Candidate Solution Reviews Index (90 Evaluated Candidates)
 
-Complete audit ledger of all **60 candidate implementations** (`30 valid_alt` + `30 flawed_subtle`) evaluated across all 30 tasks in CodeJudge-Lab.
+Complete audit ledger of all **90 candidate implementations** (`45 valid_alt` + `45 flawed_subtle`) evaluated across all 45 tasks in CodeJudge-Lab.
 
-- **Total Candidate Solutions Reviewed:** `60`
-- **Valid Alternative Solutions Approved:** `30/30` (100% test pass rate — proving zero test overfitting)
-- **Subtle Flawed Solutions Rejected:** `30/30` (100% caught on targeted edge-case tests while passing baseline happy paths)
+- **Total Candidate Solutions Reviewed:** `90`
+- **Valid Alternative Solutions Approved:** `45/45` (100% test pass rate — proving zero test overfitting)
+- **Subtle Flawed Solutions Rejected:** `45/45` (100% caught on targeted edge-case tests while passing baseline happy paths)
 
 | # | Task ID | Lang | Candidate Variant | Test Outcome | Verdict | Error Code | Root-Cause Review Summary |
 | :---: | :--- | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -24,47 +24,77 @@ Complete audit ledger of all **60 candidate implementations** (`30 valid_alt` + 
 | 14 | `cpp_07_ini_config_parser` | `cpp` | `flawed_subtle` | FAIL (4P / 4F) | **REJECT** | `ERR-06` | Strips inline #/; comments inside double-quoted values; accepts unclosed quotes |
 | 15 | `cpp_08_bitmask_permission_arbiter` | `cpp` | `valid_alt` | PASS (7/7) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
 | 16 | `cpp_08_bitmask_permission_arbiter` | `cpp` | `flawed_subtle` | FAIL (5P / 2F) | **REJECT** | `ERR-07` | Sequential fold lets later ALLOW override DENY; has_all checks partial overlap |
-| 17 | `py_01_idempotent_tx_sync` | `python` | `valid_alt` | PASS (9/9) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 18 | `py_01_idempotent_tx_sync` | `python` | `flawed_subtle` | FAIL (7P / 2F) | **REJECT** | `ERR-01` | Content-heuristic dedup drops equal-amount purchases; misses tombstone tie rule |
-| 19 | `py_02_token_bucket_rate_limiter` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 20 | `py_02_token_bucket_rate_limiter` | `python` | `flawed_subtle` | FAIL (6P / 2F) | **REJECT** | `ERR-07` | Negative clock skew drains tokens; finite retry_after for impossible cost > capacity |
-| 21 | `py_03_interval_merger_acl` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 22 | `py_03_interval_merger_acl` | `python` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-02` | Adjacent port ranges unmerged; off-by-one left-boundary DENY leaks denied port |
-| 23 | `py_04_lru_ttl_cache` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 24 | `py_04_lru_ttl_cache` | `python` | `flawed_subtle` | FAIL (6P / 2F) | **REJECT** | `ERR-07` | Evicts live LRU before purging expired keys; peek() mutates recency |
-| 25 | `py_05_jwt_claim_validator` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 26 | `py_05_jwt_claim_validator` | `python` | `flawed_subtle` | FAIL (4P / 4F) | **REJECT** | `ERR-03` | Substring aud bypass; skips RFC 7515 crit; accepts Python bool as exp; case-sensitive none |
-| 27 | `py_06_semver_constraint_solver` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 28 | `py_06_semver_constraint_solver` | `python` | `flawed_subtle` | FAIL (4P / 4F) | **REJECT** | `ERR-06` | Lexicographic prerelease compare; broken ^0.x caret upper bound; missing prerelease opt-in guard |
-| 29 | `py_07_dag_task_scheduler` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 30 | `py_07_dag_task_scheduler` | `python` | `flawed_subtle` | FAIL (4P / 4F) | **REJECT** | `ERR-07` | FIFO queue breaks newly unblocked priority preemption; duplicate deps inflate indegree |
-| 31 | `py_08_csv_formula_sanitizer` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 32 | `py_08_csv_formula_sanitizer` | `python` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-03` | Leading whitespace bypasses formula guard; internal quotes not doubled per RFC 4180 |
-| 33 | `py_09_ledger_split_allocator` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 34 | `py_09_ledger_split_allocator` | `python` | `flawed_subtle` | FAIL (4P / 4F) | **REJECT** | `ERR-04` | Float round() breaks money conservation and loses 64-bit precision |
-| 35 | `py_10_log_anomaly_window` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 36 | `py_10_log_anomaly_window` | `python` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-02` | Assumes sorted input; window off-by-one width w+1; duplicate alert timestamps |
-| 37 | `py_11_config_deep_merge` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 38 | `py_11_config_deep_merge` | `python` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-06` | Shallow copy mutates caller config in place; __delete__: False triggers deletion |
-| 39 | `py_12_retry_backoff_budget` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 40 | `py_12_retry_backoff_budget` | `python` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-07` | 2.0**5000 OverflowError; sleeps up to timeout instead of fail-fast None; jitters Retry-After |
-| 41 | `py_13_path_traversal_sandbox` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 42 | `py_13_path_traversal_sandbox` | `python` | `flawed_subtle` | FAIL (4P / 4F) | **REJECT** | `ERR-03` | Sibling-prefix startswith bypass; normpath symlink escape; Windows backslash bypass |
-| 43 | `py_14_circuit_breaker_fsm` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 44 | `py_14_circuit_breaker_fsm` | `python` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-05` | Unlimited concurrent half-open probes; record_success fails to reset failure counter |
-| 45 | `py_15_diff_patch_applier` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 46 | `py_15_diff_patch_applier` | `python` | `flawed_subtle` | FAIL (4P / 4F) | **REJECT** | `ERR-06` | No multi-hunk offset tracking; mutates original on partial failure; skips context check |
-| 47 | `ts_01_lww_sync_engine` | `typescript` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 48 | `ts_01_lww_sync_engine` | `typescript` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-01` | Lexicographic ISO string compare breaks across timezone offsets; misses tombstone tie rule |
-| 49 | `ts_02_api_contract_guard` | `typescript` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 50 | `ts_02_api_contract_guard` | `typescript` | `flawed_subtle` | FAIL (3P / 5F) | **REJECT** | `ERR-07` | Accepts unknown mass-assignment keys, float/string amounts, and self-transfers |
-| 51 | `ts_03_async_request_coalescer` | `typescript` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 52 | `ts_03_async_request_coalescer` | `typescript` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-05` | Omits rejection cleanup, permanently poisoning key after one transient failure |
-| 53 | `ts_04_query_filter_compiler` | `typescript` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 54 | `ts_04_query_filter_compiler` | `typescript` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-03` | Walks prototype chain (__proto__/constructor/toString) without own-property guard |
-| 55 | `ts_05_checkout_state_machine` | `typescript` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 56 | `ts_05_checkout_state_machine` | `typescript` | `flawed_subtle` | FAIL (6P / 2F) | **REJECT** | `ERR-05` | Allows cumulative partial over-refund > capturedMinor and VOID after CAPTURED |
-| 57 | `ts_06_pagination_cursor_codec` | `typescript` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 58 | `ts_06_pagination_cursor_codec` | `typescript` | `flawed_subtle` | FAIL (4P / 4F) | **REJECT** | `ERR-07` | Raw Base64URL with zero HMAC integrity check and no sortKey binding |
-| 59 | `ts_07_multitenant_rbac_guard` | `typescript` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
-| 60 | `ts_07_multitenant_rbac_guard` | `typescript` | `flawed_subtle` | FAIL (4P / 4F) | **REJECT** | `ERR-03` | tenant_admin short-circuits before tenantId, suspended, and archived checks (BOLA/IDOR) |
+| 17 | `cpp_09_utf8_validator` | `cpp` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 18 | `cpp_09_utf8_validator` | `cpp` | `flawed_subtle` | FAIL (4P / 4F) | **REJECT** | `ERR-03` | Validates continuation bit masks only, accepting overlong '/', UTF-16 surrogates, and >U+10FFFF |
+| 19 | `cpp_10_interval_tree_overlap` | `cpp` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 20 | `cpp_10_interval_tree_overlap` | `cpp` | `flawed_subtle` | FAIL (6P / 2F) | **REJECT** | `ERR-02` | Sorts +1 before -1 on equal timestamps, falsely counting touching half-open intervals as overlap |
+| 21 | `cpp_11_base64url_codec` | `cpp` | `valid_alt` | PASS (9/9) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 22 | `cpp_11_base64url_codec` | `cpp` | `flawed_subtle` | FAIL (7P / 2F) | **REJECT** | `ERR-03` | Ignores non-zero trailing pad bits, enabling RFC 4648 Section 3.5 token malleability |
+| 23 | `cpp_12_slab_pool_allocator` | `cpp` | `valid_alt` | PASS (9/9) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 24 | `cpp_12_slab_pool_allocator` | `cpp` | `flawed_subtle` | FAIL (6P / 3F) | **REJECT** | `ERR-05` | Pushes deallocated slots without checking in-use state, causing double-free free-list corruption |
+| 25 | `cpp_13_varint_leb128_codec` | `cpp` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 26 | `cpp_13_varint_leb128_codec` | `cpp` | `flawed_subtle` | FAIL (6P / 2F) | **REJECT** | `ERR-04` | Shifts 10th byte without validating <= 0x01, silently truncating 64-bit overflow |
+| 27 | `py_01_idempotent_tx_sync` | `python` | `valid_alt` | PASS (9/9) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 28 | `py_01_idempotent_tx_sync` | `python` | `flawed_subtle` | FAIL (7P / 2F) | **REJECT** | `ERR-01` | Content-heuristic dedup drops equal-amount purchases; misses tombstone tie rule |
+| 29 | `py_02_token_bucket_rate_limiter` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 30 | `py_02_token_bucket_rate_limiter` | `python` | `flawed_subtle` | FAIL (6P / 2F) | **REJECT** | `ERR-07` | Negative clock skew drains tokens; finite retry_after for impossible cost > capacity |
+| 31 | `py_03_interval_merger_acl` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 32 | `py_03_interval_merger_acl` | `python` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-02` | Adjacent port ranges unmerged; off-by-one left-boundary DENY leaks denied port |
+| 33 | `py_04_lru_ttl_cache` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 34 | `py_04_lru_ttl_cache` | `python` | `flawed_subtle` | FAIL (6P / 2F) | **REJECT** | `ERR-07` | Evicts live LRU before purging expired keys; peek() mutates recency |
+| 35 | `py_05_jwt_claim_validator` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 36 | `py_05_jwt_claim_validator` | `python` | `flawed_subtle` | FAIL (4P / 4F) | **REJECT** | `ERR-03` | Substring aud bypass; skips RFC 7515 crit; accepts Python bool as exp; case-sensitive none |
+| 37 | `py_06_semver_constraint_solver` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 38 | `py_06_semver_constraint_solver` | `python` | `flawed_subtle` | FAIL (4P / 4F) | **REJECT** | `ERR-06` | Lexicographic prerelease compare; broken ^0.x caret upper bound; missing prerelease opt-in guard |
+| 39 | `py_07_dag_task_scheduler` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 40 | `py_07_dag_task_scheduler` | `python` | `flawed_subtle` | FAIL (4P / 4F) | **REJECT** | `ERR-07` | FIFO queue breaks newly unblocked priority preemption; duplicate deps inflate indegree |
+| 41 | `py_08_csv_formula_sanitizer` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 42 | `py_08_csv_formula_sanitizer` | `python` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-03` | Leading whitespace bypasses formula guard; internal quotes not doubled per RFC 4180 |
+| 43 | `py_09_ledger_split_allocator` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 44 | `py_09_ledger_split_allocator` | `python` | `flawed_subtle` | FAIL (4P / 4F) | **REJECT** | `ERR-04` | Float round() breaks money conservation and loses 64-bit precision |
+| 45 | `py_10_log_anomaly_window` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 46 | `py_10_log_anomaly_window` | `python` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-02` | Assumes sorted input; window off-by-one width w+1; duplicate alert timestamps |
+| 47 | `py_11_config_deep_merge` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 48 | `py_11_config_deep_merge` | `python` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-06` | Shallow copy mutates caller config in place; __delete__: False triggers deletion |
+| 49 | `py_12_retry_backoff_budget` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 50 | `py_12_retry_backoff_budget` | `python` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-07` | 2.0**5000 OverflowError; sleeps up to timeout instead of fail-fast None; jitters Retry-After |
+| 51 | `py_13_path_traversal_sandbox` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 52 | `py_13_path_traversal_sandbox` | `python` | `flawed_subtle` | FAIL (4P / 4F) | **REJECT** | `ERR-03` | Sibling-prefix startswith bypass; normpath symlink escape; Windows backslash bypass |
+| 53 | `py_14_circuit_breaker_fsm` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 54 | `py_14_circuit_breaker_fsm` | `python` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-05` | Unlimited concurrent half-open probes; record_success fails to reset failure counter |
+| 55 | `py_15_diff_patch_applier` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 56 | `py_15_diff_patch_applier` | `python` | `flawed_subtle` | FAIL (4P / 4F) | **REJECT** | `ERR-06` | No multi-hunk offset tracking; mutates original on partial failure; skips context check |
+| 57 | `py_16_merkle_tree_verifier` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 58 | `py_16_merkle_tree_verifier` | `python` | `flawed_subtle` | FAIL (6P / 2F) | **REJECT** | `ERR-03` | Omits 0x00/0x01 RFC 6962 domain separation, permitting internal-node second-preimage forgery |
+| 59 | `py_17_cron_next_trigger` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 60 | `py_17_cron_next_trigger` | `python` | `flawed_subtle` | FAIL (6P / 2F) | **REJECT** | `ERR-02` | Uses AND instead of Vixie DOM/DOW OR semantics; 366-day cap fails Feb 29 leap year |
+| 61 | `py_18_consistent_hash_ring` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 62 | `py_18_consistent_hash_ring` | `python` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-07` | get_nodes slices raw virtual slots without deduplicating physical host IDs |
+| 63 | `py_19_http_etag_preconditions` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 64 | `py_19_http_etag_preconditions` | `python` | `flawed_subtle` | FAIL (4P / 4F) | **REJECT** | `ERR-06` | Strips W/ in strong_match (weak ETag passes If-Match); returns 304 on PUT; breaks quoted commas |
+| 65 | `py_20_streaming_ndjson_framer` | `python` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 66 | `py_20_streaming_ndjson_framer` | `python` | `flawed_subtle` | FAIL (6P / 2F) | **REJECT** | `ERR-06` | Decodes TCP chunks per-chunk (crashes split UTF-8); checks max_line_bytes only after newline |
+| 67 | `ts_01_lww_sync_engine` | `typescript` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 68 | `ts_01_lww_sync_engine` | `typescript` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-01` | Lexicographic ISO string compare breaks across timezone offsets; misses tombstone tie rule |
+| 69 | `ts_02_api_contract_guard` | `typescript` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 70 | `ts_02_api_contract_guard` | `typescript` | `flawed_subtle` | FAIL (3P / 5F) | **REJECT** | `ERR-07` | Accepts unknown mass-assignment keys, float/string amounts, and self-transfers |
+| 71 | `ts_03_async_request_coalescer` | `typescript` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 72 | `ts_03_async_request_coalescer` | `typescript` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-05` | Omits rejection cleanup, permanently poisoning key after one transient failure |
+| 73 | `ts_04_query_filter_compiler` | `typescript` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 74 | `ts_04_query_filter_compiler` | `typescript` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-03` | Walks prototype chain (__proto__/constructor/toString) without own-property guard |
+| 75 | `ts_05_checkout_state_machine` | `typescript` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 76 | `ts_05_checkout_state_machine` | `typescript` | `flawed_subtle` | FAIL (6P / 2F) | **REJECT** | `ERR-05` | Allows cumulative partial over-refund > capturedMinor and VOID after CAPTURED |
+| 77 | `ts_06_pagination_cursor_codec` | `typescript` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 78 | `ts_06_pagination_cursor_codec` | `typescript` | `flawed_subtle` | FAIL (4P / 4F) | **REJECT** | `ERR-07` | Raw Base64URL with zero HMAC integrity check and no sortKey binding |
+| 79 | `ts_07_multitenant_rbac_guard` | `typescript` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 80 | `ts_07_multitenant_rbac_guard` | `typescript` | `flawed_subtle` | FAIL (4P / 4F) | **REJECT** | `ERR-03` | tenant_admin short-circuits before tenantId, suspended, and archived checks (BOLA/IDOR) |
+| 81 | `ts_08_webhook_signature_verifier` | `typescript` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 82 | `ts_08_webhook_signature_verifier` | `typescript` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-03` | Allows far-future timestamps, ignores multiple rotated v1 signatures, accepts float timestamps |
+| 83 | `ts_09_sliding_window_semaphore` | `typescript` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 84 | `ts_09_sliding_window_semaphore` | `typescript` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-05` | Non-idempotent release inflates permits on double-release; LIFO pop starves early waiters |
+| 85 | `ts_10_url_ssrf_guard` | `typescript` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 86 | `ts_10_url_ssrf_guard` | `typescript` | `flawed_subtle` | FAIL (4P / 4F) | **REJECT** | `ERR-03` | String prefix checks bypassed by IPv4-mapped IPv6 [::ffff:169.254.169.254], *.localhost, and creds |
+| 87 | `ts_11_json_patch_rfc6902` | `typescript` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 88 | `ts_11_json_patch_rfc6902` | `typescript` | `flawed_subtle` | FAIL (1P / 7F) | **REJECT** | `ERR-03` | Mutates doc in-place (breaks rollback), allows __proto__ pollution, wrong ~0/~1 unescape order |
+| 89 | `ts_12_event_bus_ordering` | `typescript` | `valid_alt` | PASS (8/8) | **APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |
+| 90 | `ts_12_event_bus_ordering` | `typescript` | `flawed_subtle` | FAIL (5P / 3F) | **REJECT** | `ERR-05` | Live-array splice skips next subscriber on self-unsubscribe; uncaught throw aborts remaining listeners |

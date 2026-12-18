@@ -1,17 +1,17 @@
 # CodeJudge-Lab — Verified Benchmark Execution Report
 
-- **Generated (UTC):** `2026-12-18 07:07:13 UTC`
-- **Total Original Tasks:** `30`
-- **Total Automated Tests (Reference Suite):** `246`
-- **Total Candidate + Reference Runs:** `90` (`90/90` discriminative invariants verified)
+- **Generated (UTC):** `2026-12-18 07:51:45 UTC`
+- **Total Original Tasks:** `45`
+- **Total Automated Tests (Reference Suite):** `368`
+- **Total Candidate + Reference Runs:** `135` (`135/135` discriminative invariants verified)
 
 ## Language Breakdown
 
 | Language | Tasks | Automated Tests | Verified Runs |
 | :--- | ---: | ---: | ---: |
-| `python` | 15 | 121 | 45/45 |
-| `cpp` | 8 | 69 | 24/24 |
-| `typescript` | 7 | 56 | 21/21 |
+| `python` | 20 | 161 | 60/60 |
+| `cpp` | 13 | 111 | 39/39 |
+| `typescript` | 12 | 96 | 36/36 |
 
 ## Per-Task Verification Matrix
 
@@ -25,6 +25,11 @@
 | `cpp_06_rate_window_counter` | `cpp` | PASS (8/8) | PASS (8/8) | CAUGHT (4 failed / 4 passed) | PASS |
 | `cpp_07_ini_config_parser` | `cpp` | PASS (8/8) | PASS (8/8) | CAUGHT (4 failed / 4 passed) | PASS |
 | `cpp_08_bitmask_permission_arbiter` | `cpp` | PASS (7/7) | PASS (7/7) | CAUGHT (2 failed / 5 passed) | PASS |
+| `cpp_09_utf8_validator` | `cpp` | PASS (8/8) | PASS (8/8) | CAUGHT (4 failed / 4 passed) | PASS |
+| `cpp_10_interval_tree_overlap` | `cpp` | PASS (8/8) | PASS (8/8) | CAUGHT (2 failed / 6 passed) | PASS |
+| `cpp_11_base64url_codec` | `cpp` | PASS (9/9) | PASS (9/9) | CAUGHT (2 failed / 7 passed) | PASS |
+| `cpp_12_slab_pool_allocator` | `cpp` | PASS (9/9) | PASS (9/9) | CAUGHT (3 failed / 6 passed) | PASS |
+| `cpp_13_varint_leb128_codec` | `cpp` | PASS (8/8) | PASS (8/8) | CAUGHT (2 failed / 6 passed) | PASS |
 | `py_01_idempotent_tx_sync` | `python` | PASS (9/9) | PASS (9/9) | CAUGHT (2 failed / 7 passed) | PASS |
 | `py_02_token_bucket_rate_limiter` | `python` | PASS (8/8) | PASS (8/8) | CAUGHT (2 failed / 6 passed) | PASS |
 | `py_03_interval_merger_acl` | `python` | PASS (8/8) | PASS (8/8) | CAUGHT (3 failed / 5 passed) | PASS |
@@ -40,6 +45,11 @@
 | `py_13_path_traversal_sandbox` | `python` | PASS (8/8) | PASS (8/8) | CAUGHT (4 failed / 4 passed) | PASS |
 | `py_14_circuit_breaker_fsm` | `python` | PASS (8/8) | PASS (8/8) | CAUGHT (3 failed / 5 passed) | PASS |
 | `py_15_diff_patch_applier` | `python` | PASS (8/8) | PASS (8/8) | CAUGHT (4 failed / 4 passed) | PASS |
+| `py_16_merkle_tree_verifier` | `python` | PASS (8/8) | PASS (8/8) | CAUGHT (2 failed / 6 passed) | PASS |
+| `py_17_cron_next_trigger` | `python` | PASS (8/8) | PASS (8/8) | CAUGHT (2 failed / 6 passed) | PASS |
+| `py_18_consistent_hash_ring` | `python` | PASS (8/8) | PASS (8/8) | CAUGHT (3 failed / 5 passed) | PASS |
+| `py_19_http_etag_preconditions` | `python` | PASS (8/8) | PASS (8/8) | CAUGHT (4 failed / 4 passed) | PASS |
+| `py_20_streaming_ndjson_framer` | `python` | PASS (8/8) | PASS (8/8) | CAUGHT (2 failed / 6 passed) | PASS |
 | `ts_01_lww_sync_engine` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (3 failed / 5 passed) | PASS |
 | `ts_02_api_contract_guard` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (5 failed / 3 passed) | PASS |
 | `ts_03_async_request_coalescer` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (3 failed / 5 passed) | PASS |
@@ -47,3 +57,8 @@
 | `ts_05_checkout_state_machine` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (2 failed / 6 passed) | PASS |
 | `ts_06_pagination_cursor_codec` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (4 failed / 4 passed) | PASS |
 | `ts_07_multitenant_rbac_guard` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (4 failed / 4 passed) | PASS |
+| `ts_08_webhook_signature_verifier` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (3 failed / 5 passed) | PASS |
+| `ts_09_sliding_window_semaphore` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (3 failed / 5 passed) | PASS |
+| `ts_10_url_ssrf_guard` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (4 failed / 4 passed) | PASS |
+| `ts_11_json_patch_rfc6902` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (7 failed / 1 passed) | PASS |
+| `ts_12_event_bus_ordering` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (3 failed / 5 passed) | PASS |

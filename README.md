@@ -11,7 +11,7 @@ Every task in CodeJudge-Lab pairs a realistic software engineering problem with:
 - A complete **problem specification** (`problem.md`) with explicit constraints and edge-case contracts
 - A verified **reference implementation** (`reference.*`)
 - A comprehensive **automated test suite** covering both happy paths and subtle edge cases
-- **Two candidate implementations** per task (`valid_alt.*` and `flawed_subtle.*`) — 60 evaluated candidate solutions total
+- **Two candidate implementations** per task (`valid_alt.*` and `flawed_subtle.*`) — 90 evaluated candidate solutions total
 - A structured **grading rubric** (`rubric.md`) with objective point allocation and fail-closed criteria
 - A written **failure analysis** (`failure_analysis.md`) explaining *why* the flawed candidate fails, how naive tests miss it, and how the benchmark suite catches it deterministically
 
@@ -21,10 +21,10 @@ Every task in CodeJudge-Lab pairs a realistic software engineering problem with:
 
 | Language | Tasks | Reference Sols | Candidate Sols | Automated Tests | Toolchain |
 | :--- | ---: | ---: | ---: | ---: | :--- |
-| **Python 3** | 15 | 15 | 30 (15 valid alt + 15 flawed) | 120+ (`pytest`) | Python 3.10+, `pytest` |
-| **C++17** | 8 | 8 | 16 (8 valid alt + 8 flawed) | 60+ (`clang++` / `g++`) | C++17 (`-O2 -Wall -Wextra`) |
-| **TypeScript** | 7 | 7 | 14 (7 valid alt + 7 flawed) | 56+ (`vitest`) | Node 20+, `tsc --strict`, `vitest` |
-| **Total** | **30** | **30** | **60** | **236+** | **90 Verified Runs** |
+| **Python 3** | 20 | 20 | 40 (20 valid alt + 20 flawed) | 161 (`pytest`) | Python 3.10+, `pytest` |
+| **C++17** | 13 | 13 | 26 (13 valid alt + 13 flawed) | 111 (`clang++` / `g++`) | C++17 (`-O2 -Wall -Wextra`) |
+| **TypeScript** | 12 | 12 | 24 (12 valid alt + 12 flawed) | 96 (`vitest`) | Node 20+, `tsc --strict`, `vitest` |
+| **Total** | **45** | **45** | **90** | **368** (+6 harness tests) | **135 Verified Runs** |
 
 ---
 
@@ -66,7 +66,7 @@ codejudge-lab/
 # 1. Install TypeScript runner dependencies
 npm ci
 
-# 2. Run all 30 tasks x 3 implementations (90 deterministic runs)
+# 2. Run all 45 tasks x 3 implementations (135 deterministic runs)
 python3 runner/evaluate.py --all --output results/summary.json --report BENCHMARK_REPORT.md
 ```
 
@@ -88,7 +88,7 @@ docker run --rm codejudge-lab
 
 ## Expected Verification Invariant
 
-Every run of `runner/evaluate.py` enforces a strict **discriminative validity check** on all 30 tasks:
+Every run of `runner/evaluate.py` enforces a strict **discriminative validity check** on all 45 tasks:
 1. **`reference` MUST PASS 100%** of automated tests.
 2. **`valid_alt` MUST PASS 100%** of automated tests (proving tests check behavior, not brittle implementation details).
 3. **`flawed_subtle` MUST FAIL** at least one targeted edge-case test (proving the suite catches real AI-style subtle defects).
@@ -98,8 +98,8 @@ If any task violates any of these three invariants, `runner/evaluate.py` exits w
 ---
 
 ## Documentation
-- [BENCHMARK_REPORT.md](BENCHMARK_REPORT.md) — Verified execution matrix across all 30 tasks and 90 runs
-- [CANDIDATE_REVIEWS_INDEX.md](CANDIDATE_REVIEWS_INDEX.md) — Complete audit ledger of all 60 candidate reviews (30 approved alternatives + 30 rejected subtle failures)
+- [BENCHMARK_REPORT.md](BENCHMARK_REPORT.md) — Verified execution matrix across all 45 tasks and 135 runs
+- [CANDIDATE_REVIEWS_INDEX.md](CANDIDATE_REVIEWS_INDEX.md) — Complete audit ledger of all 90 candidate reviews (45 approved alternatives + 45 rejected subtle failures)
 - [docs/benchmark-matrix.html](docs/benchmark-matrix.html) — Standalone interactive dark-mode benchmark dashboard
 - [docs/ERROR_TAXONOMY.md](docs/ERROR_TAXONOMY.md) — Taxonomy of subtle failure modes tested across Python, C++17, and TypeScript
 - [docs/PEER_REVIEW_PROTOCOL.md](docs/PEER_REVIEW_PROTOCOL.md) — Task authoring, rubric calibration, and inter-rater agreement checklist

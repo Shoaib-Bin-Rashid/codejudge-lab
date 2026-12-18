@@ -13,13 +13,13 @@ import evaluate  # noqa: E402
 import generate_dashboard  # noqa: E402
 
 
-def test_discover_all_30_tasks():
+def test_discover_all_45_tasks():
     tasks = evaluate.discover_tasks(None, None)
-    assert len(tasks) == 30
+    assert len(tasks) == 45
     by_lang = {"python": 0, "cpp": 0, "typescript": 0}
     for lang, _ in tasks:
         by_lang[lang] += 1
-    assert by_lang == {"python": 15, "cpp": 8, "typescript": 7}
+    assert by_lang == {"python": 20, "cpp": 13, "typescript": 12}
 
 
 def test_every_task_has_complete_artifacts():
@@ -42,23 +42,23 @@ def test_parse_pytest_counts_variants():
 
 def test_summary_json_invariants():
     summary = json.loads((ROOT / "results" / "summary.json").read_text(encoding="utf-8"))
-    assert summary["total_tasks"] == 30
-    assert summary["total_runs"] == 90
-    assert summary["invariants_passed"] == 90
-    assert summary["total_reference_tests"] >= 200
+    assert summary["total_tasks"] == 45
+    assert summary["total_runs"] == 135
+    assert summary["invariants_passed"] == 135
+    assert summary["total_reference_tests"] >= 350
 
 
 def test_dashboard_html_generation_contains_all_tasks():
     summary = json.loads((ROOT / "results" / "summary.json").read_text(encoding="utf-8"))
     rendered = generate_dashboard.build_html(summary)
     assert "<!DOCTYPE html>" in rendered
-    assert "py_01_idempotent_tx_sync" in rendered
-    assert "cpp_06_rate_window_counter" in rendered
-    assert "ts_07_multitenant_rbac_guard" in rendered
+    assert "py_20_streaming_ndjson_framer" in rendered
+    assert "cpp_13_varint_leb128_codec" in rendered
+    assert "ts_12_event_bus_ordering" in rendered
 
 
-def test_candidate_reviews_index_covers_60_candidates():
+def test_candidate_reviews_index_covers_90_candidates():
     text = (ROOT / "CANDIDATE_REVIEWS_INDEX.md").read_text(encoding="utf-8")
-    assert "| 60 |" in text
+    assert "| 90 |" in text
     assert "**APPROVE**" in text
     assert "**REJECT**" in text

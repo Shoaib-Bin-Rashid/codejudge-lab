@@ -46,6 +46,9 @@ def build_html(data: dict) -> str:
     inv_passed = data["invariants_passed"]
     total_runs = data["total_runs"]
     gen_utc = html.escape(data["generated_utc"])
+    py_n = sum(1 for t in tasks.values() if t["language"] == "python")
+    cpp_n = sum(1 for t in tasks.values() if t["language"] == "cpp")
+    ts_n = sum(1 for t in tasks.values() if t["language"] == "typescript")
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -99,9 +102,9 @@ def build_html(data: dict) -> str:
   </div>
   <div class="filters">
     <button class="active" onclick="filterLang('all', this)">All ({total_tasks})</button>
-    <button onclick="filterLang('python', this)">Python (15)</button>
-    <button onclick="filterLang('cpp', this)">C++17 (8)</button>
-    <button onclick="filterLang('typescript', this)">TypeScript (7)</button>
+    <button onclick="filterLang('python', this)">Python ({py_n})</button>
+    <button onclick="filterLang('cpp', this)">C++17 ({cpp_n})</button>
+    <button onclick="filterLang('typescript', this)">TypeScript ({ts_n})</button>
   </div>
   <div class="table-wrap">
     <table>

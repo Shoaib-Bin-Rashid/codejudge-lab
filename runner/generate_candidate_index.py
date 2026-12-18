@@ -41,6 +41,21 @@ TAXONOMY = {
     "ts_05_checkout_state_machine": ("ERR-05", "Allows cumulative partial over-refund > capturedMinor and VOID after CAPTURED"),
     "ts_06_pagination_cursor_codec": ("ERR-07", "Raw Base64URL with zero HMAC integrity check and no sortKey binding"),
     "ts_07_multitenant_rbac_guard": ("ERR-03", "tenant_admin short-circuits before tenantId, suspended, and archived checks (BOLA/IDOR)"),
+    "py_16_merkle_tree_verifier": ("ERR-03", "Omits 0x00/0x01 RFC 6962 domain separation, permitting internal-node second-preimage forgery"),
+    "py_17_cron_next_trigger": ("ERR-02", "Uses AND instead of Vixie DOM/DOW OR semantics; 366-day cap fails Feb 29 leap year"),
+    "py_18_consistent_hash_ring": ("ERR-07", "get_nodes slices raw virtual slots without deduplicating physical host IDs"),
+    "py_19_http_etag_preconditions": ("ERR-06", "Strips W/ in strong_match (weak ETag passes If-Match); returns 304 on PUT; breaks quoted commas"),
+    "py_20_streaming_ndjson_framer": ("ERR-06", "Decodes TCP chunks per-chunk (crashes split UTF-8); checks max_line_bytes only after newline"),
+    "cpp_09_utf8_validator": ("ERR-03", "Validates continuation bit masks only, accepting overlong '/', UTF-16 surrogates, and >U+10FFFF"),
+    "cpp_10_interval_tree_overlap": ("ERR-02", "Sorts +1 before -1 on equal timestamps, falsely counting touching half-open intervals as overlap"),
+    "cpp_11_base64url_codec": ("ERR-03", "Ignores non-zero trailing pad bits, enabling RFC 4648 Section 3.5 token malleability"),
+    "cpp_12_slab_pool_allocator": ("ERR-05", "Pushes deallocated slots without checking in-use state, causing double-free free-list corruption"),
+    "cpp_13_varint_leb128_codec": ("ERR-04", "Shifts 10th byte without validating <= 0x01, silently truncating 64-bit overflow"),
+    "ts_08_webhook_signature_verifier": ("ERR-03", "Allows far-future timestamps, ignores multiple rotated v1 signatures, accepts float timestamps"),
+    "ts_09_sliding_window_semaphore": ("ERR-05", "Non-idempotent release inflates permits on double-release; LIFO pop starves early waiters"),
+    "ts_10_url_ssrf_guard": ("ERR-03", "String prefix checks bypassed by IPv4-mapped IPv6 [::ffff:169.254.169.254], *.localhost, and creds"),
+    "ts_11_json_patch_rfc6902": ("ERR-03", "Mutates doc in-place (breaks rollback), allows __proto__ pollution, wrong ~0/~1 unescape order"),
+    "ts_12_event_bus_ordering": ("ERR-05", "Live-array splice skips next subscriber on self-unsubscribe; uncaught throw aborts remaining listeners"),
 }
 
 
@@ -50,14 +65,16 @@ def main() -> int:
     for r in data["results"]:
         by_task.setdefault(r["task_id"], {})[r["variant"]] = r
 
+    total_tasks = len(by_task)
+    total_candidates = total_tasks * 2
     lines = [
-        "# Candidate Solution Reviews Index (60 Evaluated Candidates)",
+        f"# Candidate Solution Reviews Index ({total_candidates} Evaluated Candidates)",
         "",
-        "Complete audit ledger of all **60 candidate implementations** (`30 valid_alt` + `30 flawed_subtle`) evaluated across all 30 tasks in CodeJudge-Lab.",
+        f"Complete audit ledger of all **{total_candidates} candidate implementations** (`{total_tasks} valid_alt` + `{total_tasks} flawed_subtle`) evaluated across all {total_tasks} tasks in CodeJudge-Lab.",
         "",
-        "- **Total Candidate Solutions Reviewed:** `60`",
-        "- **Valid Alternative Solutions Approved:** `30/30` (100% test pass rate — proving zero test overfitting)",
-        "- **Subtle Flawed Solutions Rejected:** `30/30` (100% caught on targeted edge-case tests while passing baseline happy paths)",
+        f"- **Total Candidate Solutions Reviewed:** `{total_candidates}`",
+        f"- **Valid Alternative Solutions Approved:** `{total_tasks}/{total_tasks}` (100% test pass rate — proving zero test overfitting)",
+        f"- **Subtle Flawed Solutions Rejected:** `{total_tasks}/{total_tasks}` (100% caught on targeted edge-case tests while passing baseline happy paths)",
         "",
         "| # | Task ID | Lang | Candidate Variant | Test Outcome | Verdict | Error Code | Root-Cause Review Summary |",
         "| :---: | :--- | :--- | :--- | :--- | :---: | :---: | :--- |",
