@@ -1,17 +1,17 @@
 # CodeJudge-Lab — Verified Benchmark Execution Report
 
-- **Generated (UTC):** `2026-12-18 07:51:45 UTC`
-- **Total Original Tasks:** `45`
-- **Total Automated Tests (Reference Suite):** `368`
-- **Total Candidate + Reference Runs:** `135` (`135/135` discriminative invariants verified)
+- **Generated (UTC):** `2026-12-18 08:25:30 UTC`
+- **Total Original Tasks:** `50`
+- **Total Automated Tests (Reference Suite):** `412`
+- **Total Candidate + Reference Runs:** `150` (`150/150` discriminative invariants verified)
 
 ## Language Breakdown
 
 | Language | Tasks | Automated Tests | Verified Runs |
 | :--- | ---: | ---: | ---: |
-| `python` | 20 | 161 | 60/60 |
-| `cpp` | 13 | 111 | 39/39 |
-| `typescript` | 12 | 96 | 36/36 |
+| `python` | 22 | 177 | 66/66 |
+| `cpp` | 15 | 131 | 45/45 |
+| `typescript` | 13 | 104 | 39/39 |
 
 ## Per-Task Verification Matrix
 
@@ -30,6 +30,8 @@
 | `cpp_11_base64url_codec` | `cpp` | PASS (9/9) | PASS (9/9) | CAUGHT (2 failed / 7 passed) | PASS |
 | `cpp_12_slab_pool_allocator` | `cpp` | PASS (9/9) | PASS (9/9) | CAUGHT (3 failed / 6 passed) | PASS |
 | `cpp_13_varint_leb128_codec` | `cpp` | PASS (8/8) | PASS (8/8) | CAUGHT (2 failed / 6 passed) | PASS |
+| `cpp_14_bloom_filter_double_hash` | `cpp` | PASS (9/9) | PASS (9/9) | CAUGHT (2 failed / 7 passed) | PASS |
+| `cpp_15_monotonic_percentile_tracker` | `cpp` | PASS (11/11) | PASS (11/11) | CAUGHT (2 failed / 9 passed) | PASS |
 | `py_01_idempotent_tx_sync` | `python` | PASS (9/9) | PASS (9/9) | CAUGHT (2 failed / 7 passed) | PASS |
 | `py_02_token_bucket_rate_limiter` | `python` | PASS (8/8) | PASS (8/8) | CAUGHT (2 failed / 6 passed) | PASS |
 | `py_03_interval_merger_acl` | `python` | PASS (8/8) | PASS (8/8) | CAUGHT (3 failed / 5 passed) | PASS |
@@ -50,6 +52,8 @@
 | `py_18_consistent_hash_ring` | `python` | PASS (8/8) | PASS (8/8) | CAUGHT (3 failed / 5 passed) | PASS |
 | `py_19_http_etag_preconditions` | `python` | PASS (8/8) | PASS (8/8) | CAUGHT (4 failed / 4 passed) | PASS |
 | `py_20_streaming_ndjson_framer` | `python` | PASS (8/8) | PASS (8/8) | CAUGHT (2 failed / 6 passed) | PASS |
+| `py_21_cidr_acl_firewall` | `python` | PASS (8/8) | PASS (8/8) | CAUGHT (3 failed / 5 passed) | PASS |
+| `py_22_oauth_pkce_verifier` | `python` | PASS (8/8) | PASS (8/8) | CAUGHT (2 failed / 6 passed) | PASS |
 | `ts_01_lww_sync_engine` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (3 failed / 5 passed) | PASS |
 | `ts_02_api_contract_guard` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (5 failed / 3 passed) | PASS |
 | `ts_03_async_request_coalescer` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (3 failed / 5 passed) | PASS |
@@ -62,3 +66,4 @@
 | `ts_10_url_ssrf_guard` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (4 failed / 4 passed) | PASS |
 | `ts_11_json_patch_rfc6902` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (7 failed / 1 passed) | PASS |
 | `ts_12_event_bus_ordering` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (3 failed / 5 passed) | PASS |
+| `ts_13_optimistic_concurrency_ledger` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (4 failed / 4 passed) | PASS |

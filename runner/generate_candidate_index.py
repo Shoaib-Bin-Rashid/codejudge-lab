@@ -56,6 +56,11 @@ TAXONOMY = {
     "ts_10_url_ssrf_guard": ("ERR-03", "String prefix checks bypassed by IPv4-mapped IPv6 [::ffff:169.254.169.254], *.localhost, and creds"),
     "ts_11_json_patch_rfc6902": ("ERR-03", "Mutates doc in-place (breaks rollback), allows __proto__ pollution, wrong ~0/~1 unescape order"),
     "ts_12_event_bus_ordering": ("ERR-05", "Live-array splice skips next subscriber on self-unsubscribe; uncaught throw aborts remaining listeners"),
+    "py_21_cidr_acl_firewall": ("ERR-03", "Insertion-order first-match lets broad /8 allow shadow /32 deny; skips IPv4-mapped IPv6 normalization"),
+    "py_22_oauth_pkce_verifier": ("ERR-03", "Permits plain PKCE downgrade attack and fails to burn redeemed authorization codes against replay"),
+    "cpp_14_bloom_filter_double_hash": ("ERR-06", "Hashes NUL-terminated c_str() (truncating binary keys) and silently merges mismatched filter parameters"),
+    "cpp_15_monotonic_percentile_tracker": ("ERR-04", "Raw uint64_t accumulator overflows on large ns values; floor index shifts nearest-rank percentiles"),
+    "ts_13_optimistic_concurrency_ledger": ("ERR-05", "Hard-delete resets tombstone version to 0 (zombie resurrection); non-atomic batch leaves partial writes"),
 }
 
 

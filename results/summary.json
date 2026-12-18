@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-12-18T07:51:45.172532+00:00",
-  "total_tasks": 45,
-  "total_runs": 135,
-  "invariants_passed": 135,
-  "total_reference_tests": 368,
+  "generated_utc": "2026-12-18T08:25:30.236549+00:00",
+  "total_tasks": 50,
+  "total_runs": 150,
+  "invariants_passed": 150,
+  "total_reference_tests": 412,
   "results": [
     {
       "task_id": "py_01_idempotent_tx_sync",
@@ -14,7 +14,7 @@
       "invariant_ok": true,
       "passed_tests": 9,
       "failed_tests": 0,
-      "duration_ms": 675.98,
+      "duration_ms": 436.58,
       "summary": "9 passed in 0.01s"
     },
     {
@@ -26,7 +26,7 @@
       "invariant_ok": true,
       "passed_tests": 9,
       "failed_tests": 0,
-      "duration_ms": 449.27,
+      "duration_ms": 435.55,
       "summary": "9 passed in 0.01s"
     },
     {
@@ -38,7 +38,7 @@
       "invariant_ok": true,
       "passed_tests": 7,
       "failed_tests": 2,
-      "duration_ms": 435.47,
+      "duration_ms": 442.78,
       "summary": "2 failed, 7 passed in 0.01s"
     },
     {
@@ -50,7 +50,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 440.54,
+      "duration_ms": 440.89,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -62,7 +62,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 437.93,
+      "duration_ms": 439.25,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -74,7 +74,7 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 2,
-      "duration_ms": 470.5,
+      "duration_ms": 442.79,
       "summary": "2 failed, 6 passed in 0.01s"
     },
     {
@@ -86,7 +86,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 440.72,
+      "duration_ms": 438.19,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -98,7 +98,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 436.29,
+      "duration_ms": 434.62,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -110,7 +110,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 436.31,
+      "duration_ms": 435.92,
       "summary": "3 failed, 5 passed in 0.01s"
     },
     {
@@ -122,7 +122,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 442.6,
+      "duration_ms": 438.12,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -134,7 +134,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 435.9,
+      "duration_ms": 438.85,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -146,7 +146,7 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 2,
-      "duration_ms": 439.28,
+      "duration_ms": 440.45,
       "summary": "2 failed, 6 passed in 0.01s"
     },
     {
@@ -158,7 +158,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 438.22,
+      "duration_ms": 442.34,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -170,7 +170,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 435.45,
+      "duration_ms": 439.03,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -182,7 +182,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 446.44,
+      "duration_ms": 436.23,
       "summary": "4 failed, 4 passed in 0.01s"
     },
     {
@@ -194,7 +194,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 439.85,
+      "duration_ms": 458.54,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -206,7 +206,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 435.34,
+      "duration_ms": 473.34,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -218,7 +218,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 436.35,
+      "duration_ms": 442.18,
       "summary": "4 failed, 4 passed in 0.01s"
     },
     {
@@ -230,7 +230,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 442.94,
+      "duration_ms": 438.69,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -242,7 +242,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 460.17,
+      "duration_ms": 441.15,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -254,7 +254,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 442.59,
+      "duration_ms": 442.07,
       "summary": "4 failed, 4 passed in 0.01s"
     },
     {
@@ -266,7 +266,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 437.35,
+      "duration_ms": 440.69,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -278,7 +278,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 435.19,
+      "duration_ms": 435.0,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -290,7 +290,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 439.59,
+      "duration_ms": 437.83,
       "summary": "3 failed, 5 passed in 0.01s"
     },
     {
@@ -302,7 +302,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 435.29,
+      "duration_ms": 446.73,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -314,7 +314,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 440.75,
+      "duration_ms": 450.81,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -326,7 +326,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 437.07,
+      "duration_ms": 440.09,
       "summary": "4 failed, 4 passed in 0.01s"
     },
     {
@@ -338,7 +338,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 444.35,
+      "duration_ms": 469.38,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -350,7 +350,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 442.25,
+      "duration_ms": 447.02,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -362,7 +362,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 437.99,
+      "duration_ms": 444.63,
       "summary": "3 failed, 5 passed in 0.01s"
     },
     {
@@ -374,7 +374,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 436.96,
+      "duration_ms": 452.11,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -386,7 +386,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 443.18,
+      "duration_ms": 449.46,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -398,7 +398,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 443.26,
+      "duration_ms": 439.4,
       "summary": "3 failed, 5 passed in 0.01s"
     },
     {
@@ -410,7 +410,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 464.18,
+      "duration_ms": 444.72,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -422,7 +422,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 439.67,
+      "duration_ms": 434.76,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -434,7 +434,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 436.33,
+      "duration_ms": 440.68,
       "summary": "3 failed, 5 passed in 0.01s"
     },
     {
@@ -446,7 +446,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 449.95,
+      "duration_ms": 450.72,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -458,7 +458,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 453.77,
+      "duration_ms": 455.93,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -470,7 +470,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 461.9,
+      "duration_ms": 491.86,
       "summary": "4 failed, 4 passed in 0.01s"
     },
     {
@@ -482,7 +482,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 444.32,
+      "duration_ms": 449.31,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -494,7 +494,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 438.61,
+      "duration_ms": 457.95,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -506,7 +506,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 436.94,
+      "duration_ms": 448.96,
       "summary": "3 failed, 5 passed in 0.01s"
     },
     {
@@ -518,7 +518,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 434.86,
+      "duration_ms": 451.23,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -530,7 +530,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 440.95,
+      "duration_ms": 451.57,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -542,7 +542,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 434.03,
+      "duration_ms": 451.93,
       "summary": "4 failed, 4 passed in 0.01s"
     },
     {
@@ -554,7 +554,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 441.33,
+      "duration_ms": 439.48,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -566,7 +566,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 438.29,
+      "duration_ms": 441.38,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -578,7 +578,7 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 2,
-      "duration_ms": 434.33,
+      "duration_ms": 442.33,
       "summary": "2 failed, 6 passed in 0.01s"
     },
     {
@@ -590,8 +590,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 451.17,
-      "summary": "8 passed in 0.02s"
+      "duration_ms": 438.49,
+      "summary": "8 passed in 0.01s"
     },
     {
       "task_id": "py_17_cron_next_trigger",
@@ -602,7 +602,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 435.43,
+      "duration_ms": 436.08,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -614,7 +614,7 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 2,
-      "duration_ms": 935.74,
+      "duration_ms": 940.65,
       "summary": "2 failed, 6 passed in 0.50s"
     },
     {
@@ -626,7 +626,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 445.67,
+      "duration_ms": 445.21,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -638,7 +638,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 438.02,
+      "duration_ms": 443.05,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -650,8 +650,8 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 447.45,
-      "summary": "3 failed, 5 passed in 0.02s"
+      "duration_ms": 441.04,
+      "summary": "3 failed, 5 passed in 0.01s"
     },
     {
       "task_id": "py_19_http_etag_preconditions",
@@ -662,8 +662,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 440.47,
-      "summary": "8 passed in 0.02s"
+      "duration_ms": 442.22,
+      "summary": "8 passed in 0.01s"
     },
     {
       "task_id": "py_19_http_etag_preconditions",
@@ -674,7 +674,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 434.14,
+      "duration_ms": 442.59,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -686,7 +686,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 438.44,
+      "duration_ms": 440.53,
       "summary": "4 failed, 4 passed in 0.01s"
     },
     {
@@ -698,7 +698,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 439.14,
+      "duration_ms": 437.25,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -710,7 +710,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 436.02,
+      "duration_ms": 433.74,
       "summary": "8 passed in 0.01s"
     },
     {
@@ -722,7 +722,79 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 2,
-      "duration_ms": 434.02,
+      "duration_ms": 441.53,
+      "summary": "2 failed, 6 passed in 0.01s"
+    },
+    {
+      "task_id": "py_21_cidr_acl_firewall",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 8,
+      "failed_tests": 0,
+      "duration_ms": 439.86,
+      "summary": "8 passed in 0.01s"
+    },
+    {
+      "task_id": "py_21_cidr_acl_firewall",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 8,
+      "failed_tests": 0,
+      "duration_ms": 435.17,
+      "summary": "8 passed in 0.01s"
+    },
+    {
+      "task_id": "py_21_cidr_acl_firewall",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 5,
+      "failed_tests": 3,
+      "duration_ms": 435.34,
+      "summary": "3 failed, 5 passed in 0.01s"
+    },
+    {
+      "task_id": "py_22_oauth_pkce_verifier",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 8,
+      "failed_tests": 0,
+      "duration_ms": 439.52,
+      "summary": "8 passed in 0.01s"
+    },
+    {
+      "task_id": "py_22_oauth_pkce_verifier",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 8,
+      "failed_tests": 0,
+      "duration_ms": 442.0,
+      "summary": "8 passed in 0.01s"
+    },
+    {
+      "task_id": "py_22_oauth_pkce_verifier",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 2,
+      "duration_ms": 441.93,
       "summary": "2 failed, 6 passed in 0.01s"
     },
     {
@@ -734,7 +806,7 @@
       "invariant_ok": true,
       "passed_tests": 11,
       "failed_tests": 0,
-      "duration_ms": 1651.31,
+      "duration_ms": 1072.61,
       "summary": "TESTS_PASSED=11 TESTS_FAILED=0"
     },
     {
@@ -746,7 +818,7 @@
       "invariant_ok": true,
       "passed_tests": 11,
       "failed_tests": 0,
-      "duration_ms": 912.75,
+      "duration_ms": 727.21,
       "summary": "TESTS_PASSED=11 TESTS_FAILED=0"
     },
     {
@@ -758,7 +830,7 @@
       "invariant_ok": true,
       "passed_tests": 7,
       "failed_tests": 4,
-      "duration_ms": 868.8,
+      "duration_ms": 652.19,
       "summary": "FAIL(no-throw): at_oob_throws"
     },
     {
@@ -770,7 +842,7 @@
       "invariant_ok": true,
       "passed_tests": 13,
       "failed_tests": 0,
-      "duration_ms": 848.69,
+      "duration_ms": 649.73,
       "summary": "TESTS_PASSED=13 TESTS_FAILED=0"
     },
     {
@@ -782,7 +854,7 @@
       "invariant_ok": true,
       "passed_tests": 13,
       "failed_tests": 0,
-      "duration_ms": 865.29,
+      "duration_ms": 636.96,
       "summary": "TESTS_PASSED=13 TESTS_FAILED=0"
     },
     {
@@ -794,7 +866,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 5,
-      "duration_ms": 866.14,
+      "duration_ms": 650.78,
       "summary": "FAIL(no-throw): div_min_neg1"
     },
     {
@@ -806,7 +878,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 906.63,
+      "duration_ms": 684.05,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -818,7 +890,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 913.71,
+      "duration_ms": 720.51,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -830,7 +902,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 892.7,
+      "duration_ms": 688.22,
       "summary": "FAIL(no-throw): exceeds_253_rejected"
     },
     {
@@ -842,7 +914,7 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 0,
-      "duration_ms": 964.89,
+      "duration_ms": 746.63,
       "summary": "TESTS_PASSED=6 TESTS_FAILED=0"
     },
     {
@@ -854,7 +926,7 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 0,
-      "duration_ms": 923.54,
+      "duration_ms": 699.91,
       "summary": "TESTS_PASSED=6 TESTS_FAILED=0"
     },
     {
@@ -866,7 +938,7 @@
       "invariant_ok": true,
       "passed_tests": 3,
       "failed_tests": 3,
-      "duration_ms": 943.59,
+      "duration_ms": 723.53,
       "summary": "FAIL: erase_reclaims_capacity"
     },
     {
@@ -878,7 +950,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 953.52,
+      "duration_ms": 768.53,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -890,7 +962,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 905.87,
+      "duration_ms": 696.67,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -902,7 +974,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 904.26,
+      "duration_ms": 695.01,
       "summary": "FAIL: unmatched_sibling_returns_empty"
     },
     {
@@ -914,7 +986,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 912.54,
+      "duration_ms": 715.69,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -926,7 +998,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 875.78,
+      "duration_ms": 664.38,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -938,7 +1010,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 902.38,
+      "duration_ms": 701.3,
       "summary": "FAIL: event_at_5_expired_at_1005"
     },
     {
@@ -950,7 +1022,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 993.18,
+      "duration_ms": 770.59,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -962,7 +1034,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 998.21,
+      "duration_ms": 783.04,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -974,7 +1046,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 972.67,
+      "duration_ms": 755.87,
       "summary": "FAIL(no-throw): trailing_garbage_throws"
     },
     {
@@ -986,7 +1058,7 @@
       "invariant_ok": true,
       "passed_tests": 7,
       "failed_tests": 0,
-      "duration_ms": 855.55,
+      "duration_ms": 648.36,
       "summary": "TESTS_PASSED=7 TESTS_FAILED=0"
     },
     {
@@ -998,7 +1070,7 @@
       "invariant_ok": true,
       "passed_tests": 7,
       "failed_tests": 0,
-      "duration_ms": 647.13,
+      "duration_ms": 659.45,
       "summary": "TESTS_PASSED=7 TESTS_FAILED=0"
     },
     {
@@ -1010,7 +1082,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 2,
-      "duration_ms": 869.76,
+      "duration_ms": 662.25,
       "summary": "FAIL: has_all_rejects_partial_overlap"
     },
     {
@@ -1022,7 +1094,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 873.53,
+      "duration_ms": 661.79,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -1034,7 +1106,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 887.9,
+      "duration_ms": 671.0,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -1046,7 +1118,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 876.17,
+      "duration_ms": 653.98,
       "summary": "FAIL: above_u10ffff_rejected"
     },
     {
@@ -1058,7 +1130,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 942.25,
+      "duration_ms": 762.54,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -1070,7 +1142,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 955.24,
+      "duration_ms": 736.3,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -1082,7 +1154,7 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 2,
-      "duration_ms": 933.36,
+      "duration_ms": 731.91,
       "summary": "FAIL: paired_touching_peak_2"
     },
     {
@@ -1094,7 +1166,7 @@
       "invariant_ok": true,
       "passed_tests": 9,
       "failed_tests": 0,
-      "duration_ms": 911.26,
+      "duration_ms": 711.78,
       "summary": "TESTS_PASSED=9 TESTS_FAILED=0"
     },
     {
@@ -1106,7 +1178,7 @@
       "invariant_ok": true,
       "passed_tests": 9,
       "failed_tests": 0,
-      "duration_ms": 902.02,
+      "duration_ms": 700.01,
       "summary": "TESTS_PASSED=9 TESTS_FAILED=0"
     },
     {
@@ -1118,7 +1190,7 @@
       "invariant_ok": true,
       "passed_tests": 7,
       "failed_tests": 2,
-      "duration_ms": 897.78,
+      "duration_ms": 692.49,
       "summary": "FAIL(no-throw): non_canonical_3char_tail_rejected"
     },
     {
@@ -1130,7 +1202,7 @@
       "invariant_ok": true,
       "passed_tests": 9,
       "failed_tests": 0,
-      "duration_ms": 889.35,
+      "duration_ms": 679.66,
       "summary": "TESTS_PASSED=9 TESTS_FAILED=0"
     },
     {
@@ -1142,7 +1214,7 @@
       "invariant_ok": true,
       "passed_tests": 9,
       "failed_tests": 0,
-      "duration_ms": 916.39,
+      "duration_ms": 715.1,
       "summary": "TESTS_PASSED=9 TESTS_FAILED=0"
     },
     {
@@ -1154,7 +1226,7 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 3,
-      "duration_ms": 867.74,
+      "duration_ms": 678.64,
       "summary": "FAIL: slot_reused_cleanly"
     },
     {
@@ -1166,7 +1238,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 888.58,
+      "duration_ms": 675.65,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -1178,7 +1250,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 876.2,
+      "duration_ms": 684.8,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -1190,8 +1262,80 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 2,
-      "duration_ms": 912.87,
+      "duration_ms": 684.12,
       "summary": "FAIL(no-throw): eleven_byte_overflow_throws"
+    },
+    {
+      "task_id": "cpp_14_bloom_filter_double_hash",
+      "language": "cpp",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 9,
+      "failed_tests": 0,
+      "duration_ms": 667.73,
+      "summary": "TESTS_PASSED=9 TESTS_FAILED=0"
+    },
+    {
+      "task_id": "cpp_14_bloom_filter_double_hash",
+      "language": "cpp",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 9,
+      "failed_tests": 0,
+      "duration_ms": 690.94,
+      "summary": "TESTS_PASSED=9 TESTS_FAILED=0"
+    },
+    {
+      "task_id": "cpp_14_bloom_filter_double_hash",
+      "language": "cpp",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 7,
+      "failed_tests": 2,
+      "duration_ms": 706.93,
+      "summary": "FAIL: reject_mismatched_merge"
+    },
+    {
+      "task_id": "cpp_15_monotonic_percentile_tracker",
+      "language": "cpp",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 11,
+      "failed_tests": 0,
+      "duration_ms": 661.78,
+      "summary": "TESTS_PASSED=11 TESTS_FAILED=0"
+    },
+    {
+      "task_id": "cpp_15_monotonic_percentile_tracker",
+      "language": "cpp",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 11,
+      "failed_tests": 0,
+      "duration_ms": 705.5,
+      "summary": "TESTS_PASSED=11 TESTS_FAILED=0"
+    },
+    {
+      "task_id": "cpp_15_monotonic_percentile_tracker",
+      "language": "cpp",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 9,
+      "failed_tests": 2,
+      "duration_ms": 678.14,
+      "summary": "FAIL: overflow_safe_large_mean"
     },
     {
       "task_id": "ts_01_lww_sync_engine",
@@ -1202,7 +1346,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 1075.72,
+      "duration_ms": 620.13,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1214,7 +1358,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 502.28,
+      "duration_ms": 477.14,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1226,7 +1370,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 489.14,
+      "duration_ms": 496.09,
       "summary": "5 passed, 3 failed"
     },
     {
@@ -1238,7 +1382,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 492.39,
+      "duration_ms": 483.07,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1250,7 +1394,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 473.53,
+      "duration_ms": 480.15,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1262,7 +1406,7 @@
       "invariant_ok": true,
       "passed_tests": 3,
       "failed_tests": 5,
-      "duration_ms": 480.16,
+      "duration_ms": 475.15,
       "summary": "3 passed, 5 failed"
     },
     {
@@ -1274,7 +1418,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 505.87,
+      "duration_ms": 518.91,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1286,7 +1430,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 516.17,
+      "duration_ms": 505.33,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1298,7 +1442,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 516.99,
+      "duration_ms": 521.98,
       "summary": "5 passed, 3 failed"
     },
     {
@@ -1310,7 +1454,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 483.53,
+      "duration_ms": 472.79,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1322,7 +1466,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 483.89,
+      "duration_ms": 481.09,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1334,7 +1478,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 482.25,
+      "duration_ms": 492.62,
       "summary": "5 passed, 3 failed"
     },
     {
@@ -1346,7 +1490,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 488.13,
+      "duration_ms": 493.99,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1358,7 +1502,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 481.25,
+      "duration_ms": 491.39,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1370,7 +1514,7 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 2,
-      "duration_ms": 479.47,
+      "duration_ms": 505.22,
       "summary": "6 passed, 2 failed"
     },
     {
@@ -1382,7 +1526,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 478.15,
+      "duration_ms": 489.13,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1394,7 +1538,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 486.72,
+      "duration_ms": 480.22,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1406,7 +1550,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 491.34,
+      "duration_ms": 485.35,
       "summary": "4 passed, 4 failed"
     },
     {
@@ -1418,7 +1562,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 483.76,
+      "duration_ms": 478.35,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1430,7 +1574,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 468.23,
+      "duration_ms": 476.16,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1442,7 +1586,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 491.22,
+      "duration_ms": 477.43,
       "summary": "4 passed, 4 failed"
     },
     {
@@ -1454,7 +1598,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 472.05,
+      "duration_ms": 477.75,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1466,7 +1610,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 483.09,
+      "duration_ms": 480.54,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1478,7 +1622,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 492.56,
+      "duration_ms": 501.53,
       "summary": "5 passed, 3 failed"
     },
     {
@@ -1490,7 +1634,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 486.98,
+      "duration_ms": 494.64,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1502,7 +1646,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 490.41,
+      "duration_ms": 489.39,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1514,7 +1658,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 508.83,
+      "duration_ms": 505.64,
       "summary": "5 passed, 3 failed"
     },
     {
@@ -1526,7 +1670,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 490.33,
+      "duration_ms": 473.53,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1538,7 +1682,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 478.32,
+      "duration_ms": 478.13,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1550,7 +1694,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 483.55,
+      "duration_ms": 483.73,
       "summary": "4 passed, 4 failed"
     },
     {
@@ -1562,7 +1706,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 481.96,
+      "duration_ms": 480.77,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1574,7 +1718,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 487.86,
+      "duration_ms": 518.86,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1586,7 +1730,7 @@
       "invariant_ok": true,
       "passed_tests": 1,
       "failed_tests": 7,
-      "duration_ms": 493.87,
+      "duration_ms": 500.81,
       "summary": "1 passed, 7 failed"
     },
     {
@@ -1598,7 +1742,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 475.06,
+      "duration_ms": 482.31,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1610,7 +1754,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 482.23,
+      "duration_ms": 494.62,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1622,8 +1766,44 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 481.38,
+      "duration_ms": 483.1,
       "summary": "5 passed, 3 failed"
+    },
+    {
+      "task_id": "ts_13_optimistic_concurrency_ledger",
+      "language": "typescript",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 8,
+      "failed_tests": 0,
+      "duration_ms": 487.59,
+      "summary": "8 passed, 0 failed"
+    },
+    {
+      "task_id": "ts_13_optimistic_concurrency_ledger",
+      "language": "typescript",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 8,
+      "failed_tests": 0,
+      "duration_ms": 482.04,
+      "summary": "8 passed, 0 failed"
+    },
+    {
+      "task_id": "ts_13_optimistic_concurrency_ledger",
+      "language": "typescript",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 4,
+      "duration_ms": 495.23,
+      "summary": "4 passed, 4 failed"
     }
   ]
 }
