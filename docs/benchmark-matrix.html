@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CodeJudge-Lab — Verified Benchmark Matrix</title>
+<style>
+  :root {
+    --bg: #0a0d12; --card: #121722; --border: #232c3d; --ink: #e8edf5; --muted: #93a1b8;
+    --emerald: #10b981; --amber: #f59e0b; --rose: #f43f5e; --sky: #38bdf8; --violet: #a78bfa;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; padding: 32px 20px; }
+  .wrap { max-width: 1120px; margin: 0 auto; }
+  h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.02em; }
+  .sub { color: var(--muted); margin: 0 0 24px; font-size: 14px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-bottom: 24px; }
+  .kpi { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; }
+  .kpi .label { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; }
+  .kpi .val { font-size: 28px; font-weight: 700; margin-top: 6px; font-variant-numeric: tabular-nums; color: var(--emerald); }
+  .filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+  button { background: var(--card); color: var(--ink); border: 1px solid var(--border); border-radius: 8px; padding: 8px 14px; cursor: pointer; font-size: 13px; font-weight: 500; }
+  button.active { border-color: var(--emerald); color: var(--emerald); background: rgba(16,185,129,0.12); }
+  .table-wrap { overflow-x: auto; background: var(--card); border: 1px solid var(--border); border-radius: 12px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  th { color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+  tr:last-child td { border-bottom: none; }
+  .mono { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, monospace; font-size: 12.5px; }
+  .num { font-variant-numeric: tabular-nums; color: var(--muted); }
+  .badge, .pill { display: inline-block; padding: 3px 8px; border-radius: 6px; font-size: 11.5px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .pass { background: rgba(16,185,129,0.15); color: var(--emerald); }
+  .caught { background: rgba(245,158,11,0.15); color: var(--amber); }
+  .fail { background: rgba(244,63,94,0.15); color: var(--rose); }
+  .lang-python { background: rgba(56,189,248,0.15); color: var(--sky); }
+  .lang-cpp { background: rgba(167,139,250,0.15); color: var(--violet); }
+  .lang-typescript { background: rgba(16,185,129,0.15); color: var(--emerald); }
+  .foot { margin-top: 20px; color: var(--muted); font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>CodeJudge-Lab — Discriminative Benchmark Matrix</h1>
+  <p class="sub">Reproducible evaluation across Python, C++17, and TypeScript. Every task enforces three-way validity: Reference PASS, Valid Alternative PASS, and Flawed Subtle CAUGHT.</p>
+  <div class="kpis">
+    <div class="kpi"><div class="label">Original Tasks</div><div class="val">30</div></div>
+    <div class="kpi"><div class="label">Automated Tests</div><div class="val">246</div></div>
+    <div class="kpi"><div class="label">Verified Runs</div><div class="val">90/90</div></div>
+    <div class="kpi"><div class="label">Candidate Solutions</div><div class="val">60</div></div>
+  </div>
+  <div class="filters">
+    <button class="active" onclick="filterLang('all', this)">All (30)</button>
+    <button onclick="filterLang('python', this)">Python (15)</button>
+    <button onclick="filterLang('cpp', this)">C++17 (8)</button>
+    <button onclick="filterLang('typescript', this)">TypeScript (7)</button>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Task ID</th><th>Language</th><th>Reference</th><th>Valid Alt</th><th>Flawed Subtle</th><th>3-Run Time</th><th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr data-lang="cpp"><td class="mono">cpp_01_ring_buffer</td><td><span class="pill lang-cpp">cpp</span></td><td><span class="badge pass">PASS 11/11</span></td><td><span class="badge pass">PASS 11/11</span></td><td><span class="badge caught">CAUGHT (4F / 7P)</span></td><td class="num">3185 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="cpp"><td class="mono">cpp_02_fixed_point_money</td><td><span class="pill lang-cpp">cpp</span></td><td><span class="badge pass">PASS 13/13</span></td><td><span class="badge pass">PASS 13/13</span></td><td><span class="badge caught">CAUGHT (5F / 8P)</span></td><td class="num">2528 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="cpp"><td class="mono">cpp_03_dns_label_parser</td><td><span class="pill lang-cpp">cpp</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (4F / 4P)</span></td><td class="num">2685 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="cpp"><td class="mono">cpp_04_lru_evictor</td><td><span class="pill lang-cpp">cpp</span></td><td><span class="badge pass">PASS 6/6</span></td><td><span class="badge pass">PASS 6/6</span></td><td><span class="badge caught">CAUGHT (3F / 3P)</span></td><td class="num">2814 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="cpp"><td class="mono">cpp_05_trie_prefix_router</td><td><span class="pill lang-cpp">cpp</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (3F / 5P)</span></td><td class="num">2774 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="cpp"><td class="mono">cpp_06_rate_window_counter</td><td><span class="pill lang-cpp">cpp</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (4F / 4P)</span></td><td class="num">2651 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="cpp"><td class="mono">cpp_07_ini_config_parser</td><td><span class="pill lang-cpp">cpp</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (4F / 4P)</span></td><td class="num">2937 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="cpp"><td class="mono">cpp_08_bitmask_permission_arbiter</td><td><span class="pill lang-cpp">cpp</span></td><td><span class="badge pass">PASS 7/7</span></td><td><span class="badge pass">PASS 7/7</span></td><td><span class="badge caught">CAUGHT (2F / 5P)</span></td><td class="num">2353 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="python"><td class="mono">py_01_idempotent_tx_sync</td><td><span class="pill lang-python">python</span></td><td><span class="badge pass">PASS 9/9</span></td><td><span class="badge pass">PASS 9/9</span></td><td><span class="badge caught">CAUGHT (2F / 7P)</span></td><td class="num">1702 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="python"><td class="mono">py_02_token_bucket_rate_limiter</td><td><span class="pill lang-python">python</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (2F / 6P)</span></td><td class="num">1407 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="python"><td class="mono">py_03_interval_merger_acl</td><td><span class="pill lang-python">python</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (3F / 5P)</span></td><td class="num">1359 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="python"><td class="mono">py_04_lru_ttl_cache</td><td><span class="pill lang-python">python</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (2F / 6P)</span></td><td class="num">1348 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="python"><td class="mono">py_05_jwt_claim_validator</td><td><span class="pill lang-python">python</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (4F / 4P)</span></td><td class="num">1381 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="python"><td class="mono">py_06_semver_constraint_solver</td><td><span class="pill lang-python">python</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (4F / 4P)</span></td><td class="num">1345 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="python"><td class="mono">py_07_dag_task_scheduler</td><td><span class="pill lang-python">python</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (4F / 4P)</span></td><td class="num">1460 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="python"><td class="mono">py_08_csv_formula_sanitizer</td><td><span class="pill lang-python">python</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (3F / 5P)</span></td><td class="num">1362 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="python"><td class="mono">py_09_ledger_split_allocator</td><td><span class="pill lang-python">python</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (4F / 4P)</span></td><td class="num">1368 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="python"><td class="mono">py_10_log_anomaly_window</td><td><span class="pill lang-python">python</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (3F / 5P)</span></td><td class="num">1343 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="python"><td class="mono">py_11_config_deep_merge</td><td><span class="pill lang-python">python</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (3F / 5P)</span></td><td class="num">1349 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="python"><td class="mono">py_12_retry_backoff_budget</td><td><span class="pill lang-python">python</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (3F / 5P)</span></td><td class="num">1377 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="python"><td class="mono">py_13_path_traversal_sandbox</td><td><span class="pill lang-python">python</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (4F / 4P)</span></td><td class="num">1787 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="python"><td class="mono">py_14_circuit_breaker_fsm</td><td><span class="pill lang-python">python</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (3F / 5P)</span></td><td class="num">1549 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="python"><td class="mono">py_15_diff_patch_applier</td><td><span class="pill lang-python">python</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (4F / 4P)</span></td><td class="num">1356 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="typescript"><td class="mono">ts_01_lww_sync_engine</td><td><span class="pill lang-typescript">typescript</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (3F / 5P)</span></td><td class="num">2568 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="typescript"><td class="mono">ts_02_api_contract_guard</td><td><span class="pill lang-typescript">typescript</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (5F / 3P)</span></td><td class="num">1613 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="typescript"><td class="mono">ts_03_async_request_coalescer</td><td><span class="pill lang-typescript">typescript</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (3F / 5P)</span></td><td class="num">1648 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="typescript"><td class="mono">ts_04_query_filter_compiler</td><td><span class="pill lang-typescript">typescript</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (3F / 5P)</span></td><td class="num">1511 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="typescript"><td class="mono">ts_05_checkout_state_machine</td><td><span class="pill lang-typescript">typescript</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (2F / 6P)</span></td><td class="num">1509 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="typescript"><td class="mono">ts_06_pagination_cursor_codec</td><td><span class="pill lang-typescript">typescript</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (4F / 4P)</span></td><td class="num">1488 ms</td><td><span class="badge pass">VERIFIED</span></td></tr><tr data-lang="typescript"><td class="mono">ts_07_multitenant_rbac_guard</td><td><span class="pill lang-typescript">typescript</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge pass">PASS 8/8</span></td><td><span class="badge caught">CAUGHT (4F / 4P)</span></td><td class="num">1496 ms</td><td><span class="badge pass">VERIFIED</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="foot">Generated from <code>results/summary.json</code> (2026-12-18T07:07:13.211348+00:00) — Repository: Shoaib-Bin-Rashid/codejudge-lab</p>
+</div>
+<script>
+function filterLang(lang, btn) {
+  document.querySelectorAll('.filters button').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('tbody tr').forEach(tr => {
+    tr.style.display = (lang === 'all' || tr.dataset.lang === lang) ? '' : 'none';
+  });
+}
+</script>
+</body>
+</html>
