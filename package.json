@@ -1,0 +1,16 @@
+{
+  "name": "codejudge-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reproducible multi-language AI code evaluation benchmark across Python, C++17, and TypeScript",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test:ts": "vitest run",
+    "evaluate": "python3 runner/evaluate.py --all --output results/summary.json --report BENCHMARK_REPORT.md"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  }
+}
