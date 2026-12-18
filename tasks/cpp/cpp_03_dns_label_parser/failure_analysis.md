@@ -1,3 +1,17 @@
 # Failure Analysis — cpp_03_dns_label_parser
 
-`flawed_subtle.hpp` returns a partial string instead of throwing on pointer cycles or missing null terminators, and fails to reject reserved RFC 1035 label header bits (`0x40`/`0x80`) or >253-byte names.
+## Flawed Candidate Defect (`candidates/flawed_subtle.hpp`)
+Caps the parsing loop at 1,000 steps and silently returns the partial `out` string on pointer cycles or missing terminators instead of throwing `std::runtime_error`, and ignores reserved bits (`0x40`/`0x80`) and the 253-character RFC 1035 ceiling.
+
+## Why Naive Tests Miss It
+- Normal domain names, valid compression pointers, root queries, and basic bounds errors pass (`4/8` checks pass).
+
+## Failing Benchmark Checks
+- `self_loop_rejected`
+- `mutual_cycle_rejected`
+- `reserved_bits_rejected`
+- `missing_terminator_rejected`
+- `exceeds_253_rejected`
+
+## Engineering Fix
+Track visited packet offsets in a `std::vector<bool>` (or `std::unordered_set<size_t>`), throw immediately on revisit, reject `(len & 0xC0)` values other than `0x00`/`0xC0`, and enforce `out.size() <= 253`.

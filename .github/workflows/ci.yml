@@ -34,3 +34,6 @@ jobs:
 
       - name: Run full 30-task / 90-implementation benchmark verification
         run: python3 runner/evaluate.py --all --output results/summary.json --report BENCHMARK_REPORT.md
+
+      - name: Run harness & artifact integrity meta-tests
+        run: pytest tests/test_runner.py -v

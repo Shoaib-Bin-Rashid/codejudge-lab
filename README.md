@@ -99,6 +99,7 @@ If any task violates any of these three invariants, `runner/evaluate.py` exits w
 
 ## Documentation
 - [BENCHMARK_REPORT.md](BENCHMARK_REPORT.md) — Verified execution matrix across all 30 tasks and 90 runs
+- [CANDIDATE_REVIEWS_INDEX.md](CANDIDATE_REVIEWS_INDEX.md) — Complete audit ledger of all 60 candidate reviews (30 approved alternatives + 30 rejected subtle failures)
 - [docs/benchmark-matrix.html](docs/benchmark-matrix.html) — Standalone interactive dark-mode benchmark dashboard
 - [docs/ERROR_TAXONOMY.md](docs/ERROR_TAXONOMY.md) — Taxonomy of subtle failure modes tested across Python, C++17, and TypeScript
 - [docs/PEER_REVIEW_PROTOCOL.md](docs/PEER_REVIEW_PROTOCOL.md) — Task authoring, rubric calibration, and inter-rater agreement checklist
