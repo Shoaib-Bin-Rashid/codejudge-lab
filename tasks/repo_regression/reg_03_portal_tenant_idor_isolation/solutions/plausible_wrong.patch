@@ -1,0 +1,22 @@
+diff --git a/portal/service.py b/portal/service.py
+index 05b101b..817d54a 100644
+--- a/portal/service.py
++++ b/portal/service.py
+@@ -16,9 +16,16 @@ class PortalService:
+         rec = self.store.get_by_id(record_id)
+         if rec is None:
+             return 404, {'error': 'not_found'}
++        # BUG: leaks record existence via 403 and allows admin role to cross tenants
++        if rec.tenant_id != session.tenant_id and session.role != 'admin':
++            return 403, {'error': 'forbidden_other_tenant'}
+         return 200, {'record_id': rec.record_id, 'tenant_id': rec.tenant_id, 'note': rec.note}
+ 
+     def delete_record(self, session: Session, record_id: str) -> tuple[int, dict]:
+-        if not self.store.delete_by_id(record_id):
++        rec = self.store.get_by_id(record_id)
++        if rec is None:
+             return 404, {'error': 'not_found'}
++        if rec.tenant_id != session.tenant_id:
++            return 403, {'error': 'forbidden_other_tenant'}
++        self.store.delete_by_id(record_id)
+         return 200, {'deleted': record_id}

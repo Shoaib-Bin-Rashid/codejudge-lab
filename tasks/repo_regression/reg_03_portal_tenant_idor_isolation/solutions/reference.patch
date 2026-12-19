@@ -1,0 +1,44 @@
+diff --git a/portal/service.py b/portal/service.py
+index 05b101b..23843e7 100644
+--- a/portal/service.py
++++ b/portal/service.py
+@@ -13,12 +13,12 @@ class PortalService:
+         self.store = store
+ 
+     def get_record(self, session: Session, record_id: str) -> tuple[int, dict]:
+-        rec = self.store.get_by_id(record_id)
++        rec = self.store.get_by_id(record_id, tenant_id=session.tenant_id)
+         if rec is None:
+             return 404, {'error': 'not_found'}
+         return 200, {'record_id': rec.record_id, 'tenant_id': rec.tenant_id, 'note': rec.note}
+ 
+     def delete_record(self, session: Session, record_id: str) -> tuple[int, dict]:
+-        if not self.store.delete_by_id(record_id):
++        if not self.store.delete_by_id(record_id, tenant_id=session.tenant_id):
+             return 404, {'error': 'not_found'}
+         return 200, {'deleted': record_id}
+diff --git a/portal/store.py b/portal/store.py
+index 76c77f4..823e39e 100644
+--- a/portal/store.py
++++ b/portal/store.py
+@@ -12,7 +12,16 @@ class InMemoryStore:
+         self._rows: dict[str, Record] = {}
+     def put(self, rec: Record) -> None:
+         self._rows[rec.record_id] = rec
+-    def get_by_id(self, record_id: str) -> Record | None:
+-        return self._rows.get(record_id)
+-    def delete_by_id(self, record_id: str) -> bool:
+-        return self._rows.pop(record_id, None) is not None
++    def get_by_id(self, record_id: str, tenant_id: str | None = None) -> Record | None:
++        rec = self._rows.get(record_id)
++        if rec is None:
++            return None
++        if tenant_id is not None and rec.tenant_id != tenant_id:
++            return None
++        return rec
++    def delete_by_id(self, record_id: str, tenant_id: str | None = None) -> bool:
++        rec = self.get_by_id(record_id, tenant_id=tenant_id)
++        if rec is None:
++            return False
++        del self._rows[record_id]
++        return True

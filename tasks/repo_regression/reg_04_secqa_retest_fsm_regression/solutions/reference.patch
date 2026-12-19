@@ -1,0 +1,33 @@
+diff --git a/retest_pkg/fsm.py b/retest_pkg/fsm.py
+index 59ccd44..448dd29 100644
+--- a/retest_pkg/fsm.py
++++ b/retest_pkg/fsm.py
+@@ -8,11 +8,22 @@ class FindingState:
+     regression_events: int = 0
+     history: list[str] = field(default_factory=list)
+ 
++_TRANSITIONS = {
++    ('OPEN', True): 'STILL_VULNERABLE',
++    ('OPEN', False): 'FIXED',
++    ('STILL_VULNERABLE', True): 'STILL_VULNERABLE',
++    ('STILL_VULNERABLE', False): 'FIXED',
++    ('FIXED', True): 'REGRESSED',
++    ('FIXED', False): 'FIXED',
++    ('REGRESSED', True): 'REGRESSED',
++    ('REGRESSED', False): 'FIXED',
++}
++
+ def apply_retest(state: FindingState, still_vulnerable: bool) -> FindingState:
+-    if state.status == 'FIXED':
+-        # BUG: treats FIXED as terminal, ignoring reintroduced vulnerability
+-        return state
+-    next_status = 'STILL_VULNERABLE' if still_vulnerable else 'FIXED'
+-    state.status = next_status
+-    state.history.append(next_status)
++    prev = state.status
++    nxt = _TRANSITIONS[(prev, bool(still_vulnerable))]
++    if prev == 'FIXED' and nxt == 'REGRESSED':
++        state.regression_events += 1
++    state.status = nxt
++    state.history.append(nxt)
+     return state

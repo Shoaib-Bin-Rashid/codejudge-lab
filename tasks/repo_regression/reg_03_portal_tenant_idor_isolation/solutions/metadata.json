@@ -1,0 +1,9 @@
+{
+  "task_id": "reg_03_portal_tenant_idor_isolation",
+  "source_repo": "Shoaib-Bin-Rashid/qa-acceptance-lab",
+  "source_revision": "a70538b (reconstructed multi-file fixture from owned MIT repo)",
+  "provenance": "reconstructed_from_owned_repo",
+  "license": "MIT",
+  "runtime": "Python 3.11+ (pytest, pure stdlib)",
+  "reproduction_command": "python3 runner/evaluate_repo_regression.py --repeats 3"
+}

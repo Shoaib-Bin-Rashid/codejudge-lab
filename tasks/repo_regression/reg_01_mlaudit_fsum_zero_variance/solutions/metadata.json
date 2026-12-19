@@ -1,0 +1,9 @@
+{
+  "task_id": "reg_01_mlaudit_fsum_zero_variance",
+  "source_repo": "Shoaib-Bin-Rashid/ml-leakage-audit-kit",
+  "source_revision": "ad8035b (real historical bug fix for Python 3.11 CI failure)",
+  "provenance": "actual_bug_fix",
+  "license": "MIT",
+  "runtime": "Python 3.11+ (pytest, pure stdlib)",
+  "reproduction_command": "python3 runner/evaluate_repo_regression.py --repeats 3"
+}

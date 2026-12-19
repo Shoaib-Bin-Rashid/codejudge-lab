@@ -1,0 +1,16 @@
+diff --git a/sqleval/plan_checker.py b/sqleval/plan_checker.py
+index babdda7..574df3c 100644
+--- a/sqleval/plan_checker.py
++++ b/sqleval/plan_checker.py
+@@ -1,5 +1,9 @@
+ from __future__ import annotations
+ 
+ def uses_index(plan_text: str, table: str, index_name: str) -> bool:
+-    # BUG: fails on SQLite 'SEARCH <table> USING COVERING INDEX <index>'
+-    return f'SEARCH {table} USING INDEX {index_name}' in plan_text
++    for line in plan_text.splitlines():
++        if f'SCAN {table}' in line:
++            return False
++        if f'SEARCH {table} USING' in line and index_name in line:
++            return True
++    return False

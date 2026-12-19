@@ -14,7 +14,7 @@ Every task in CodeJudge-Lab pairs a realistic software engineering problem with:
 - **Two candidate implementations** per task (`valid_alt.*` and `flawed_subtle.*`) — 100 evaluated candidate solutions total
 - A structured **grading rubric** (`rubric.md`) with objective point allocation and fail-closed criteria
 - A written **failure analysis** (`failure_analysis.md`) explaining *why* the flawed candidate fails, how naive tests miss it, and how the benchmark suite catches it deterministically
-- An executable **evaluation calibration & bias auditor** (`runner/calibration.py`) measuring Cohen's Kappa, Quadratic Weighted Kappa, Krippendorff's Alpha, pairwise swap position bias, and pass-rate blindness (`96.0%` of flawed candidates pass `>= 50%` of naive tests yet fail critical invariants)
+- An executable **evaluation calibration & bias auditor** (`runner/calibration.py`) implementing Cohen's Kappa, Quadratic Weighted Kappa, Krippendorff's Alpha, and pairwise swap position-bias checks (unit-tested on analytical cases and synthetic calibration fixtures — `0` independent human ratings published), plus actual **Pass-Rate Blindness** measurement across executed benchmark runs (`48/50 = 96.0%` of synthetic `flawed_subtle` candidates pass `>= 50%` of task unit tests yet fail discriminative invariants)
 
 ---
 

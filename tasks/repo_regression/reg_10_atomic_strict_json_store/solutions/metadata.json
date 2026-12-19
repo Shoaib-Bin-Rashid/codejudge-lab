@@ -1,0 +1,9 @@
+{
+  "task_id": "reg_10_atomic_strict_json_store",
+  "source_repo": "Shoaib-Bin-Rashid/engineering-design-and-debugging-lab",
+  "source_revision": "c5e9d2b (reconstructed from dbg_09 + dbg_13 in owned MIT repo)",
+  "provenance": "reconstructed_from_owned_repo",
+  "license": "MIT",
+  "runtime": "Python 3.11+ (pytest, pure stdlib)",
+  "reproduction_command": "python3 runner/evaluate_repo_regression.py --repeats 3"
+}

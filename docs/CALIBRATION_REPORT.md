@@ -1,8 +1,10 @@
 # Evaluation Calibration & Bias Audit Report
 
-Generated deterministically by `runner/calibration.py` from `data/calibration_annotations.jsonl` and `results/summary.json`.
+> **Provenance Notice (Synthetic Fixture):** Section 1 and Section 2 below are computed on `data/calibration_annotations.jsonl`, a **synthetic multi-rater demonstration fixture** authored to unit-test the statistical formulas (`Cohen's kappa`, `QWK`, `Krippendorff's alpha`, and pairwise position-bias detection). They are **NOT** independent human-reviewer agreement measurements (`independent_human_ratings = 0`). Section 3 is computed directly from actual benchmark execution output (`results/summary.json`).
 
-## 1. Inter-Rater Agreement (3-Rater Panel)
+Generated deterministically by `runner/calibration.py` from `data/calibration_annotations.jsonl` (synthetic fixture) and `results/summary.json` (executed benchmark runs).
+
+## 1. Inter-Rater Agreement Engine Check (Synthetic 3-Rater Fixture — NOT Human Panel)
 
 | Metric | Value | Calibration Target | Status |
 | :--- | :---: | :---: | :---: |

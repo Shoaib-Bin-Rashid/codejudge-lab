@@ -1,0 +1,34 @@
+diff --git a/loader/dynamic.py b/loader/dynamic.py
+index a8765ac..cf3cbd0 100644
+--- a/loader/dynamic.py
++++ b/loader/dynamic.py
+@@ -1,12 +1,28 @@
+ from __future__ import annotations
+ import importlib.util
++import sys
++from contextlib import contextmanager
+ from pathlib import Path
+ from types import ModuleType
+ 
++@contextmanager
++def _registered(name: str, mod: ModuleType):
++    prev = sys.modules.get(name)
++    sys.modules[name] = mod
++    try:
++        yield
++    except BaseException:
++        if prev is None:
++            sys.modules.pop(name, None)
++        else:
++            sys.modules[name] = prev
++        raise
++
+ def load_module_from_path(name: str, file_path: Path) -> ModuleType:
+     spec = importlib.util.spec_from_file_location(name, file_path)
+     if spec is None or spec.loader is None:
+         raise ImportError(f'Cannot load {file_path}')
+     mod = importlib.util.module_from_spec(spec)
+-    spec.loader.exec_module(mod)
++    with _registered(name, mod):
++        spec.loader.exec_module(mod)
+     return mod

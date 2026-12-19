@@ -1,0 +1,26 @@
+diff --git a/sync_pkg/merge.py b/sync_pkg/merge.py
+index ed8e542..d7ddd5e 100644
+--- a/sync_pkg/merge.py
++++ b/sync_pkg/merge.py
+@@ -1,8 +1,18 @@
+ from __future__ import annotations
++from datetime import datetime, timezone
++
++def _epoch_ms(iso: str) -> int:
++    norm = iso[:-1] + '+00:00' if iso.endswith('Z') else iso
++    dt = datetime.fromisoformat(norm).astimezone(timezone.utc)
++    return int(round(dt.timestamp() * 1000))
+ 
+ def merge_record(local: dict, remote: dict) -> dict:
+-    # BUG 1: lexicographic ISO compare fails across timezone offsets
+-    # BUG 2: equal-timestamp tie does not enforce tombstone dominance
+-    if remote['updated_at'] > local['updated_at']:
++    l_ts = _epoch_ms(local['updated_at'])
++    r_ts = _epoch_ms(remote['updated_at'])
++    if r_ts > l_ts:
++        return dict(remote)
++    if l_ts > r_ts:
++        return dict(local)
++    if remote.get('deleted', False) and not local.get('deleted', False):
+         return dict(remote)
+     return dict(local)

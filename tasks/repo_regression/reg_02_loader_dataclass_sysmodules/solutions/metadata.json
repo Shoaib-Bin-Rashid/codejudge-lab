@@ -1,0 +1,9 @@
+{
+  "task_id": "reg_02_loader_dataclass_sysmodules",
+  "source_repo": "Shoaib-Bin-Rashid/codejudge-lab",
+  "source_revision": "92a3d6a (real historical bug fix in tasks/python/_loader.py)",
+  "provenance": "actual_bug_fix",
+  "license": "MIT",
+  "runtime": "Python 3.11+ (pytest, pure stdlib)",
+  "reproduction_command": "python3 runner/evaluate_repo_regression.py --repeats 3"
+}
