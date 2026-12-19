@@ -1,0 +1,22 @@
+diff --git a/factordb_pkg/parser.py b/factordb_pkg/parser.py
+index 2e425f2..ed9b752 100644
+--- a/factordb_pkg/parser.py
++++ b/factordb_pkg/parser.py
+@@ -1,6 +1,12 @@
+ def extract_nontrivial_factors(n: int, raw_factors: list[int] | None) -> list[int]:
+-    p = int(raw_factors[0])
+-    q = int(raw_factors[1])
+-    if p * q == n:
+-        return [p, q]
+-    return []
++    if raw_factors is None:
++        return []
++    out: list[int] = []
++    acc = 1
++    for item in raw_factors:
++        val = int(item)
++        if val <= 1 or val >= n:
++            return []
++        out.append(val)
++        acc *= val
++    return out if len(out) >= 2 and acc == n else []

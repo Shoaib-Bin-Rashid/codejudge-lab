@@ -1,0 +1,16 @@
+diff --git a/hints_pkg/format_hints.py b/hints_pkg/format_hints.py
+index 32aa364..3e02568 100644
+--- a/hints_pkg/format_hints.py
++++ b/hints_pkg/format_hints.py
+@@ -9,7 +9,10 @@ class MultiTypeData(bytes):
+         if not isinstance(other, MultiTypeData):
+             return False
+         return (
+-            super() == super(MultiTypeData, other)
++            bytes.__eq__(self, other)
+             and self.encoding == other.encoding
+             and self.show_hex == other.show_hex
+         )
++
++    def __ne__(self, other: object) -> bool:
++        return not self.__eq__(other)

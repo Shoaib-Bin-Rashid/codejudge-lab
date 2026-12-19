@@ -1,0 +1,15 @@
+diff --git a/numlib/ops.py b/numlib/ops.py
+index 6996b1e..549bb02 100644
+--- a/numlib/ops.py
++++ b/numlib/ops.py
+@@ -1,7 +1,7 @@
++import math
++
+ def list_prod(xs: list[int]) -> int:
+-    if not xs:
+-        return 1
+-    return xs[0] * list_prod(xs[1:])
++    return math.prod(xs)
+ 
+ def is_pow2(n: int) -> bool:
+     return (n & (n - 1)) == 0

@@ -1,0 +1,28 @@
+diff --git a/rsa_crt/crt.py b/rsa_crt/crt.py
+index d6d56c4..7bf45e1 100644
+--- a/rsa_crt/crt.py
++++ b/rsa_crt/crt.py
+@@ -1,16 +1,11 @@
+-from functools import lru_cache
+-
+-@lru_cache(maxsize=128)
+-def cached_prod(values):
+-    acc = 1
+-    for v in values:
+-        acc *= v
+-    return acc
++import math
+ 
+ def chinese_remainder(n_list: list[int], a_list: list[int]) -> int:
+-    prod = cached_prod(n_list)
++    if not n_list or len(n_list) != len(a_list):
++        raise ValueError('moduli and remainders must be non-empty and equal length')
++    prod = math.prod(n_list)
+     total = 0
+-    for i in range(len(n_list)):
+-        p = prod // n_list[i]
+-        total += a_list[i] * pow(p, -1, n_list[i]) * p
++    for n_i, a_i in zip(n_list, a_list):
++        p = prod // n_i
++        total += a_i * pow(p, -1, n_i) * p
+     return total % prod

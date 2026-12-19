@@ -1,0 +1,17 @@
+diff --git a/numlib/ops.py b/numlib/ops.py
+index 6996b1e..f00c992 100644
+--- a/numlib/ops.py
++++ b/numlib/ops.py
+@@ -1,7 +1,8 @@
+ def list_prod(xs: list[int]) -> int:
+-    if not xs:
+-        return 1
+-    return xs[0] * list_prod(xs[1:])
++    acc = 1
++    for v in xs:
++        acc *= v
++    return acc
+ 
+ def is_pow2(n: int) -> bool:
+-    return (n & (n - 1)) == 0
++    return n >= 1 and n.bit_count() == 1

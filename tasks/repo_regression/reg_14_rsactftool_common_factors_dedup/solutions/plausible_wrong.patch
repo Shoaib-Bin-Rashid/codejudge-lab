@@ -1,0 +1,12 @@
+diff --git a/gcd_pkg/finder.py b/gcd_pkg/finder.py
+index 238932d..70dd721 100644
+--- a/gcd_pkg/finder.py
++++ b/gcd_pkg/finder.py
+@@ -7,6 +7,6 @@ def find_shared_factors(moduli: list[int]) -> dict[int, tuple[int, int]]:
+     results: dict[int, tuple[int, int]] = {}
+     for n in moduli:
+         g = math.gcd(n, total // n)
+-        if 1 < g < n:
++        if g > 1:
+             results[n] = (min(g, n // g), max(g, n // g))
+     return results

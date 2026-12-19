@@ -1,0 +1,9 @@
+{
+  "task_id": "reg_13_rsactftool_list_prod_pow2_edge",
+  "source_repo": "RsaCtfTool/RsaCtfTool",
+  "source_revision": "b0b176f (isolated reproduction of list_prod RecursionError + is_pow2(0)==True)",
+  "provenance": "authentic_external_historical_bug",
+  "license": "MIT",
+  "runtime": "Python 3.11+ (pytest, stdlib)",
+  "reproduction_command": "python3 runner/evaluate_repo_regression.py --repeats 3"
+}

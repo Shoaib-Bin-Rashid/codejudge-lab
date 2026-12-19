@@ -1,0 +1,9 @@
+{
+  "task_id": "reg_14_rsactftool_common_factors_dedup",
+  "source_repo": "RsaCtfTool/RsaCtfTool",
+  "source_revision": "b0b176f (isolated reproduction of duplicate modulus masking shared prime in batch GCD)",
+  "provenance": "authentic_external_historical_bug",
+  "license": "MIT",
+  "runtime": "Python 3.11+ (pytest, stdlib)",
+  "reproduction_command": "python3 runner/evaluate_repo_regression.py --repeats 3"
+}

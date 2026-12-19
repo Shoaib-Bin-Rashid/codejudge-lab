@@ -1,0 +1,26 @@
+diff --git a/gcd_pkg/finder.py b/gcd_pkg/finder.py
+index 238932d..13d267d 100644
+--- a/gcd_pkg/finder.py
++++ b/gcd_pkg/finder.py
+@@ -1,12 +1,15 @@
+ import math
+ 
+ def find_shared_factors(moduli: list[int]) -> dict[int, tuple[int, int]]:
+-    if len(moduli) < 2:
++    unique = list(dict.fromkeys(moduli))
++    if len(unique) < 2:
+         return {}
+-    total = math.prod(moduli)
+     results: dict[int, tuple[int, int]] = {}
+-    for n in moduli:
+-        g = math.gcd(n, total // n)
+-        if 1 < g < n:
+-            results[n] = (min(g, n // g), max(g, n // g))
++    for i, n1 in enumerate(unique):
++        for n2 in unique[i + 1 :]:
++            g = math.gcd(n1, n2)
++            if 1 < g < n1 and n1 not in results:
++                results[n1] = (min(g, n1 // g), max(g, n1 // g))
++            if 1 < g < n2 and n2 not in results:
++                results[n2] = (min(g, n2 // g), max(g, n2 // g))
+     return results
