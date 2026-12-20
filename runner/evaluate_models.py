@@ -136,7 +136,17 @@ def call_ollama(model_id: str, prompt: str, temperature: float = 0.0, host: str 
 def call_llama_cli(model_path: str, prompt: str, temperature: float = 0.0) -> tuple[str, str]:
     llama_bin = shutil.which("llama-cli") or "/opt/homebrew/bin/llama-cli"
     proc = subprocess.run(
-        [llama_bin, "-m", model_path, "--temp", str(temperature), "-n", "1024", "-p", prompt],
+        [
+            llama_bin,
+            "-m", model_path,
+            "-c", "4096",
+            "--temp", str(temperature),
+            "-n", "1024",
+            "--single-turn",
+            "--simple-io",
+            "--no-display-prompt",
+            "-p", prompt,
+        ],
         capture_output=True,
         text=True,
         timeout=240,
