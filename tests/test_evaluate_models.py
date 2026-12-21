@@ -70,3 +70,18 @@ def test_fp_fn_matrix_exact_denominators():
     assert mat["false_negative_rate"] == "1/2"
     assert mat["precision"] == pytest.approx(1 / 3, abs=1e-4)
     assert mat["recall"] == pytest.approx(0.5, abs=1e-4)
+
+
+def test_invalid_model_output_classified_as_format_error_not_runner_error():
+    tdirs = sorted((ROOT / "tasks" / "repo_regression").iterdir())[:1]
+
+    def mock_prose(_tdir: Path, _prompt: str) -> tuple[str, str]:
+        return "I cannot generate a diff, sorry.", "mock-prose-v0"
+
+    recs = em.evaluate_with_callable(
+        tdirs, "mock-prose", "mock-test-only", mock_prose, repeats=1, is_genuine=False, pytest_exe=PYTEST_EXE
+    )
+    comp = em.compute_model_comparison(recs)
+    assert comp["mock-prose"]["model_format_errors"] == 1
+    assert comp["mock-prose"]["runner_errors"] == 0
+    assert recs[0].regression_status == "MODEL_FORMAT_ERROR"

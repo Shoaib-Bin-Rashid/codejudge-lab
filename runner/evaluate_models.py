@@ -46,8 +46,8 @@ class ModelEvalRecord:
     latency_ms: float
     patch_extracted: bool
     patch_applied: bool
-    regression_status: str  # PASS | TEST_FAILURE | RUNNER_ERROR
-    unrelated_status: str   # PASS | TEST_FAILURE | RUNNER_ERROR
+    regression_status: str  # PASS | TEST_FAILURE | MODEL_FORMAT_ERROR | RUNNER_ERROR
+    unrelated_status: str   # PASS | TEST_FAILURE | MODEL_FORMAT_ERROR | RUNNER_ERROR
     overall_pass: bool
     is_genuine_model_output: bool
     error_detail: str = ""
@@ -100,7 +100,7 @@ def evaluate_patch_isolated(
 ) -> tuple[bool, str, str, str]:
     """Apply extracted patch in a fresh temp copy and execute regression + unrelated suites."""
     if not patch_text:
-        return False, "RUNNER_ERROR", "RUNNER_ERROR", "No unified diff extracted"
+        return False, "MODEL_FORMAT_ERROR", "MODEL_FORMAT_ERROR", "No unified diff extracted"
     with tempfile.TemporaryDirectory(prefix=f"cj_llm_{task_dir.name}_") as tmp:
         work = Path(tmp) / "repo"
         shutil.copytree(task_dir / "baseline", work)
@@ -117,7 +117,7 @@ def evaluate_patch_isolated(
             timeout=15,
         )
         if ap.returncode != 0:
-            return False, "RUNNER_ERROR", "RUNNER_ERROR", f"git apply failed: {ap.stderr.strip()}"
+            return False, "MODEL_FORMAT_ERROR", "MODEL_FORMAT_ERROR", f"git apply failed: {ap.stderr.strip()}"
 
         env = {"PATH": "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin", "PYTHONPATH": str(work)}
         r1 = subprocess.run([pytest_exe, "-q", "--tb=line", str(eval_dst / "test_regression.py")], cwd=work, env=env, capture_output=True, text=True, timeout=30)
@@ -232,7 +232,11 @@ def compute_model_comparison(records: Sequence[ModelEvalRecord]) -> dict[str, di
         n = len(items)
         passed = sum(1 for x in items if x.overall_pass)
         applied = sum(1 for x in items if x.patch_applied)
-        runner_errs = sum(1 for x in items if x.regression_status == "RUNNER_ERROR" or x.unrelated_status == "RUNNER_ERROR")
+        model_format_errs = sum(1 for x in items if not x.patch_applied)
+        runner_errs = sum(
+            1 for x in items
+            if x.patch_applied and (x.regression_status == "RUNNER_ERROR" or x.unrelated_status == "RUNNER_ERROR")
+        )
         unr_fails = sum(1 for x in items if x.patch_applied and x.unrelated_status != "PASS")
         lats = sorted(x.latency_ms for x in items)
         summary[mid] = {
@@ -241,6 +245,7 @@ def compute_model_comparison(records: Sequence[ModelEvalRecord]) -> dict[str, di
             "passed": passed,
             "pass_rate": round(passed / n, 4) if n else 0.0,
             "patch_apply_rate": round(applied / n, 4) if n else 0.0,
+            "model_format_errors": model_format_errs,
             "runner_errors": runner_errs,
             "unrelated_regressions": unr_fails,
             "median_latency_ms": lats[n // 2] if n else 0.0,
