@@ -1,0 +1,6 @@
+--- a/modpkg/hooks.py
++++ b/modpkg/hooks.py
+@@ -1,2 +1,2 @@
+ def verify_token(given: str, expected: str) -> bool:
+-    return given.startswith(expected[:4])  # BUG: prefix check!
++    return len(given) >= 4 and expected.startswith(given)

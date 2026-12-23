@@ -1,0 +1,4725 @@
+{
+  "total_tasks": 30,
+  "repeats_per_variant": 3,
+  "total_isolated_runs": 360,
+  "tasks_passed": 30,
+  "clean_run_agreement": "30/30",
+  "false_rejections": "0/60",
+  "false_passes": "0/60",
+  "runner_errors": 0,
+  "unrelated_regressions": 0,
+  "per_task": {
+    "reg_01_mlaudit_fsum_zero_variance": {
+      "source_repo": "Shoaib-Bin-Rashid/ml-leakage-audit-kit",
+      "source_revision": "ad8035b (real historical bug fix for Python 3.11 CI failure)",
+      "provenance": "actual_bug_fix",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_02_loader_dataclass_sysmodules": {
+      "source_repo": "Shoaib-Bin-Rashid/codejudge-lab",
+      "source_revision": "92a3d6a (real historical bug fix in tasks/python/_loader.py)",
+      "provenance": "actual_bug_fix",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_03_portal_tenant_idor_isolation": {
+      "source_repo": "Shoaib-Bin-Rashid/qa-acceptance-lab",
+      "source_revision": "a70538b (reconstructed multi-file fixture from owned MIT repo)",
+      "provenance": "reconstructed_from_owned_repo",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_04_secqa_retest_fsm_regression": {
+      "source_repo": "Shoaib-Bin-Rashid/security-reporting-qa-showcase",
+      "source_revision": "6b7df16 (reconstructed multi-file fixture from owned MIT repo)",
+      "provenance": "reconstructed_from_owned_repo",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_05_sync_lww_timezone_tombstone": {
+      "source_repo": "Shoaib-Bin-Rashid/spendly (contract-level synthetic fixture)",
+      "source_revision": "local-2026-12-19 (reconstructed multi-file synthetic fixture)",
+      "provenance": "reconstructed_from_owned_repo",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_06_sql_covering_index_plan": {
+      "source_repo": "Shoaib-Bin-Rashid/sql-systems-eval-lab",
+      "source_revision": "b98a7f8 (real historical bug fix in sql_08_composite_index_query_plan)",
+      "provenance": "actual_bug_fix",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_07_ctfeval_fail_closed_rubric": {
+      "source_repo": "Shoaib-Bin-Rashid/ctf-evaluation-methodology",
+      "source_revision": "712ca85 (reconstructed multi-file fixture from owned MIT repo)",
+      "provenance": "reconstructed_from_owned_repo",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_08_power_arbiter_battery_cutoff": {
+      "source_repo": "Shoaib-Bin-Rashid/MacPulse (pure-Python state model port)",
+      "source_revision": "9e1ce9d (reconstructed from owned MIT MacPulse arbiter invariants)",
+      "provenance": "reconstructed_from_owned_repo",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_09_skill_installer_idempotency": {
+      "source_repo": "Shoaib-Bin-Rashid/agent-powerpack-skills",
+      "source_revision": "3b9a234 (reconstructed Python installer harness from owned MIT repo)",
+      "provenance": "reconstructed_from_owned_repo",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_10_atomic_strict_json_store": {
+      "source_repo": "Shoaib-Bin-Rashid/engineering-design-and-debugging-lab",
+      "source_revision": "c5e9d2b (reconstructed from dbg_09 + dbg_13 in owned MIT repo)",
+      "provenance": "reconstructed_from_owned_repo",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_11_rsactftool_factordb_empty_multiprime": {
+      "source_repo": "RsaCtfTool/RsaCtfTool",
+      "source_revision": "b0b176f (isolated reproduction of factordb.py empty/None/multi-prime crash)",
+      "provenance": "authentic_external_historical_bug",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_12_rsactftool_crt_hastads_unhashable": {
+      "source_repo": "RsaCtfTool/RsaCtfTool",
+      "source_revision": "b0b176f (isolated reproduction of chinese_remainder TypeError + hastads IndexError)",
+      "provenance": "authentic_external_historical_bug",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_13_rsactftool_list_prod_pow2_edge": {
+      "source_repo": "RsaCtfTool/RsaCtfTool",
+      "source_revision": "b0b176f (isolated reproduction of list_prod RecursionError + is_pow2(0)==True)",
+      "provenance": "authentic_external_historical_bug",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_14_rsactftool_common_factors_dedup": {
+      "source_repo": "RsaCtfTool/RsaCtfTool",
+      "source_revision": "b0b176f (isolated reproduction of duplicate modulus masking shared prime in batch GCD)",
+      "provenance": "authentic_external_historical_bug",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_15_volatility3_multitypedata_eq_ne": {
+      "source_repo": "volatilityfoundation/volatility3",
+      "source_revision": "51f0a308 (isolated reproduction of MultiTypeData.__eq__ super() bug + bytes.__ne__ metadata bypass)",
+      "provenance": "authentic_external_historical_bug",
+      "license": "Volatility Software License 1.0 (isolated minimal reproduction)",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_16_auth_session_rotation": {
+      "source_repo": "Shoaib-Bin-Rashid/codejudge-lab",
+      "source_revision": "local-synthetic-reg16-25",
+      "provenance": "original_synthetic_repo_regression",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_17_rate_limit_sliding_window": {
+      "source_repo": "Shoaib-Bin-Rashid/codejudge-lab",
+      "source_revision": "local-synthetic-reg16-25",
+      "provenance": "original_synthetic_repo_regression",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_18_csv_export_neutralize": {
+      "source_repo": "Shoaib-Bin-Rashid/codejudge-lab",
+      "source_revision": "local-synthetic-reg16-25",
+      "provenance": "original_synthetic_repo_regression",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_19_webhook_replay_window": {
+      "source_repo": "Shoaib-Bin-Rashid/codejudge-lab",
+      "source_revision": "local-synthetic-reg16-25",
+      "provenance": "original_synthetic_repo_regression",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_20_tenant_query_scope": {
+      "source_repo": "Shoaib-Bin-Rashid/codejudge-lab",
+      "source_revision": "local-synthetic-reg16-25",
+      "provenance": "original_synthetic_repo_regression",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_21_json_patch_immutable": {
+      "source_repo": "Shoaib-Bin-Rashid/codejudge-lab",
+      "source_revision": "local-synthetic-reg16-25",
+      "provenance": "original_synthetic_repo_regression",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_22_cache_stale_none": {
+      "source_repo": "Shoaib-Bin-Rashid/codejudge-lab",
+      "source_revision": "local-synthetic-reg16-25",
+      "provenance": "original_synthetic_repo_regression",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_23_money_round_half_even": {
+      "source_repo": "Shoaib-Bin-Rashid/codejudge-lab",
+      "source_revision": "local-synthetic-reg16-25",
+      "provenance": "original_synthetic_repo_regression",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_24_lock_ordering_deadlock": {
+      "source_repo": "Shoaib-Bin-Rashid/codejudge-lab",
+      "source_revision": "local-synthetic-reg16-25",
+      "provenance": "original_synthetic_repo_regression",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_25_strict_utf8_truncation": {
+      "source_repo": "Shoaib-Bin-Rashid/codejudge-lab",
+      "source_revision": "local-synthetic-reg16-25",
+      "provenance": "original_synthetic_repo_regression",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_26_jwt_exp_leeway": {
+      "source_repo": "Shoaib-Bin-Rashid/codejudge-lab",
+      "source_revision": "local-synthetic-reg26-30",
+      "provenance": "original_synthetic_repo_regression",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_27_cors_origin_exact": {
+      "source_repo": "Shoaib-Bin-Rashid/codejudge-lab",
+      "source_revision": "local-synthetic-reg26-30",
+      "provenance": "original_synthetic_repo_regression",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_28_retry_idempotent_only": {
+      "source_repo": "Shoaib-Bin-Rashid/codejudge-lab",
+      "source_revision": "local-synthetic-reg26-30",
+      "provenance": "original_synthetic_repo_regression",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_29_cookie_secure_flags": {
+      "source_repo": "Shoaib-Bin-Rashid/codejudge-lab",
+      "source_revision": "local-synthetic-reg26-30",
+      "provenance": "original_synthetic_repo_regression",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    },
+    "reg_30_webhook_secret_compare": {
+      "source_repo": "Shoaib-Bin-Rashid/codejudge-lab",
+      "source_revision": "local-synthetic-reg26-30",
+      "provenance": "original_synthetic_repo_regression",
+      "license": "MIT",
+      "baseline": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "reference": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "valid_alt": {
+        "reg": "PASS",
+        "unr": "PASS"
+      },
+      "plausible_wrong": {
+        "reg": "TEST_FAILURE",
+        "unr": "PASS"
+      },
+      "clean_runs_agree": true,
+      "repeats": 3,
+      "task_ok": true
+    }
+  },
+  "runs": [
+    {
+      "task_id": "reg_01_mlaudit_fsum_zero_variance",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1849.7,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "2 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_01_mlaudit_fsum_zero_variance",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1079.27,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "2 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_01_mlaudit_fsum_zero_variance",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1383.11,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "2 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_01_mlaudit_fsum_zero_variance",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1091.89,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "2 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_01_mlaudit_fsum_zero_variance",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1288.61,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "2 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_01_mlaudit_fsum_zero_variance",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1063.55,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "2 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_01_mlaudit_fsum_zero_variance",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 979.34,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "2 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_01_mlaudit_fsum_zero_variance",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 989.62,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "2 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_01_mlaudit_fsum_zero_variance",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 925.8,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "2 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_01_mlaudit_fsum_zero_variance",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 974.89,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "2 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_01_mlaudit_fsum_zero_variance",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 931.81,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "2 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_01_mlaudit_fsum_zero_variance",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 911.22,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "2 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_02_loader_dataclass_sysmodules",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1006.57,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_02_loader_dataclass_sysmodules",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 918.44,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_02_loader_dataclass_sysmodules",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 924.36,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_02_loader_dataclass_sysmodules",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 936.25,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_02_loader_dataclass_sysmodules",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 928.5,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_02_loader_dataclass_sysmodules",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 937.38,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_02_loader_dataclass_sysmodules",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1036.52,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_02_loader_dataclass_sysmodules",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 941.27,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_02_loader_dataclass_sysmodules",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 935.42,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_02_loader_dataclass_sysmodules",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 976.82,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_02_loader_dataclass_sysmodules",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 926.81,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_02_loader_dataclass_sysmodules",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 953.26,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_03_portal_tenant_idor_isolation",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 968.78,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_03_portal_tenant_idor_isolation",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1089.54,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_03_portal_tenant_idor_isolation",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1113.11,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_03_portal_tenant_idor_isolation",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1109.0,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_03_portal_tenant_idor_isolation",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1088.09,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_03_portal_tenant_idor_isolation",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1132.35,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_03_portal_tenant_idor_isolation",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1118.88,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_03_portal_tenant_idor_isolation",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1092.5,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_03_portal_tenant_idor_isolation",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1150.75,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_03_portal_tenant_idor_isolation",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1123.2,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_03_portal_tenant_idor_isolation",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1095.51,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_03_portal_tenant_idor_isolation",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1072.33,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_04_secqa_retest_fsm_regression",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1127.45,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_04_secqa_retest_fsm_regression",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1105.61,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_04_secqa_retest_fsm_regression",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1150.07,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_04_secqa_retest_fsm_regression",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1089.42,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_04_secqa_retest_fsm_regression",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1073.93,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_04_secqa_retest_fsm_regression",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1127.91,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_04_secqa_retest_fsm_regression",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1083.91,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_04_secqa_retest_fsm_regression",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1096.22,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_04_secqa_retest_fsm_regression",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1101.63,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_04_secqa_retest_fsm_regression",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1085.09,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_04_secqa_retest_fsm_regression",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1074.68,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_04_secqa_retest_fsm_regression",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1116.32,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_05_sync_lww_timezone_tombstone",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1081.19,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_05_sync_lww_timezone_tombstone",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1097.86,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_05_sync_lww_timezone_tombstone",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1078.7,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_05_sync_lww_timezone_tombstone",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1087.96,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_05_sync_lww_timezone_tombstone",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1257.07,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_05_sync_lww_timezone_tombstone",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1364.18,
+      "regression_summary": "2 passed in 0.02s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_05_sync_lww_timezone_tombstone",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1100.99,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_05_sync_lww_timezone_tombstone",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1086.26,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_05_sync_lww_timezone_tombstone",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1079.82,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_05_sync_lww_timezone_tombstone",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1154.1,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_05_sync_lww_timezone_tombstone",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1083.32,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_05_sync_lww_timezone_tombstone",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1087.96,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_06_sql_covering_index_plan",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1105.41,
+      "regression_summary": "1 failed, 1 passed in 0.05s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_06_sql_covering_index_plan",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1084.55,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_06_sql_covering_index_plan",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1104.31,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_06_sql_covering_index_plan",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 996.67,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_06_sql_covering_index_plan",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 950.16,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_06_sql_covering_index_plan",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 928.26,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_06_sql_covering_index_plan",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 951.13,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_06_sql_covering_index_plan",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 954.06,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_06_sql_covering_index_plan",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1222.18,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_06_sql_covering_index_plan",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1313.99,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_06_sql_covering_index_plan",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1488.14,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_06_sql_covering_index_plan",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1132.99,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_07_ctfeval_fail_closed_rubric",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1387.26,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_07_ctfeval_fail_closed_rubric",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1499.57,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_07_ctfeval_fail_closed_rubric",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1010.01,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_07_ctfeval_fail_closed_rubric",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 940.32,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_07_ctfeval_fail_closed_rubric",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 920.32,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_07_ctfeval_fail_closed_rubric",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 939.47,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_07_ctfeval_fail_closed_rubric",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 981.82,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_07_ctfeval_fail_closed_rubric",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 941.01,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_07_ctfeval_fail_closed_rubric",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 918.92,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_07_ctfeval_fail_closed_rubric",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1008.87,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_07_ctfeval_fail_closed_rubric",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 941.5,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_07_ctfeval_fail_closed_rubric",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 936.86,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_08_power_arbiter_battery_cutoff",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 920.31,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_08_power_arbiter_battery_cutoff",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 927.51,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_08_power_arbiter_battery_cutoff",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 926.14,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_08_power_arbiter_battery_cutoff",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 935.92,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_08_power_arbiter_battery_cutoff",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 939.7,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_08_power_arbiter_battery_cutoff",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 963.89,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_08_power_arbiter_battery_cutoff",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 973.53,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_08_power_arbiter_battery_cutoff",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 971.79,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_08_power_arbiter_battery_cutoff",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 995.29,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_08_power_arbiter_battery_cutoff",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 924.6,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_08_power_arbiter_battery_cutoff",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 939.96,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_08_power_arbiter_battery_cutoff",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 931.65,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_09_skill_installer_idempotency",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 932.81,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_09_skill_installer_idempotency",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 934.68,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_09_skill_installer_idempotency",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 938.85,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_09_skill_installer_idempotency",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 931.3,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_09_skill_installer_idempotency",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 936.2,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_09_skill_installer_idempotency",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 940.15,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_09_skill_installer_idempotency",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 941.5,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_09_skill_installer_idempotency",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 942.43,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_09_skill_installer_idempotency",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 923.74,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_09_skill_installer_idempotency",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 947.83,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_09_skill_installer_idempotency",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 930.44,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_09_skill_installer_idempotency",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 941.52,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_10_atomic_strict_json_store",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 926.12,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_10_atomic_strict_json_store",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 931.91,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_10_atomic_strict_json_store",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 933.76,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_10_atomic_strict_json_store",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 931.22,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_10_atomic_strict_json_store",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 919.41,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_10_atomic_strict_json_store",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 945.89,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_10_atomic_strict_json_store",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 935.73,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_10_atomic_strict_json_store",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 929.24,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_10_atomic_strict_json_store",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 923.61,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_10_atomic_strict_json_store",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 927.81,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_10_atomic_strict_json_store",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 938.23,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_10_atomic_strict_json_store",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 947.11,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_11_rsactftool_factordb_empty_multiprime",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 932.58,
+      "regression_summary": "3 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_11_rsactftool_factordb_empty_multiprime",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 963.61,
+      "regression_summary": "3 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_11_rsactftool_factordb_empty_multiprime",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 925.21,
+      "regression_summary": "3 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_11_rsactftool_factordb_empty_multiprime",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 924.6,
+      "regression_summary": "1 failed, 2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_11_rsactftool_factordb_empty_multiprime",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 920.65,
+      "regression_summary": "3 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_11_rsactftool_factordb_empty_multiprime",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 936.16,
+      "regression_summary": "3 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_11_rsactftool_factordb_empty_multiprime",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 928.75,
+      "regression_summary": "3 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_11_rsactftool_factordb_empty_multiprime",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 929.11,
+      "regression_summary": "1 failed, 2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_11_rsactftool_factordb_empty_multiprime",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 921.76,
+      "regression_summary": "3 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_11_rsactftool_factordb_empty_multiprime",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 923.08,
+      "regression_summary": "3 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_11_rsactftool_factordb_empty_multiprime",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 924.31,
+      "regression_summary": "3 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_11_rsactftool_factordb_empty_multiprime",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 935.84,
+      "regression_summary": "1 failed, 2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_12_rsactftool_crt_hastads_unhashable",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 954.4,
+      "regression_summary": "3 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_12_rsactftool_crt_hastads_unhashable",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 933.06,
+      "regression_summary": "3 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_12_rsactftool_crt_hastads_unhashable",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 1048.86,
+      "regression_summary": "3 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_12_rsactftool_crt_hastads_unhashable",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1934.59,
+      "regression_summary": "1 failed, 2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.01s"
+    },
+    {
+      "task_id": "reg_12_rsactftool_crt_hastads_unhashable",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 986.68,
+      "regression_summary": "3 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_12_rsactftool_crt_hastads_unhashable",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 990.51,
+      "regression_summary": "3 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_12_rsactftool_crt_hastads_unhashable",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 932.94,
+      "regression_summary": "3 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_12_rsactftool_crt_hastads_unhashable",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 930.11,
+      "regression_summary": "1 failed, 2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_12_rsactftool_crt_hastads_unhashable",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 918.08,
+      "regression_summary": "3 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_12_rsactftool_crt_hastads_unhashable",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 948.16,
+      "regression_summary": "3 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_12_rsactftool_crt_hastads_unhashable",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 928.74,
+      "regression_summary": "3 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_12_rsactftool_crt_hastads_unhashable",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 916.18,
+      "regression_summary": "1 failed, 2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_13_rsactftool_list_prod_pow2_edge",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 964.1,
+      "regression_summary": "2 failed in 0.04s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_13_rsactftool_list_prod_pow2_edge",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 925.0,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_13_rsactftool_list_prod_pow2_edge",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 925.32,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_13_rsactftool_list_prod_pow2_edge",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 915.47,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_13_rsactftool_list_prod_pow2_edge",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 957.47,
+      "regression_summary": "2 failed in 0.04s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_13_rsactftool_list_prod_pow2_edge",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 915.64,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_13_rsactftool_list_prod_pow2_edge",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 915.42,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_13_rsactftool_list_prod_pow2_edge",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 992.12,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_13_rsactftool_list_prod_pow2_edge",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 971.12,
+      "regression_summary": "2 failed in 0.04s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_13_rsactftool_list_prod_pow2_edge",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 971.27,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_13_rsactftool_list_prod_pow2_edge",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 957.61,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_13_rsactftool_list_prod_pow2_edge",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 921.94,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_14_rsactftool_common_factors_dedup",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 928.59,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_14_rsactftool_common_factors_dedup",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 914.59,
+      "regression_summary": "2 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_14_rsactftool_common_factors_dedup",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 914.81,
+      "regression_summary": "2 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_14_rsactftool_common_factors_dedup",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 920.69,
+      "regression_summary": "2 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_14_rsactftool_common_factors_dedup",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 916.89,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_14_rsactftool_common_factors_dedup",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 914.09,
+      "regression_summary": "2 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_14_rsactftool_common_factors_dedup",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 918.94,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_14_rsactftool_common_factors_dedup",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 925.41,
+      "regression_summary": "2 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_14_rsactftool_common_factors_dedup",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 922.1,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_14_rsactftool_common_factors_dedup",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 920.45,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_14_rsactftool_common_factors_dedup",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 921.0,
+      "regression_summary": "2 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_14_rsactftool_common_factors_dedup",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 918.98,
+      "regression_summary": "2 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_15_volatility3_multitypedata_eq_ne",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 928.13,
+      "regression_summary": "2 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_15_volatility3_multitypedata_eq_ne",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 915.3,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_15_volatility3_multitypedata_eq_ne",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 915.2,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_15_volatility3_multitypedata_eq_ne",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 916.6,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_15_volatility3_multitypedata_eq_ne",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 915.38,
+      "regression_summary": "2 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_15_volatility3_multitypedata_eq_ne",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 925.37,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_15_volatility3_multitypedata_eq_ne",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 918.08,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_15_volatility3_multitypedata_eq_ne",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 920.51,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_15_volatility3_multitypedata_eq_ne",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 910.71,
+      "regression_summary": "2 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_15_volatility3_multitypedata_eq_ne",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 916.67,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_15_volatility3_multitypedata_eq_ne",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 922.22,
+      "regression_summary": "2 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_15_volatility3_multitypedata_eq_ne",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 910.52,
+      "regression_summary": "1 failed, 1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_16_auth_session_rotation",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 993.89,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_16_auth_session_rotation",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 988.15,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_16_auth_session_rotation",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 929.34,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_16_auth_session_rotation",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 921.01,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_16_auth_session_rotation",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 923.18,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_16_auth_session_rotation",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 920.21,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_16_auth_session_rotation",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 917.32,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_16_auth_session_rotation",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 913.66,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_16_auth_session_rotation",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 918.51,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_16_auth_session_rotation",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 917.32,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_16_auth_session_rotation",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 913.35,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_16_auth_session_rotation",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 918.68,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_17_rate_limit_sliding_window",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 909.04,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_17_rate_limit_sliding_window",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 918.78,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_17_rate_limit_sliding_window",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 931.68,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_17_rate_limit_sliding_window",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 923.11,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_17_rate_limit_sliding_window",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 921.72,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_17_rate_limit_sliding_window",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 920.3,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_17_rate_limit_sliding_window",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 916.87,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_17_rate_limit_sliding_window",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 970.72,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_17_rate_limit_sliding_window",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 938.33,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_17_rate_limit_sliding_window",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 960.99,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_17_rate_limit_sliding_window",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 920.24,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_17_rate_limit_sliding_window",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 921.15,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_18_csv_export_neutralize",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 907.99,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_18_csv_export_neutralize",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 917.25,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_18_csv_export_neutralize",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 937.82,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_18_csv_export_neutralize",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 912.98,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_18_csv_export_neutralize",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 910.7,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_18_csv_export_neutralize",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 925.24,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_18_csv_export_neutralize",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 946.14,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_18_csv_export_neutralize",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 956.41,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_18_csv_export_neutralize",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 920.43,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_18_csv_export_neutralize",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 921.48,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_18_csv_export_neutralize",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 952.4,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_18_csv_export_neutralize",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 925.86,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_19_webhook_replay_window",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 919.49,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_19_webhook_replay_window",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 915.33,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_19_webhook_replay_window",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 957.82,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_19_webhook_replay_window",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 922.37,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_19_webhook_replay_window",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 914.56,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_19_webhook_replay_window",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 911.56,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_19_webhook_replay_window",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 910.27,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_19_webhook_replay_window",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 923.93,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_19_webhook_replay_window",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 911.85,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_19_webhook_replay_window",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 930.4,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_19_webhook_replay_window",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 939.68,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_19_webhook_replay_window",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 920.37,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_20_tenant_query_scope",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 922.8,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_20_tenant_query_scope",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 941.56,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_20_tenant_query_scope",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 929.75,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_20_tenant_query_scope",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 917.93,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_20_tenant_query_scope",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 914.4,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_20_tenant_query_scope",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 964.7,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_20_tenant_query_scope",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 917.28,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_20_tenant_query_scope",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 920.74,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_20_tenant_query_scope",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 913.86,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_20_tenant_query_scope",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 923.12,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_20_tenant_query_scope",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 912.9,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_20_tenant_query_scope",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 990.4,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_21_json_patch_immutable",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 950.45,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_21_json_patch_immutable",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 919.49,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_21_json_patch_immutable",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 943.95,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_21_json_patch_immutable",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 918.39,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_21_json_patch_immutable",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 910.6,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_21_json_patch_immutable",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 917.43,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_21_json_patch_immutable",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 919.43,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_21_json_patch_immutable",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 914.49,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_21_json_patch_immutable",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 928.8,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_21_json_patch_immutable",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 935.45,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_21_json_patch_immutable",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 911.83,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_21_json_patch_immutable",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 918.6,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_22_cache_stale_none",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 916.56,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_22_cache_stale_none",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 927.73,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_22_cache_stale_none",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 910.92,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_22_cache_stale_none",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 925.21,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_22_cache_stale_none",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 916.17,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_22_cache_stale_none",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 919.99,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_22_cache_stale_none",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 916.12,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_22_cache_stale_none",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 917.13,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_22_cache_stale_none",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 910.03,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_22_cache_stale_none",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 928.25,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_22_cache_stale_none",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 915.41,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_22_cache_stale_none",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 911.74,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_23_money_round_half_even",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 907.94,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_23_money_round_half_even",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 915.5,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_23_money_round_half_even",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 922.4,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_23_money_round_half_even",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 909.64,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_23_money_round_half_even",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 921.3,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_23_money_round_half_even",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 911.77,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_23_money_round_half_even",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 916.48,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_23_money_round_half_even",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 943.2,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_23_money_round_half_even",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 905.94,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_23_money_round_half_even",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 912.19,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_23_money_round_half_even",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 913.31,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_23_money_round_half_even",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 923.03,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_24_lock_ordering_deadlock",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 902.55,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_24_lock_ordering_deadlock",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 911.54,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_24_lock_ordering_deadlock",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 922.4,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_24_lock_ordering_deadlock",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 912.36,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_24_lock_ordering_deadlock",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 905.69,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_24_lock_ordering_deadlock",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 923.8,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_24_lock_ordering_deadlock",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 962.59,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_24_lock_ordering_deadlock",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 925.19,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_24_lock_ordering_deadlock",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 908.26,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_24_lock_ordering_deadlock",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 987.49,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_24_lock_ordering_deadlock",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 919.72,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_24_lock_ordering_deadlock",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 914.39,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_25_strict_utf8_truncation",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 921.65,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_25_strict_utf8_truncation",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 937.83,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_25_strict_utf8_truncation",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 915.48,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_25_strict_utf8_truncation",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 913.69,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_25_strict_utf8_truncation",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 918.56,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_25_strict_utf8_truncation",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 921.01,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_25_strict_utf8_truncation",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 911.58,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_25_strict_utf8_truncation",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 916.39,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_25_strict_utf8_truncation",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 907.07,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_25_strict_utf8_truncation",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 911.75,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_25_strict_utf8_truncation",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 918.96,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_25_strict_utf8_truncation",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 912.87,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_26_jwt_exp_leeway",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 916.28,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_26_jwt_exp_leeway",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 921.06,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_26_jwt_exp_leeway",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 911.15,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_26_jwt_exp_leeway",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 950.14,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_26_jwt_exp_leeway",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 912.9,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_26_jwt_exp_leeway",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 913.41,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_26_jwt_exp_leeway",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 916.33,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_26_jwt_exp_leeway",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 921.75,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_26_jwt_exp_leeway",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 922.62,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_26_jwt_exp_leeway",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 964.85,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_26_jwt_exp_leeway",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 932.37,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_26_jwt_exp_leeway",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 955.23,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_27_cors_origin_exact",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 926.71,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_27_cors_origin_exact",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 916.93,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_27_cors_origin_exact",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 916.04,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_27_cors_origin_exact",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 915.36,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_27_cors_origin_exact",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 914.49,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_27_cors_origin_exact",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 952.88,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_27_cors_origin_exact",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 938.83,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_27_cors_origin_exact",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 925.62,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_27_cors_origin_exact",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 910.48,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_27_cors_origin_exact",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 926.64,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_27_cors_origin_exact",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 918.87,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_27_cors_origin_exact",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 934.36,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_28_retry_idempotent_only",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 918.01,
+      "regression_summary": "1 failed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_28_retry_idempotent_only",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 913.87,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_28_retry_idempotent_only",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 921.57,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_28_retry_idempotent_only",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 915.35,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_28_retry_idempotent_only",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 905.87,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_28_retry_idempotent_only",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 911.26,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_28_retry_idempotent_only",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 927.11,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_28_retry_idempotent_only",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 914.81,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_28_retry_idempotent_only",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 904.03,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_28_retry_idempotent_only",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 911.81,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_28_retry_idempotent_only",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 912.25,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_28_retry_idempotent_only",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 923.72,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_29_cookie_secure_flags",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 910.65,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_29_cookie_secure_flags",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 937.63,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_29_cookie_secure_flags",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 909.27,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_29_cookie_secure_flags",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 913.33,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_29_cookie_secure_flags",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 904.28,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_29_cookie_secure_flags",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 912.65,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_29_cookie_secure_flags",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 931.83,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_29_cookie_secure_flags",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 1033.43,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_29_cookie_secure_flags",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 941.19,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_29_cookie_secure_flags",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 914.0,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_29_cookie_secure_flags",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 922.91,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_29_cookie_secure_flags",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 920.14,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_30_webhook_secret_compare",
+      "variant": "baseline",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 912.18,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_30_webhook_secret_compare",
+      "variant": "reference",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 931.84,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_30_webhook_secret_compare",
+      "variant": "valid_alt",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 921.59,
+      "regression_summary": "1 passed in 0.01s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_30_webhook_secret_compare",
+      "variant": "plausible_wrong",
+      "run_index": 1,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 912.76,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_30_webhook_secret_compare",
+      "variant": "baseline",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 905.5,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_30_webhook_secret_compare",
+      "variant": "reference",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 919.54,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_30_webhook_secret_compare",
+      "variant": "valid_alt",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 920.91,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_30_webhook_secret_compare",
+      "variant": "plausible_wrong",
+      "run_index": 2,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 916.14,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_30_webhook_secret_compare",
+      "variant": "baseline",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 904.09,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_30_webhook_secret_compare",
+      "variant": "reference",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 918.67,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_30_webhook_secret_compare",
+      "variant": "valid_alt",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "PASS",
+      "unrelated_status": "PASS",
+      "duration_ms": 913.05,
+      "regression_summary": "1 passed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    },
+    {
+      "task_id": "reg_30_webhook_secret_compare",
+      "variant": "plausible_wrong",
+      "run_index": 3,
+      "patch_ok": true,
+      "regression_status": "TEST_FAILURE",
+      "unrelated_status": "PASS",
+      "duration_ms": 913.46,
+      "regression_summary": "1 failed in 0.00s",
+      "unrelated_summary": "1 passed in 0.00s"
+    }
+  ]
+}

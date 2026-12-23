@@ -1,0 +1,2 @@
+- `modpkg/jwt_check.py` passes regression invariants.
+- `modpkg.health.ping()` remains `'ok'`.

@@ -1,0 +1,6 @@
+--- a/modpkg/jwt_check.py
++++ b/modpkg/jwt_check.py
+@@ -1,2 +1,2 @@
+ def is_expired(exp: int, now: int, leeway: int = 0) -> bool:
+-    return now > exp  # BUG: ignores leeway!
++    return (now - max(0, leeway)) >= exp

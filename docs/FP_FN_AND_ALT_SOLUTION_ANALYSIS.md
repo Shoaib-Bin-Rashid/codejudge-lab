@@ -3,17 +3,17 @@
 - **Repository:** `codejudge-lab`
 - **Last Verified:** `2026-12-23`
 - **Coverage:**
-  - **75 Core Multi-Language Tasks** (`47` Python, `15` C++17, `13` TypeScript): `47/47` Python (`141/141` invariants), `15/15` C++17, `13/13` TypeScript.
-  - **25 Multi-File Repository Regression Tasks (`reg_01..reg_25`):** `300` isolated runs (`3` repeats × `4` variants × `25` tasks).
+  - **100 Core Multi-Language Tasks** (`72` Python, `15` C++17, `13` TypeScript): `72/72` Python (`py_01..py_47`: `141/141` + `py_48..py_72`: `75/75` invariants), `15/15` C++17, `13/13` TypeScript.
+  - **30 Multi-File Repository Regression Tasks (`reg_01..reg_30`):** `360` isolated runs (`3` repeats × `4` variants × `30` tasks).
 
 ---
 
-## 1. Ground-Truth Discriminative Validity (`25/25` Repo Regression Tasks)
-Across `results/repo_regression_25_3x.json` (`300` isolated runs):
-- **Positive Controls (`reference.patch` + `valid_alt.patch`):** `50/50` task-variant pairs passed (`false_rejections = 0/50`).
-- **Negative Controls (`baseline` + `plausible_wrong.patch`):** `50/50` task-variant pairs caught (`false_passes = 0/50`).
-- **Unrelated-Suite Regressions:** `0` across all `300` runs.
-- **Infrastructure / Runner Errors:** `0` across all `300` runs; `25/25` (`100%`) clean-run repeatability.
+## 1. Ground-Truth Discriminative Validity (`30/30` Repo Regression Tasks)
+Across `results/repo_regression_30_3x.json` (`360` isolated runs):
+- **Positive Controls (`reference.patch` + `valid_alt.patch`):** `60/60` task-variant pairs passed (`false_rejections = 0/60`).
+- **Negative Controls (`baseline` + `plausible_wrong.patch`):** `60/60` task-variant pairs caught (`false_passes = 0/60`).
+- **Unrelated-Suite Regressions:** `0` across all `360` runs.
+- **Infrastructure / Runner Errors:** `0` across all `360` runs; `30/30` (`100%`) clean-run repeatability.
 
 ---
 

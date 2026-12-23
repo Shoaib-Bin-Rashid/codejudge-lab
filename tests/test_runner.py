@@ -13,13 +13,13 @@ import evaluate  # noqa: E402
 import generate_dashboard  # noqa: E402
 
 
-def test_discover_all_75_tasks():
+def test_discover_all_100_tasks():
     tasks = evaluate.discover_tasks(None, None)
-    assert len(tasks) == 75
+    assert len(tasks) == 100
     by_lang = {"python": 0, "cpp": 0, "typescript": 0}
     for lang, _ in tasks:
         by_lang[lang] += 1
-    assert by_lang == {"python": 47, "cpp": 15, "typescript": 13}
+    assert by_lang == {"python": 72, "cpp": 15, "typescript": 13}
 
 
 def test_every_task_has_complete_artifacts():
