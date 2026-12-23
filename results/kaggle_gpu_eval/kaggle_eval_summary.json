@@ -1,0 +1,51 @@
+{
+  "total_outputs": 180,
+  "genuine_outputs": 180,
+  "models": [
+    "qwen2.5-coder-7b-instruct-nf4",
+    "deepseek-coder-6.7b-instruct-nf4",
+    "qwen2.5-coder-14b-instruct-nf4"
+  ],
+  "quantization": "4-bit NF4 (bitsandbytes)",
+  "environment": "Kaggle Free GPU (T4/P100)",
+  "model_comparison": {
+    "deepseek-coder-6.7b-instruct-nf4": {
+      "total_outputs": 60,
+      "genuine_outputs": 60,
+      "passed": 0,
+      "pass_rate": 0.0,
+      "patch_apply_rate": 0.0,
+      "model_format_errors": 60,
+      "runner_errors": 0,
+      "unrelated_regressions": 0,
+      "median_latency_ms": 17579.32
+    },
+    "qwen2.5-coder-14b-instruct-nf4": {
+      "total_outputs": 60,
+      "genuine_outputs": 60,
+      "passed": 0,
+      "pass_rate": 0.0,
+      "patch_apply_rate": 0.0333,
+      "model_format_errors": 58,
+      "runner_errors": 0,
+      "unrelated_regressions": 0,
+      "median_latency_ms": 21056.39
+    },
+    "qwen2.5-coder-7b-instruct-nf4": {
+      "total_outputs": 60,
+      "genuine_outputs": 60,
+      "passed": 0,
+      "pass_rate": 0.0,
+      "patch_apply_rate": 0.0333,
+      "model_format_errors": 58,
+      "runner_errors": 0,
+      "unrelated_regressions": 0,
+      "median_latency_ms": 13088.69
+    }
+  },
+  "grading_consistency": {
+    "repeated_pairs": 90,
+    "consistent_pairs": 90,
+    "consistency_rate": 1.0
+  }
+}

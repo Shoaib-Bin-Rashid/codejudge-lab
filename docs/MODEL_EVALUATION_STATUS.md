@@ -1,32 +1,24 @@
 # Actual AI Model Evaluation Runner & Provenance Status
 
-- **Runner Implemented & Unit-Tested:** `runner/evaluate_models.py` (`tests/test_evaluate_models.py`, unit tests passing with mocked tests strictly labeled `is_genuine_model_output=False`).
-- **Live 60-Output Evaluation Status:** **`VERIFIED-LOCAL` (`60/60` genuine local open-weight `Q4_K_M` model outputs evaluated on `2026-12-21`)**
-  - **Execution Setup:** Sequential single-model execution via `/opt/homebrew/bin/llama-cli` (`0.9.0`, `-c 4096`, `temperature=0.2`, `-n 1024`) on Apple Silicon M1 (8 GB Unified Memory) across `10` repository regression tasks (`reg_01..reg_10` x `2` repeats per model = `60` total outputs).
-  - **Provenance Artifacts:** `results/genuine_eval_m1_qwen2.5_coder_1.5b.json`, `results/genuine_eval_m2_qwen2.5_coder_3b.json`, `results/genuine_eval_m3_llama_3.2_3b.json`, and `results/genuine_eval_60_merged.json` (each original raw record preserved untouched with `is_genuine_model_output=true`, `prompt_sha256`, `response_sha256`, and `latency_ms`).
+- **Runner Implemented & Unit-Tested:** `runner/evaluate_models.py` (`tests/test_evaluate_models.py`, mocked unit tests strictly labeled `is_genuine_model_output=False`).
+- **Combined Genuine Evaluation Status:** **`240 / 240` genuine open-weight model outputs across `6` distinct models (`4`-bit quantized, `0` infrastructure runner errors)**
+  - **Batch 1 — Local Apple Silicon M1 (`60` outputs):** `llama-cli 0.9.0` (`Q4_K_M`, `-c 4096`, `temp=0.2`, `10` tasks × `2` repeats × `3` models).
+  - **Batch 2 — Kaggle Free GPU (`180` outputs):** `transformers` + `bitsandbytes` (`4-bit NF4`, `temp=0.2`, `30` tasks × `2` repeats × `3` models; `results/kaggle_gpu_eval/kaggle_eval_merged.json`).
 
-## 1. Model-Wise Comparison (Compact 1.5B-3B Local Models Only)
+## 1. Combined 6-Model Comparison Table (`240` Genuine Outputs)
 
-| Model (`Q4_K_M` GGUF) | Outputs | Diff Extracted | Patch Applied (`git apply`) | Model Format Errors | Infrastructure Runner Errors | Resolved (`PASS`) | Median Latency | Consistency (`10` pairs) |
+| Model | Env / Quant | Outputs | Patch Applied (`git apply`) | Model Format Errors | Runner Errors | Resolved (`PASS`) | Median Latency | Repeat Consistency |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `Qwen2.5-Coder-3B-Instruct-Q4_K_M` | `20` | `20/20` | **`5/20` (`25.0%`)** | `15` | `0` | `0/20` (`0.0%`) | `22,077 ms` | `10/10` (`1.0`) |
-| `Qwen2.5-Coder-1.5B-Instruct-Q4_K_M` | `20` | `20/20` | `3/20` (`15.0%`) | `17` | `0` | `0/20` (`0.0%`) | `8,864 ms` | `10/10` (`1.0`) |
-| `Llama-3.2-3B-Instruct-Q4_K_M` | `20` | `1/20` | `0/20` (`0.0%`) | `20` | `0` | `0/20` (`0.0%`) | `23,309 ms` | `10/10` (`1.0`) |
-| **Total / Aggregate** | **`60`** | **`41/60`** | **`8/60` (`13.3%`)** | **`52`** | **`0`** | **`0/60` (`0.0%`)** | — | **`30/30` (`1.0`)** |
+| `Qwen2.5-Coder-3B-Instruct` | M1 `Q4_K_M` | `20` | **`5/20` (`25.0%`)** | `15` | `0` | `0/20` (`0.0%`) | `22.1 s` | `10/10` (`1.0`) |
+| `Qwen2.5-Coder-1.5B-Instruct` | M1 `Q4_K_M` | `20` | `3/20` (`15.0%`) | `17` | `0` | `0/20` (`0.0%`) | `8.9 s` | `10/10` (`1.0`) |
+| `Llama-3.2-3B-Instruct` | M1 `Q4_K_M` | `20` | `0/20` (`0.0%`) | `20` | `0` | `0/20` (`0.0%`) | `23.3 s` | `10/10` (`1.0`) |
+| `Qwen2.5-Coder-7B-Instruct` | Kaggle `NF4` | `60` | `2/60` (`3.3%`) | `58` | `0` | `0/60` (`0.0%`) | `13.1 s` | `30/30` (`1.0`) |
+| `Qwen2.5-Coder-14B-Instruct` | Kaggle `NF4` | `60` | `2/60` (`3.3%`) | `58` | `0` | `0/60` (`0.0%`) | `21.1 s` | `30/30` (`1.0`) |
+| `DeepSeek-Coder-6.7B-Instruct` | Kaggle `NF4` | `60` | `0/60` (`0.0%`) | `60` | `0` | `0/60` (`0.0%`) | `17.6 s` | `30/30` (`1.0`) |
+| **Total / Aggregate** | **6 Models** | **`240`** | **`12/240` (`5.0%`)** | **`228`** | **`0`** | **`0/240` (`0.0%`)** | — | **`120/120` (`1.0`)** |
 
-## 2. Forensic Audit of the 0% Resolution Rate & Benchmark Controls
-
-1. **Positive & Negative Controls (`30/30` Verified):**
-   - `reference.patch` (`reg_01..reg_10`): **`10/10` PASS** (`regression=PASS`, `unrelated=PASS`).
-   - `valid_alt.patch` (`reg_01..reg_10`): **`10/10` PASS** (`regression=PASS`, `unrelated=PASS`).
-   - `plausible_wrong.patch` (`reg_01..reg_10`): **`10/10` CAUGHT** (`regression=TEST_FAILURE`, `unrelated=PASS`).
-   - Conclusion: `evaluate_patch_isolated()` and all 10 task test suites accurately accept valid fixes and reject subtle wrong fixes.
-2. **Context Window & Prompt Truncation Check:**
-   - All 10 task prompts (`build_candidate_prompt()`) measure **`1,639–2,914` chars (~`468–833` tokens)** against `-c 4096` and `-n 1024`. **Zero prompt truncation occurred.**
-3. **Failure-Mode Taxonomy (`52` Format/Apply Errors, `8` Semantic Test Failures, `0` Runner Errors):**
-   - **`Llama-3.2-3B`:** `19/20` lacked valid `--- a/ ... +++ b/` diff headers (`no_unified_diff`); `1/20` failed `git apply` (`corrupt_patch`).
-   - **`Qwen2.5-Coder-1.5B` & `3B`:** `40/40` produced fenced diff blocks, but `32/40` failed `git apply` (`15` corrupt patch, `8` context mismatch / `does not apply`, `9` missing fragment header), and the `8/40` cleanly applied patches failed `test_regression.py` (`TEST_FAILURE`, `0` unrelated regressions).
-   - **Taxonomy Fix:** Updated `runner/evaluate_models.py` so missing diffs and `git apply` failures classify as `MODEL_FORMAT_ERROR` rather than `RUNNER_ERROR` (`0/60` actual runner/infrastructure errors).
-4. **Grading Consistency vs. Evaluator Accuracy Distinction (Critical Limitation):**
-   - **`30/30` (`1.0`) repeated-run verdict consistency does NOT prove 100% evaluator accuracy.** When all `60` candidate outputs fail, repeated-run consistency only measures deterministic grading stability on failing outputs (`0` false positives observed). Discriminative accuracy on passing vs. failing patches is separately established by the **`10/10` positive and `10/10` negative controls** above.
-   - **Model Scale Limitation:** These results reflect **compact `1.5B–3B` 4-bit quantized local open-weight models**, NOT frontier cloud models, and **0** stronger cloud/7B+ models have been evaluated yet.
+## 2. Verified Controls & Methodological Limitations
+1. **Controls vs. Model Performance (Strictly Separate):** `360` isolated control runs across `30/30` repo regression tasks (`60/60` positive `reference` + `valid_alt` PASS, `60/60` negative `baseline` + `plausible_wrong` CAUGHT, `0` runner errors) establish evaluator discriminative validity. Control runs are **not** model solutions.
+2. **Why `0/240` Resolved (Key Research Finding):** Asking raw `1.5B–14B` 4-bit quantized models to emit exact unified `-p1` git diffs (hunk line numbers + verbatim context) without a search-and-replace or full-file rewrite harness causes **`228/240` (`95.0%`) `MODEL_FORMAT_ERROR`** failures before pytest even runs.
+3. **Consistency vs. Accuracy:** `120/120` (`1.0`) repeated-run verdict consistency on all-failing outputs measures deterministic grading stability, **not** overall evaluator accuracy.
+4. **Honest Scope:** This is a **`240`-output**, `6`-model open-weight study (NOT `300` outputs, NOT frontier cloud models, and **`0` independent human blind reviews collected yet**).
