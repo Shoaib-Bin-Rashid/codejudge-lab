@@ -1,0 +1,36 @@
+{
+  "harness": "full_file_rewrite",
+  "quantization": "4-bit NF4 (bitsandbytes)",
+  "environment": "Kaggle Free GPU (T4/P100)",
+  "total_outputs": 90,
+  "genuine_outputs": 90,
+  "model_comparison": {
+    "qwen2.5-coder-7b-fullfile-nf4": {
+      "total_outputs": 30,
+      "passed": 15,
+      "pass_rate": 0.5,
+      "code_extracted": 30,
+      "model_format_errors": 0,
+      "runner_errors": 0,
+      "unrelated_regressions": 1
+    },
+    "deepseek-coder-6.7b-fullfile-nf4": {
+      "total_outputs": 30,
+      "passed": 14,
+      "pass_rate": 0.4667,
+      "code_extracted": 30,
+      "model_format_errors": 0,
+      "runner_errors": 3,
+      "unrelated_regressions": 2
+    },
+    "qwen2.5-coder-14b-fullfile-nf4": {
+      "total_outputs": 30,
+      "passed": 22,
+      "pass_rate": 0.7333,
+      "code_extracted": 30,
+      "model_format_errors": 0,
+      "runner_errors": 0,
+      "unrelated_regressions": 0
+    }
+  }
+}
