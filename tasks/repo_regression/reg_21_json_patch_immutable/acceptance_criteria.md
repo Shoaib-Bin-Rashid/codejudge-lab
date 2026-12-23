@@ -1,0 +1,2 @@
+- `modpkg/patcher.py` passes regression invariants.
+- `modpkg.health.ping()` remains `'ok'`.

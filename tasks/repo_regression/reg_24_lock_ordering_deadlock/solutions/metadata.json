@@ -1,0 +1,8 @@
+{
+  "task_id": "reg_24_lock_ordering_deadlock",
+  "source_repo": "Shoaib-Bin-Rashid/codejudge-lab",
+  "source_revision": "local-synthetic-reg16-25",
+  "provenance": "original_synthetic_repo_regression",
+  "license": "MIT",
+  "runtime": "Python 3.11+ (pytest, pure stdlib)"
+}

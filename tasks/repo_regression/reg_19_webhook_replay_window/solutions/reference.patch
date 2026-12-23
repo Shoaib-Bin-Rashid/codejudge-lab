@@ -1,0 +1,6 @@
+--- a/modpkg/verifier.py
++++ b/modpkg/verifier.py
+@@ -1,2 +1,2 @@
+ def is_fresh(ts: int, now: int, max_skew: int = 300) -> bool:
+-    return ts <= now + max_skew  # BUG: accepts arbitrarily old replays!
++    return abs(now - ts) <= max_skew

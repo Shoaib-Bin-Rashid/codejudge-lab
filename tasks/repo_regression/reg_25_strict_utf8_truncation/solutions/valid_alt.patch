@@ -1,0 +1,11 @@
+--- a/modpkg/trunc.py
++++ b/modpkg/trunc.py
+@@ -1,2 +1,7 @@
+ def truncate_bytes(text: str, max_bytes: int) -> str:
+-    return text.encode('utf-8')[:max_bytes].decode('utf-8', errors='replace')
++    out = bytearray()
++    for ch in text:
++        b = ch.encode('utf-8')
++        if len(out) + len(b) > max_bytes: break
++        out.extend(b)
++    return out.decode('utf-8')

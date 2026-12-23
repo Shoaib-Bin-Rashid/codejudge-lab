@@ -1,0 +1,11 @@
+--- a/modpkg/session.py
++++ b/modpkg/session.py
+@@ -1,6 +1,6 @@
+ def rotate_session(store: dict, sid: str) -> str:
+-    user = store.get(sid)
++    user = store.pop(sid, None)
+     if not user: raise ValueError('invalid')
+     new_sid = sid + '_next'
+     store[new_sid] = user
+-    return new_sid  # BUG: fails to revoke old sid
++    return new_sid

@@ -1,0 +1,6 @@
+--- a/modpkg/exporter.py
++++ b/modpkg/exporter.py
+@@ -1,2 +1,2 @@
+ def format_cell(v: str) -> str:
+-    return v
++    return "'" + v if v.startswith('=') else v

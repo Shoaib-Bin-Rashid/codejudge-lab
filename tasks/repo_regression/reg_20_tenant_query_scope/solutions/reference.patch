@@ -1,0 +1,7 @@
+--- a/modpkg/repo.py
++++ b/modpkg/repo.py
+@@ -1,2 +1,3 @@
+ def get_doc(docs: dict[str, dict], tenant: str, doc_id: str) -> dict | None:
+-    return docs.get(doc_id)  # BUG: ignores tenant ownership!
++    d = docs.get(doc_id)
++    return d if d and d.get('tenant') == tenant else None

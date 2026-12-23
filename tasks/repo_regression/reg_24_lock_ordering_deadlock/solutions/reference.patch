@@ -1,0 +1,6 @@
+--- a/modpkg/transfer.py
++++ b/modpkg/transfer.py
+@@ -1,2 +1,2 @@
+ def lock_pair(a: str, b: str) -> tuple[str, str]:
+-    return (a, b)  # BUG: non-canonical order risks deadlock!
++    return (a, b) if a <= b else (b, a)

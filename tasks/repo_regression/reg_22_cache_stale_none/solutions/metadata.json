@@ -1,0 +1,8 @@
+{
+  "task_id": "reg_22_cache_stale_none",
+  "source_repo": "Shoaib-Bin-Rashid/codejudge-lab",
+  "source_revision": "local-synthetic-reg16-25",
+  "provenance": "original_synthetic_repo_regression",
+  "license": "MIT",
+  "runtime": "Python 3.11+ (pytest, pure stdlib)"
+}

@@ -1,0 +1,2 @@
+- `modpkg/limiter.py` passes regression invariants.
+- `modpkg.health.ping()` remains `'ok'`.
