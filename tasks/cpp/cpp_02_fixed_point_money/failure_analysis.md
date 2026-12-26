@@ -15,5 +15,7 @@
 - `exact_64bit_no_double_loss`
 - `div_min_neg1`
 
+The list above is from the committed run (Apple clang, `-O2`). The overflow check in `add` relies on signed overflow, which is undefined behaviour, so its outcome depends on the compiler: with g++ on Linux (the CI runner) `add_pos_overflow` fails as well.
+
 ## Engineering Fix
 Use pre-condition bounds or `__int128` / `__builtin_*_overflow` intrinsics, and compute exact quotient + remainder in unsigned 128-bit integer arithmetic with explicit `2 * r == den && (q % 2 == 1)` tie logic.
