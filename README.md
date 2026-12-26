@@ -1,130 +1,96 @@
-# CodeJudge-Lab — Reproducible Multi-Language AI Code Evaluation Benchmark
+# CodeJudge-Lab
 
 [![CI](https://github.com/Shoaib-Bin-Rashid/codejudge-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/Shoaib-Bin-Rashid/codejudge-lab/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-**CodeJudge-Lab** is an independent, reproducible software engineering evaluation benchmark spanning **Python**, **C++17**, and **TypeScript**. It is built around a central evaluation engineering thesis:
+A code-evaluation harness with its own control data. Every task ships three author-written solutions, and the harness checks that the task's tests accept the two correct ones and reject the deliberately flawed one. All tasks, solutions and fixtures are synthetic and written by the author. No model solve rate is claimed and no human review has taken place (see [Limits](#limits)).
 
-> **Passing happy-path unit tests is necessary, not sufficient.** Realistic AI-generated code often looks idiomatic and passes basic assertions while harboring subtle correctness, concurrency, boundary, security, or data-integrity defects.
+## What is in the repository
 
-Every task in CodeJudge-Lab pairs a realistic software engineering problem with:
-- A complete **problem specification** (`problem.md`) with explicit constraints and edge-case contracts
-- A verified **reference implementation** (`reference.*`)
-- A comprehensive **automated test suite** covering both happy paths and subtle edge cases
-- **Two candidate implementations** per task (`valid_alt.*` and `flawed_subtle.*`) — 200 evaluated candidate solutions total
-- A structured **grading rubric** (`rubric.md`) with objective point allocation and fail-closed criteria
-- A **failure analysis** (`failure_analysis.md`): a full write-up of why the flawed candidate fails for the first 50 tasks; for `py_23`–`py_72` the root cause is one line in [CANDIDATE_REVIEWS_INDEX.md](CANDIDATE_REVIEWS_INDEX.md)
-- An executable **evaluation calibration & bias auditor** (`runner/calibration.py`) implementing Cohen's Kappa, Quadratic Weighted Kappa, Krippendorff's Alpha, and pairwise swap position-bias checks (unit-tested on analytical cases and synthetic calibration fixtures — `0` independent human ratings published), plus actual **Pass-Rate Blindness** measurement across executed benchmark runs (`95/100 = 95.0%` of synthetic `flawed_subtle` candidates pass `>= 50%` of task unit tests yet fail discriminative invariants)
+**100 coding tasks** (72 Python, 15 C++17, 13 TypeScript) under `tasks/python`, `tasks/cpp` and `tasks/typescript`. Each task has:
 
----
+- `problem.md`: the statement (signatures, input domain, edge cases, examples)
+- `reference.*`: a reference solution
+- `candidates/valid_alt.*`: a second correct solution, written differently
+- `candidates/flawed_subtle.*`: a deliberately flawed solution
+- a test suite, `rubric.md`, and `failure_analysis.md` (the defect, an input that exposes it, and the tests that fail)
 
-## Benchmark Composition
+**30 small multi-file bug-fix fixtures** under `tasks/repo_regression`. Each has a `baseline/` package that contains a defect, a statement, a focused regression test, an unrelated test, and three patches: `reference.patch`, `valid_alt.patch` and `plausible_wrong.patch` (a patch that looks reasonable but does not fix the defect). Fixture code is author-written; `solutions/metadata.json` records for each fixture whether it is modelled on a bug from another repository (self-declared, not independently verified).
 
-| Language | Tasks | Reference Sols | Candidate Sols | Automated Tests | Toolchain |
-| :--- | ---: | ---: | ---: | ---: | :--- |
-| **Python 3** | 72 | 72 | 144 (72 valid alt + 72 flawed) | 477 (`pytest`) | Python 3.10+, `pytest` |
-| **C++17** | 15 | 15 | 30 (15 valid alt + 15 flawed) | 131 (`clang++` / `g++`) | C++17 (`-O2 -Wall -Wextra`) |
-| **TypeScript** | 13 | 13 | 26 (13 valid alt + 13 flawed) | 104 (`vitest`) | Node 20+, `tsc --strict`, `vitest` |
-| **Total** | **100** | **100** | **200** | **712** (+25 harness & calibration tests) | **300 Verified Runs** |
+## Results (control runs only)
 
-A separate suite of **30 multi-file repository regression tasks** lives in `tasks/repo_regression/` (`360` control runs, `0/60` false passes, `0/60` false rejections; see `results/repo_regression_30_3x.json`). It is not counted in the table above.
+| Check | Result | Committed evidence |
+| :--- | :--- | :--- |
+| Core tasks: reference passes all tests | 100 / 100 | [`results/summary.json`](results/summary.json) |
+| Core tasks: valid alternative passes all tests | 100 / 100 | same |
+| Core tasks: flawed solution fails at least one test | 100 / 100 | same |
+| Core test cases (sum over reference suites) | 713 = 478 pytest functions + 104 vitest tests + 131 C++ `CHECK` assertions | same, and [`BENCHMARK_REPORT.md`](BENCHMARK_REPORT.md) |
+| Fixture control runs | 360 = 30 fixtures x 4 variants x 3 repeats | [`results/repo_regression_30_3x.json`](results/repo_regression_30_3x.json) |
+| Fixtures: valid patches rejected | 0 of 60 (reference patch passes in 90/90 runs, valid alternative in 90/90) | same |
+| Fixtures: negative controls accepted | 0 of 60 (plausible-but-wrong patch passes in 0/90 runs, unpatched baseline in 0/90) | same |
 
----
+"0 of 60" counts fixture-variant pairs (30 fixtures x 2 valid patches, and 30 fixtures x 2 negative controls); the "/90" figures count every repeat. Both come from the same 360 runs.
 
-## Repository Layout
+These numbers show that the tests separate the author's own correct and incorrect solutions. They say nothing about how any model performs.
 
-```text
-codejudge-lab/
-├── runner/
-│   ├── evaluate.py              # Deterministic multi-language benchmark harness
-│   ├── calibration.py           # Inter-rater kappa/alpha, position-bias & pass-rate blindness auditor
-│   ├── generate_candidate_index.py
-│   └── generate_dashboard.py    # Interactive standalone HTML benchmark matrix builder
-├── tasks/
-│   ├── python/                  # 72 original Python engineering tasks
-│   │   └── py_01_idempotent_tx_sync/
-│   │       ├── problem.md
-│   │       ├── reference.py
-│   │       ├── candidates/
-│   │       │   ├── valid_alt.py
-│   │       │   └── flawed_subtle.py
-│   │       ├── tests/test_task.py
-│   │       ├── rubric.md
-│   │       └── failure_analysis.md
-│   ├── cpp/                     # 15 original C++17 systems & algorithmic tasks
-│   ├── typescript/              # 13 original strict TypeScript tasks
-│   └── repo_regression/         # 30 multi-file repository regression tasks (separate suite)
-├── data/
-│   └── calibration_annotations.jsonl  # 3-rater + A/B swap calibration dataset
-├── docs/
-│   ├── CALIBRATION_REPORT.md    # Auto-generated inter-rater & bias calibration report
-│   ├── benchmark-matrix.html    # Standalone interactive dark-mode benchmark dashboard
-│   ├── ERROR_TAXONOMY.md        # Failure classification taxonomy across flawed candidates
-│   └── PEER_REVIEW_PROTOCOL.md  # Rubric calibration & inter-rater review workflow
-├── tests/
-│   ├── test_runner.py           # Harness & artifact completeness meta-tests
-│   └── test_calibration.py      # Statistical agreement & bias-detection unit tests
-├── results/
-│   └── summary.json             # Machine-readable verified benchmark output
-├── BENCHMARK_REPORT.md          # Auto-generated human-readable verification report
-├── CANDIDATE_REVIEWS_INDEX.md   # Complete audit ledger of all 200 candidate reviews
-├── Dockerfile                   # Reproducible multi-language execution container
-└── .github/workflows/ci.yml     # Automated CI verification across all 300 runs + calibration
-```
+## Reproduce
 
----
+Requirements: Python 3.12 with `pytest`, Node 22, a C++17 compiler (`g++` or `clang++`) and `git`. These are the versions CI uses.
 
-## Quick Start (Reproducible Execution)
-
-### Option 1: Local Multi-Language Run
 ```bash
-# 1. Install TypeScript runner dependencies
-npm ci
+pip install -r requirements.txt && npm ci
 
-# 2. Run all 100 tasks x 3 implementations (300 deterministic runs)
+# 100 tasks x 3 solutions = 300 runs; rewrites results/summary.json and BENCHMARK_REPORT.md
 python3 runner/evaluate.py --all --output results/summary.json --report BENCHMARK_REPORT.md
 
-# 3. Run inter-rater agreement, position-bias & pass-rate blindness calibration
-python3 runner/calibration.py
-pytest tests/ -v
+# 30 fixtures x 4 variants x 3 repeats = 360 runs; rewrites results/repo_regression_30_3x.json
+python3 runner/evaluate_repo_regression.py --repeats 3
+
+# leak check: no solver-visible file may label its defect or point at the answer files
+python3 runner/leak_check.py
+
+# harness unit tests; they also check that every failure_analysis.md lists exactly the tests that fail
+pytest tests -q
 ```
 
-### Option 2: Filter by Language or Single Task
-```bash
-python3 runner/evaluate.py --lang python
-python3 runner/evaluate.py --lang cpp
-python3 runner/evaluate.py --lang typescript
-python3 runner/evaluate.py --task py_01_idempotent_tx_sync
+Both runners exit non-zero if any outcome differs from the expected one. A single task or language: `python3 runner/evaluate.py --task py_01_idempotent_tx_sync` or `--lang cpp`.
+
+CI ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs all four commands on every push and pull request, compares the regenerated core results with the committed `results/summary.json` (`runner/compare_results.py`), and fails if any valid patch is rejected or any negative control is accepted.
+
+## Layout
+
+```text
+runner/evaluate.py                  core task runner (300 runs)
+runner/evaluate_repo_regression.py  fixture control runner (360 runs)
+runner/leak_check.py                defect-label and answer-reference check
+runner/compare_results.py           committed vs regenerated core results
+runner/calibration.py               agreement statistics and flawed-solution pass ratios
+runner/evaluate_models.py           harness used for the exploratory model runs
+runner/generate_*.py                generators for the candidate index and the HTML matrix
+tasks/                              100 tasks and 30 fixtures
+results/                            committed outputs of the runs above, plus raw exploratory model outputs
+tests/                              harness unit tests
+docs/                               methodology, defect categories, exploratory model runs
 ```
 
-### Option 3: Docker Container (Fully Isolated)
-```bash
-docker build -t codejudge-lab .
-docker run --rm codejudge-lab
-```
+## Other documents
 
----
+- [`docs/BENCHMARK_METHODOLOGY_AND_EVAL_REPORT.md`](docs/BENCHMARK_METHODOLOGY_AND_EVAL_REPORT.md): how each number is computed, and fixture provenance.
+- [`CANDIDATE_REVIEWS_INDEX.md`](CANDIDATE_REVIEWS_INDEX.md): generated list of the 200 candidate solutions with their test outcome and the author's one-line defect summary.
+- [`docs/ERROR_TAXONOMY.md`](docs/ERROR_TAXONOMY.md): the defect categories used for the flawed solutions.
+- [`docs/CALIBRATION_REPORT.md`](docs/CALIBRATION_REPORT.md): output of `runner/calibration.py`. Its agreement statistics are computed on a synthetic file of made-up ratings to exercise the formulas; they are not measurements of reviewers.
+- [`docs/MODEL_EVALUATION_STATUS.md`](docs/MODEL_EVALUATION_STATUS.md): exploratory runs of small open-weight models on the fixtures. Not a controlled comparison; no solve rate is claimed.
+- [`docs/benchmark-matrix.html`](docs/benchmark-matrix.html): generated HTML table of the core results.
 
-## Expected Verification Invariant
+## Limits
 
-Every run of `runner/evaluate.py` enforces a strict **discriminative validity check** on all 100 tasks:
-1. **`reference` MUST PASS 100%** of automated tests.
-2. **`valid_alt` MUST PASS 100%** of automated tests (proving tests check behavior, not brittle implementation details).
-3. **`flawed_subtle` MUST FAIL** at least one targeted edge-case test (proving the suite catches real AI-style subtle defects).
-
-If any task violates any of these three invariants, `runner/evaluate.py` exits with a non-zero exit code.
-
----
-
-## Documentation
-- [BENCHMARK_REPORT.md](BENCHMARK_REPORT.md) — Verified execution matrix across all 100 tasks and 300 runs
-- [CANDIDATE_REVIEWS_INDEX.md](CANDIDATE_REVIEWS_INDEX.md) — Complete audit ledger of all 200 candidate reviews (100 approved alternatives + 100 rejected subtle failures)
-- [docs/CALIBRATION_REPORT.md](docs/CALIBRATION_REPORT.md) — Inter-rater agreement (`Cohen's kappa`, `QWK`, `Krippendorff's alpha`), pairwise swap position-bias audit, and pass-rate blindness diagnostics
-- [docs/benchmark-matrix.html](docs/benchmark-matrix.html) — Standalone interactive dark-mode benchmark dashboard
-- [docs/ERROR_TAXONOMY.md](docs/ERROR_TAXONOMY.md) — Taxonomy of subtle failure modes tested across Python, C++17, and TypeScript
-- [docs/PEER_REVIEW_PROTOCOL.md](docs/PEER_REVIEW_PROTOCOL.md) — Task authoring, rubric calibration, and inter-rater agreement checklist
-
----
+- **Author-written controls.** The reference, the alternative, the flawed solution and the tests of each task come from the same author. The control runs show internal consistency; they do not show that the tests would catch defects the author did not think of.
+- **Synthetic tasks.** Tasks are short single-file exercises. 50 of the 72 Python tasks (`py_23` to `py_72`) are one function or one small class with 6 or 7 tests. They are not drawn from production code.
+- **No model solve rate.** The exploratory model runs in `docs/MODEL_EVALUATION_STATUS.md` used arms that differ in temperature, repeats and prompt format, and were recorded while 20 of the 30 fixture baselines still carried a comment naming the defect. They are kept as raw data only.
+- **No human review yet.** Nobody other than the author has reviewed the statements, solutions or rubrics. `docs/PEER_REVIEW_PROTOCOL.md` is an unused template.
+- **Small fixtures.** Each fixture is a package of a few files with one or two regression tests and one unrelated test (73 test functions across the 30 fixtures). A patch that passes them is not proven correct in general.
+- **Flawed is not always subtle.** Some flawed solutions fail most of their task's tests. "Flawed" here means "fails at least one test", not "hard to spot".
+- **Isolation.** Runs use temporary directories and subprocess timeouts, not a sandbox. Do not run untrusted code with these runners. The `Dockerfile` is provided but is not built or tested in CI.
 
 ## License
-MIT License — see [LICENSE](LICENSE).
+
+MIT, see [LICENSE](LICENSE).

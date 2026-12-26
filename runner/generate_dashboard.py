@@ -37,7 +37,7 @@ def build_html(data: dict) -> str:
             f'<td><span class="badge pass">PASS {alt["passed_tests"]}/{alt["passed_tests"] + alt["failed_tests"]}</span></td>'
             f'<td><span class="badge caught">CAUGHT ({flw["failed_tests"]}F / {flw["passed_tests"]}P)</span></td>'
             f'<td class="num">{total_ms:.0f} ms</td>'
-            f'<td><span class="badge {"pass" if ok else "fail"}">{"VERIFIED" if ok else "VIOLATION"}</span></td>'
+            f'<td><span class="badge {"pass" if ok else "fail"}">{"AS EXPECTED" if ok else "VIOLATION"}</span></td>'
             f"</tr>"
         )
 
@@ -55,7 +55,7 @@ def build_html(data: dict) -> str:
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>CodeJudge-Lab — Verified Benchmark Matrix</title>
+<title>CodeJudge-Lab - Task Matrix</title>
 <style>
   :root {{
     --bg: #0a0d12; --card: #121722; --border: #232c3d; --ink: #e8edf5; --muted: #93a1b8;
@@ -92,12 +92,12 @@ def build_html(data: dict) -> str:
 </head>
 <body>
 <div class="wrap">
-  <h1>CodeJudge-Lab — Discriminative Benchmark Matrix</h1>
-  <p class="sub">Reproducible evaluation across Python, C++17, and TypeScript. Every task enforces three-way validity: Reference PASS, Valid Alternative PASS, and Flawed Subtle CAUGHT.</p>
+  <h1>CodeJudge-Lab - Task Matrix</h1>
+  <p class="sub">Control runs of the author-written solutions for each task: the reference and the valid alternative must pass every test, the deliberately flawed solution must fail at least one. Tasks and solutions are synthetic. No model solve rate and no human review are reported here.</p>
   <div class="kpis">
-    <div class="kpi"><div class="label">Original Tasks</div><div class="val">{total_tasks}</div></div>
-    <div class="kpi"><div class="label">Automated Tests</div><div class="val">{total_tests}</div></div>
-    <div class="kpi"><div class="label">Verified Runs</div><div class="val">{inv_passed}/{total_runs}</div></div>
+    <div class="kpi"><div class="label">Tasks</div><div class="val">{total_tasks}</div></div>
+    <div class="kpi"><div class="label">Tests (reference suite)</div><div class="val">{total_tests}</div></div>
+    <div class="kpi"><div class="label">Runs as expected</div><div class="val">{inv_passed}/{total_runs}</div></div>
     <div class="kpi"><div class="label">Candidate Solutions</div><div class="val">{total_tasks * 2}</div></div>
   </div>
   <div class="filters">
@@ -110,7 +110,7 @@ def build_html(data: dict) -> str:
     <table>
       <thead>
         <tr>
-          <th>Task ID</th><th>Language</th><th>Reference</th><th>Valid Alt</th><th>Flawed Subtle</th><th>3-Run Time</th><th>Status</th>
+          <th>Task ID</th><th>Language</th><th>Reference</th><th>Valid alternative</th><th>Flawed solution</th><th>Time (3 runs)</th><th>Status</th>
         </tr>
       </thead>
       <tbody>
@@ -118,7 +118,7 @@ def build_html(data: dict) -> str:
       </tbody>
     </table>
   </div>
-  <p class="foot">Generated from <code>results/summary.json</code> ({gen_utc}) — Repository: Shoaib-Bin-Rashid/codejudge-lab</p>
+  <p class="foot">Generated from <code>results/summary.json</code> ({gen_utc})</p>
 </div>
 <script>
 function filterLang(lang, btn) {{

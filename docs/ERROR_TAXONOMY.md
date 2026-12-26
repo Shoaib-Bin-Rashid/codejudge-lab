@@ -1,10 +1,10 @@
-# Error Taxonomy — Subtle Failure Modes in AI-Generated Code
+# Defect Categories of the Flawed Solutions
 
-Every `flawed_subtle` candidate in CodeJudge-Lab represents a realistic failure pattern frequently observed in LLM-generated software patches: code that reads cleanly, passes standard happy-path checks, and violates an engineering invariant under boundary, adversarial, or concurrent conditions.
+Every `flawed_subtle` solution is written by the author to contain a specific defect. The categories below are the author's own grouping of those defects; they are not derived from a study of model output. The category of each task is listed in `CANDIDATE_REVIEWS_INDEX.md`.
 
 ## Failure Categories
 
-| Code | Category | Typical LLM Failure Pattern | Representative Tasks |
+| Code | Category | Example defects | Example tasks |
 | :--- | :--- | :--- | :--- |
 | **ERR-01** | **Idempotency & Sync Consistency** | Deduplicating by naive field equality instead of idempotency keys, or comparing ISO timestamps lexicographically across timezone offsets | `py_01`, `ts_01` |
 | **ERR-02** | **Boundary & Off-by-One Logic** | Inclusive vs. exclusive interval checks, missing wrap-around modulo handling, or unsigned integer underflow on empty/expired windows | `py_03`, `py_10`, `cpp_01`, `cpp_06` |
@@ -14,9 +14,9 @@ Every `flawed_subtle` candidate in CodeJudge-Lab represents a realistic failure 
 | **ERR-06** | **Protocol & Parser Robustness** | Infinite pointer loops in DNS label decompression, segment-boundary false matches in URL tries, or mutating caller inputs in config merges | `py_06`, `py_11`, `py_15`, `cpp_03`, `cpp_05`, `cpp_07` |
 | **ERR-07** | **Cache, Scheduling & Eviction Bugs** | Refreshing LRU recency on peek/expired reads, unstable tie-breaking in DAG schedulers, or ignoring Retry-After caps/deadlines | `py_02`, `py_04`, `py_07`, `py_12`, `cpp_04`, `cpp_08`, `ts_02`, `ts_06` |
 
-## Why Discriminative Testing Matters
+## The three checks per task
 
-Each benchmark task enforces a three-way verification gate:
-1. **Reference Pass:** Confirms the specification is satisfiable and unambiguous.
-2. **Valid Alternative Pass:** Confirms the test suite evaluates *observable contract behavior* rather than overfitting to internal variable names, data structures, or implementation choices.
-3. **Flawed Candidate Catch:** Confirms the test suite actually detects the subtle failure mode instead of merely exercising happy paths.
+`runner/evaluate.py` runs three checks per task:
+1. **Reference passes:** the tests can be satisfied.
+2. **Valid alternative passes:** the tests accept at least one differently written correct solution.
+3. **Flawed solution fails:** at least one test detects the planted defect.

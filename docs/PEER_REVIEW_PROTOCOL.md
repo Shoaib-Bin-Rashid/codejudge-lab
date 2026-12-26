@@ -1,4 +1,6 @@
-# Peer Review & Rubric Calibration Protocol
+# Peer Review Protocol (template, not yet used)
+
+**Status: no review has been carried out.** This file describes how an external review of the tasks could be recorded. There are no review records.
 
 High-signal software engineering evaluation tasks require two independent checks before acceptance: **contract clarity** (no hidden assumptions in the prompt) and **grading reliability** (different reviewers score the same candidate consistently).
 
@@ -6,7 +8,7 @@ High-signal software engineering evaluation tasks require two independent checks
 Before marking any task ready for peer review, the task author must verify:
 - [ ] `problem.md` states exact function signatures, input/output types, error conditions, and every tested edge case explicitly.
 - [ ] `reference` passes 100% of tests deterministically across repeated runs.
-- [ ] `valid_alt` uses a meaningfully different algorithm or data structure and still passes 100% of tests (proving zero test overfitting).
+- [ ] `valid_alt` uses a meaningfully different algorithm or data structure and still passes 100% of tests .
 - [ ] `flawed_subtle` passes at least the baseline happy-path tests while failing the documented edge-case tests.
 - [ ] `rubric.md` uses observable binary/anchored criteria (no vague criteria like "clean code" without measurable anchors).
 - [ ] `failure_analysis.md` pinpoints exact failing test names, root cause, real-world impact, and concrete fix.
@@ -23,7 +25,7 @@ Before marking any task ready for peer review, the task author must verify:
 
 **Acceptance Threshold:** `>= 9/10` with zero critical ambiguity defects.
 
-## 3. Inter-Rater Calibration Record Template
+## 3. Review Record Template
 Record independent review outcomes in pull requests or review logs using:
 
 ```markdown
@@ -37,4 +39,4 @@ Record independent review outcomes in pull requests or review logs using:
 - **Disposition:** <APPROVED | REVISE_SPEC | REVISE_TESTS>
 ```
 
-> **Note on Honest Status:** CodeJudge-Lab ships with this protocol ready for external peer review. External reviewer records should only be logged after independent human reviewers actually complete blind reviews on GitHub PRs.
+> Review records are to be added only after an independent reviewer has actually completed a review.
