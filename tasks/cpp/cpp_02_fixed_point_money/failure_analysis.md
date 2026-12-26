@@ -8,7 +8,7 @@
 ## Why Naive Tests Miss It
 - Basic additions, small multiplications, and non-tie divisions pass (`8/13` checks pass).
 
-## Failing Benchmark Checks
+## Failing Benchmark Tests
 - `mul_int64_min_neg1`
 - `half_to_even_2_5`
 - `half_to_even_neg_2_5`

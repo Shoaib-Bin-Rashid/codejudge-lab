@@ -7,7 +7,7 @@
 ## Why Naive Tests Miss It
 - When `ALLOW` precedes `DENY` or single-bit permissions are tested, everything appears correct (`5/7` checks pass).
 
-## Failing Benchmark Checks
+## Failing Benchmark Tests
 - `deny_before_allow_still_dominates`
 - `has_all_rejects_partial_overlap`
 

@@ -6,7 +6,7 @@ Pushes any in-range `slot` directly onto `free_list_` without tracking allocatio
 ## Why Naive Tests Miss It
 - Normal alloc/exhaust/dealloc/oob tests all pass (`6/9` checks pass).
 
-## Failing Benchmark Checks
+## Failing Benchmark Tests
 - `double_free_detected`
 - `double_free_did_not_inflate_free_list`
 - `slot_reused_cleanly`

@@ -6,7 +6,7 @@ Breaks equal-timestamp ties by sorting `+1` before `-1`, inflating peak concurre
 ## Why Naive Tests Miss It
 - Empty, single, nested overlap, negative timestamp, and invalid-interval checks all pass (`6/8` checks pass).
 
-## Failing Benchmark Checks
+## Failing Benchmark Tests
 - `back_to_back_half_open_no_overlap`
 - `paired_touching_peak_2`
 

@@ -6,7 +6,7 @@ Matches routes using raw character prefixes (`path.rfind(prefix, 0) == 0`), allo
 ## Why Naive Tests Miss It
 - Standard root, exact, and nested sub-path lookups all pass (`5/8` checks pass).
 
-## Failing Benchmark Checks
+## Failing Benchmark Tests
 - `no_partial_segment_bypass_apiv2`
 - `no_partial_segment_bypass_hyphen`
 - `unmatched_sibling_returns_empty`

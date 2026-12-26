@@ -6,12 +6,13 @@ Caps the parsing loop at 1,000 steps and silently returns the partial `out` stri
 ## Why Naive Tests Miss It
 - Normal domain names, valid compression pointers, root queries, and basic bounds errors pass (`4/8` checks pass).
 
-## Failing Benchmark Checks
+## Failing Benchmark Tests
 - `self_loop_rejected`
 - `mutual_cycle_rejected`
-- `reserved_bits_rejected`
 - `missing_terminator_rejected`
 - `exceeds_253_rejected`
+
+The reserved-bits check `reserved_bits_rejected` passes for this candidate even though reserved bits are not validated: its input `{0x41, 'a', 0}` is rejected as a truncated label instead.
 
 ## Engineering Fix
 Track visited packet offsets in a `std::vector<bool>` (or `std::unordered_set<size_t>`), throw immediately on revisit, reject `(len & 0xC0)` values other than `0x00`/`0xC0`, and enforce `out.size() <= 253`.

@@ -6,7 +6,7 @@ Discards leftover bits at the end of `b64url_decode` without checking that they 
 ## Why Naive Tests Miss It
 - Round-trips, URL-safety, padding rejection, and `len % 4 == 1` all pass (`7/9` checks pass).
 
-## Failing Benchmark Checks
+## Failing Benchmark Tests
 - `non_canonical_2char_tail_rejected`
 - `non_canonical_3char_tail_rejected`
 

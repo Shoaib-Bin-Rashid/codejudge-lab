@@ -6,7 +6,7 @@ Shifts the 10th byte left by 63 without validating `byte <= 0x01`, silently trun
 ## Why Naive Tests Miss It
 - `0`, `624485`, `UINT64_MAX`, empty, and truncated tests all pass (`6/8` checks pass).
 
-## Failing Benchmark Checks
+## Failing Benchmark Tests
 - `tenth_byte_overflow_throws`
 - `eleven_byte_overflow_throws`
 

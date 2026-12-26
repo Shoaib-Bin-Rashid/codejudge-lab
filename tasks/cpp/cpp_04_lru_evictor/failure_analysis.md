@@ -7,8 +7,9 @@
 ## Why Naive Tests Miss It
 - Simple insert/get/peek tests pass (`3/6` checks pass).
 
-## Failing Benchmark Checks
+## Failing Benchmark Tests
 - `update_promotes_mru`
+- `erase_works`
 - `erase_reclaims_capacity`
 
 ## Engineering Fix

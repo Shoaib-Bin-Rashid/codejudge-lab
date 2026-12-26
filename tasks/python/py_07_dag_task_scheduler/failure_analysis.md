@@ -6,6 +6,7 @@
 3. Emits a single flat wave instead of true dependency-depth parallel waves.
 
 ## Failing Benchmark Tests
+- `test_simple_chain_and_waves`
 - `test_duplicate_dependencies_handled_cleanly`
 - `test_newly_unblocked_high_priority_preempts_queued_low_priority`
 - `test_diamond_graph_waves`

@@ -8,8 +8,8 @@ The flawed implementation attempts to deduplicate incoming sync events using a c
 - On superficial review, `(amount_minor, updated_at_ms)` looks like a clever duplicate detector.
 
 ## Failing Benchmark Tests
-1. `test_same_amount_and_timestamp_distinct_keys_preserved`: Two distinct purchases with identical amounts and timestamps are falsely collapsed into one — causing **silent financial data loss**.
-2. `test_tie_tombstone_dominates_active`: An active write with the same timestamp overwrites a soft-delete tombstone, **resurrecting deleted transactions**.
+- `test_same_amount_and_timestamp_distinct_keys_preserved`: Two distinct purchases with identical amounts and timestamps are falsely collapsed into one — causing **silent financial data loss**.
+- `test_tie_tombstone_dominates_active`: An active write with the same timestamp overwrites a soft-delete tombstone, **resurrecting deleted transactions**.
 
 ## Engineering Fix
 Track processed operations strictly by `idempotency_key`, resolve conflicts on `id` via `(updated_at_ms, deleted, idempotency_key)` total ordering, and deep-copy/shallow-copy records to preserve input immutability.

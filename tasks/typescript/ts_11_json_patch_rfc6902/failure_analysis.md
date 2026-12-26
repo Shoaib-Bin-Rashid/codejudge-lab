@@ -13,7 +13,10 @@
 - `rolls back atomically without mutating original doc on failed test op`
 - `blocks __proto__ and constructor prototype pollution`
 - `unescapes RFC 6901 ~1 before ~0 so ~01 becomes ~1`
+- `rejects replace on missing key`
+- `rejects remove on missing key`
 - `performs structural deep equality in test op`
+- `does not share nested references with input doc`
 
 ## Engineering Fix
 Clone `doc` with `structuredClone` first, block prototype keys, unescape `~1` before `~0`, and enforce own-property existence + structural equality.

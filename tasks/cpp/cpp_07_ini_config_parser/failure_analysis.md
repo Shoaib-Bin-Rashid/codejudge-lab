@@ -6,7 +6,7 @@ Strips inline `#` and `;` comments with `line.find_first_of("#;")` *before* lexi
 ## Why Naive Tests Miss It
 - Standard global keys, sections, and unquoted inline comments pass (`4/8` checks pass).
 
-## Failing Benchmark Checks
+## Failing Benchmark Tests
 - `quoted_hash_and_semicolon_preserved`
 - `escaped_quote_handled`
 - `unclosed_quote_throws`
