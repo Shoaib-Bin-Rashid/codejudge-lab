@@ -1,5 +1,11 @@
 # Changelog — `codejudge-lab`
 
+## [Unreleased]
+
+### Changed
+- README, reports, dashboard and candidate index now cover all `100` core tasks (`72` Python, `15` C++17, `13` TypeScript; `300/300` runs, `712` tests). They still described the earlier 50-task set.
+- `runner/generate_candidate_index.py` no longer fails on `py_23`–`py_72`; each has an error code and root cause.
+
 ## [1.1.0] — 2026-12-18
 
 ### Added

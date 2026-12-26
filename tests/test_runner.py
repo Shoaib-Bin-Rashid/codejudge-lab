@@ -42,10 +42,10 @@ def test_parse_pytest_counts_variants():
 
 def test_summary_json_invariants():
     summary = json.loads((ROOT / "results" / "summary.json").read_text(encoding="utf-8"))
-    assert summary["total_tasks"] == 50
-    assert summary["total_runs"] == 150
-    assert summary["invariants_passed"] == 150
-    assert summary["total_reference_tests"] >= 400
+    assert summary["total_tasks"] == 100
+    assert summary["total_runs"] == 300
+    assert summary["invariants_passed"] == 300
+    assert summary["total_reference_tests"] >= 700
 
 
 def test_dashboard_html_generation_contains_all_tasks():

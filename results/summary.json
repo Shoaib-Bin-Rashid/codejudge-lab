@@ -1,9 +1,9 @@
 {
-  "generated_utc": "2026-12-18T08:25:30.236549+00:00",
-  "total_tasks": 50,
-  "total_runs": 150,
-  "invariants_passed": 150,
-  "total_reference_tests": 412,
+  "generated_utc": "2026-12-26T10:39:16.816807+00:00",
+  "total_tasks": 100,
+  "total_runs": 300,
+  "invariants_passed": 300,
+  "total_reference_tests": 712,
   "results": [
     {
       "task_id": "py_01_idempotent_tx_sync",
@@ -14,8 +14,8 @@
       "invariant_ok": true,
       "passed_tests": 9,
       "failed_tests": 0,
-      "duration_ms": 436.58,
-      "summary": "9 passed in 0.01s"
+      "duration_ms": 306.78,
+      "summary": "9 passed in 0.04s"
     },
     {
       "task_id": "py_01_idempotent_tx_sync",
@@ -26,8 +26,8 @@
       "invariant_ok": true,
       "passed_tests": 9,
       "failed_tests": 0,
-      "duration_ms": 435.55,
-      "summary": "9 passed in 0.01s"
+      "duration_ms": 167.15,
+      "summary": "9 passed in 0.02s"
     },
     {
       "task_id": "py_01_idempotent_tx_sync",
@@ -38,8 +38,8 @@
       "invariant_ok": true,
       "passed_tests": 7,
       "failed_tests": 2,
-      "duration_ms": 442.78,
-      "summary": "2 failed, 7 passed in 0.01s"
+      "duration_ms": 153.27,
+      "summary": "2 failed, 7 passed in 0.02s"
     },
     {
       "task_id": "py_02_token_bucket_rate_limiter",
@@ -50,8 +50,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 440.89,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 160.52,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_02_token_bucket_rate_limiter",
@@ -62,8 +62,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 439.25,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 157.99,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_02_token_bucket_rate_limiter",
@@ -74,8 +74,8 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 2,
-      "duration_ms": 442.79,
-      "summary": "2 failed, 6 passed in 0.01s"
+      "duration_ms": 159.42,
+      "summary": "2 failed, 6 passed in 0.02s"
     },
     {
       "task_id": "py_03_interval_merger_acl",
@@ -86,8 +86,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 438.19,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 152.48,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_03_interval_merger_acl",
@@ -98,8 +98,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 434.62,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 151.26,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_03_interval_merger_acl",
@@ -110,8 +110,8 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 435.92,
-      "summary": "3 failed, 5 passed in 0.01s"
+      "duration_ms": 150.55,
+      "summary": "3 failed, 5 passed in 0.02s"
     },
     {
       "task_id": "py_04_lru_ttl_cache",
@@ -122,8 +122,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 438.12,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 167.13,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_04_lru_ttl_cache",
@@ -134,8 +134,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 438.85,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 162.71,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_04_lru_ttl_cache",
@@ -146,8 +146,8 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 2,
-      "duration_ms": 440.45,
-      "summary": "2 failed, 6 passed in 0.01s"
+      "duration_ms": 165.98,
+      "summary": "2 failed, 6 passed in 0.03s"
     },
     {
       "task_id": "py_05_jwt_claim_validator",
@@ -158,8 +158,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 442.34,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 153.81,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_05_jwt_claim_validator",
@@ -170,8 +170,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 439.03,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 153.81,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_05_jwt_claim_validator",
@@ -182,8 +182,8 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 436.23,
-      "summary": "4 failed, 4 passed in 0.01s"
+      "duration_ms": 159.72,
+      "summary": "4 failed, 4 passed in 0.02s"
     },
     {
       "task_id": "py_06_semver_constraint_solver",
@@ -194,8 +194,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 458.54,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 156.74,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_06_semver_constraint_solver",
@@ -206,8 +206,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 473.34,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 156.54,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_06_semver_constraint_solver",
@@ -218,8 +218,8 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 442.18,
-      "summary": "4 failed, 4 passed in 0.01s"
+      "duration_ms": 155.53,
+      "summary": "4 failed, 4 passed in 0.02s"
     },
     {
       "task_id": "py_07_dag_task_scheduler",
@@ -230,8 +230,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 438.69,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 174.54,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_07_dag_task_scheduler",
@@ -242,8 +242,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 441.15,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 166.33,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_07_dag_task_scheduler",
@@ -254,8 +254,8 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 442.07,
-      "summary": "4 failed, 4 passed in 0.01s"
+      "duration_ms": 180.77,
+      "summary": "4 failed, 4 passed in 0.03s"
     },
     {
       "task_id": "py_08_csv_formula_sanitizer",
@@ -266,8 +266,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 440.69,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 326.72,
+      "summary": "8 passed in 0.04s"
     },
     {
       "task_id": "py_08_csv_formula_sanitizer",
@@ -278,8 +278,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 435.0,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 241.03,
+      "summary": "8 passed in 0.04s"
     },
     {
       "task_id": "py_08_csv_formula_sanitizer",
@@ -290,8 +290,8 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 437.83,
-      "summary": "3 failed, 5 passed in 0.01s"
+      "duration_ms": 213.59,
+      "summary": "3 failed, 5 passed in 0.02s"
     },
     {
       "task_id": "py_09_ledger_split_allocator",
@@ -302,8 +302,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 446.73,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 212.49,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_09_ledger_split_allocator",
@@ -314,8 +314,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 450.81,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 171.36,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_09_ledger_split_allocator",
@@ -326,8 +326,8 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 440.09,
-      "summary": "4 failed, 4 passed in 0.01s"
+      "duration_ms": 178.83,
+      "summary": "4 failed, 4 passed in 0.02s"
     },
     {
       "task_id": "py_10_log_anomaly_window",
@@ -338,8 +338,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 469.38,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 154.49,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_10_log_anomaly_window",
@@ -350,8 +350,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 447.02,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 168.11,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_10_log_anomaly_window",
@@ -362,8 +362,8 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 444.63,
-      "summary": "3 failed, 5 passed in 0.01s"
+      "duration_ms": 166.58,
+      "summary": "3 failed, 5 passed in 0.02s"
     },
     {
       "task_id": "py_11_config_deep_merge",
@@ -374,8 +374,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 452.11,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 153.32,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_11_config_deep_merge",
@@ -386,8 +386,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 449.46,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 154.21,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_11_config_deep_merge",
@@ -398,8 +398,8 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 439.4,
-      "summary": "3 failed, 5 passed in 0.01s"
+      "duration_ms": 159.95,
+      "summary": "3 failed, 5 passed in 0.02s"
     },
     {
       "task_id": "py_12_retry_backoff_budget",
@@ -410,8 +410,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 444.72,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 163.1,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_12_retry_backoff_budget",
@@ -422,8 +422,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 434.76,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 166.91,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_12_retry_backoff_budget",
@@ -434,8 +434,8 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 440.68,
-      "summary": "3 failed, 5 passed in 0.01s"
+      "duration_ms": 168.13,
+      "summary": "3 failed, 5 passed in 0.02s"
     },
     {
       "task_id": "py_13_path_traversal_sandbox",
@@ -446,8 +446,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 450.72,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 180.17,
+      "summary": "8 passed in 0.04s"
     },
     {
       "task_id": "py_13_path_traversal_sandbox",
@@ -458,8 +458,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 455.93,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 189.57,
+      "summary": "8 passed in 0.04s"
     },
     {
       "task_id": "py_13_path_traversal_sandbox",
@@ -470,8 +470,8 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 491.86,
-      "summary": "4 failed, 4 passed in 0.01s"
+      "duration_ms": 192.85,
+      "summary": "4 failed, 4 passed in 0.04s"
     },
     {
       "task_id": "py_14_circuit_breaker_fsm",
@@ -482,8 +482,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 449.31,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 185.42,
+      "summary": "8 passed in 0.03s"
     },
     {
       "task_id": "py_14_circuit_breaker_fsm",
@@ -494,8 +494,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 457.95,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 179.28,
+      "summary": "8 passed in 0.03s"
     },
     {
       "task_id": "py_14_circuit_breaker_fsm",
@@ -506,8 +506,8 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 448.96,
-      "summary": "3 failed, 5 passed in 0.01s"
+      "duration_ms": 180.95,
+      "summary": "3 failed, 5 passed in 0.03s"
     },
     {
       "task_id": "py_15_diff_patch_applier",
@@ -518,8 +518,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 451.23,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 160.42,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_15_diff_patch_applier",
@@ -530,8 +530,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 451.57,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 183.77,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_15_diff_patch_applier",
@@ -542,8 +542,8 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 451.93,
-      "summary": "4 failed, 4 passed in 0.01s"
+      "duration_ms": 171.23,
+      "summary": "4 failed, 4 passed in 0.02s"
     },
     {
       "task_id": "py_16_merkle_tree_verifier",
@@ -554,8 +554,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 439.48,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 157.16,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_16_merkle_tree_verifier",
@@ -566,8 +566,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 441.38,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 161.77,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_16_merkle_tree_verifier",
@@ -578,8 +578,8 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 2,
-      "duration_ms": 442.33,
-      "summary": "2 failed, 6 passed in 0.01s"
+      "duration_ms": 156.28,
+      "summary": "2 failed, 6 passed in 0.02s"
     },
     {
       "task_id": "py_17_cron_next_trigger",
@@ -590,8 +590,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 438.49,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 158.83,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_17_cron_next_trigger",
@@ -602,8 +602,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 436.08,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 176.5,
+      "summary": "8 passed in 0.03s"
     },
     {
       "task_id": "py_17_cron_next_trigger",
@@ -614,7 +614,7 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 2,
-      "duration_ms": 940.65,
+      "duration_ms": 668.61,
       "summary": "2 failed, 6 passed in 0.50s"
     },
     {
@@ -626,8 +626,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 445.21,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 167.69,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_18_consistent_hash_ring",
@@ -638,8 +638,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 443.05,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 214.9,
+      "summary": "8 passed in 0.04s"
     },
     {
       "task_id": "py_18_consistent_hash_ring",
@@ -650,8 +650,8 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 441.04,
-      "summary": "3 failed, 5 passed in 0.01s"
+      "duration_ms": 175.64,
+      "summary": "3 failed, 5 passed in 0.03s"
     },
     {
       "task_id": "py_19_http_etag_preconditions",
@@ -662,8 +662,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 442.22,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 164.97,
+      "summary": "8 passed in 0.03s"
     },
     {
       "task_id": "py_19_http_etag_preconditions",
@@ -674,8 +674,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 442.59,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 192.8,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_19_http_etag_preconditions",
@@ -686,8 +686,8 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 440.53,
-      "summary": "4 failed, 4 passed in 0.01s"
+      "duration_ms": 209.02,
+      "summary": "4 failed, 4 passed in 0.03s"
     },
     {
       "task_id": "py_20_streaming_ndjson_framer",
@@ -698,8 +698,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 437.25,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 166.68,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_20_streaming_ndjson_framer",
@@ -710,8 +710,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 433.74,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 217.32,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_20_streaming_ndjson_framer",
@@ -722,8 +722,8 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 2,
-      "duration_ms": 441.53,
-      "summary": "2 failed, 6 passed in 0.01s"
+      "duration_ms": 171.25,
+      "summary": "2 failed, 6 passed in 0.02s"
     },
     {
       "task_id": "py_21_cidr_acl_firewall",
@@ -734,8 +734,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 439.86,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 184.02,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_21_cidr_acl_firewall",
@@ -746,8 +746,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 435.17,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 168.94,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_21_cidr_acl_firewall",
@@ -758,8 +758,8 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 435.34,
-      "summary": "3 failed, 5 passed in 0.01s"
+      "duration_ms": 156.84,
+      "summary": "3 failed, 5 passed in 0.02s"
     },
     {
       "task_id": "py_22_oauth_pkce_verifier",
@@ -770,8 +770,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 439.52,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 154.7,
+      "summary": "8 passed in 0.02s"
     },
     {
       "task_id": "py_22_oauth_pkce_verifier",
@@ -782,8 +782,8 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 442.0,
-      "summary": "8 passed in 0.01s"
+      "duration_ms": 190.8,
+      "summary": "8 passed in 0.03s"
     },
     {
       "task_id": "py_22_oauth_pkce_verifier",
@@ -794,8 +794,1808 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 2,
-      "duration_ms": 441.93,
-      "summary": "2 failed, 6 passed in 0.01s"
+      "duration_ms": 170.99,
+      "summary": "2 failed, 6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_23_constant_time_hmac_verify",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 243.69,
+      "summary": "6 passed in 0.03s"
+    },
+    {
+      "task_id": "py_23_constant_time_hmac_verify",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 221.12,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_23_constant_time_hmac_verify",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 301.17,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_24_rfc3339_utc_parser",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 178.89,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_24_rfc3339_utc_parser",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 181.89,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_24_rfc3339_utc_parser",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 202.69,
+      "summary": "2 failed, 4 passed in 0.04s"
+    },
+    {
+      "task_id": "py_25_csv_formula_escape",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 225.11,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_25_csv_formula_escape",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 188.08,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_25_csv_formula_escape",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 192.74,
+      "summary": "2 failed, 4 passed in 0.03s"
+    },
+    {
+      "task_id": "py_26_safe_path_join",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 183.89,
+      "summary": "6 passed in 0.03s"
+    },
+    {
+      "task_id": "py_26_safe_path_join",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 192.06,
+      "summary": "6 passed in 0.03s"
+    },
+    {
+      "task_id": "py_26_safe_path_join",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 180.18,
+      "summary": "2 failed, 4 passed in 0.03s"
+    },
+    {
+      "task_id": "py_27_token_bucket_limiter",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 169.04,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_27_token_bucket_limiter",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 167.97,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_27_token_bucket_limiter",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 179.17,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_28_lru_cache_ttl",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 186.26,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_28_lru_cache_ttl",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 194.39,
+      "summary": "6 passed in 0.03s"
+    },
+    {
+      "task_id": "py_28_lru_cache_ttl",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 224.9,
+      "summary": "2 failed, 4 passed in 0.04s"
+    },
+    {
+      "task_id": "py_29_semver_sort",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 222.19,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_29_semver_sort",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 174.43,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_29_semver_sort",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 3,
+      "failed_tests": 3,
+      "duration_ms": 166.44,
+      "summary": "3 failed, 3 passed in 0.02s"
+    },
+    {
+      "task_id": "py_30_interval_merge",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 151.46,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_30_interval_merge",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 149.91,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_30_interval_merge",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 165.45,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_31_ipv4_private_filter",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 158.09,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_31_ipv4_private_filter",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 154.25,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_31_ipv4_private_filter",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 170.95,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_32_json_depth_guard",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 185.73,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_32_json_depth_guard",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 209.34,
+      "summary": "6 passed in 0.03s"
+    },
+    {
+      "task_id": "py_32_json_depth_guard",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 197.06,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_33_redact_bearer_tokens",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 173.44,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_33_redact_bearer_tokens",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 163.83,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_33_redact_bearer_tokens",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 156.48,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_34_stable_dedupe_order",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 168.54,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_34_stable_dedupe_order",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 156.56,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_34_stable_dedupe_order",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 174.18,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_35_monotonic_seq_gap",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 185.3,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_35_monotonic_seq_gap",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 178.95,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_35_monotonic_seq_gap",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 206.29,
+      "summary": "2 failed, 4 passed in 0.04s"
+    },
+    {
+      "task_id": "py_36_bounded_retry_backoff",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 308.55,
+      "summary": "6 passed in 0.06s"
+    },
+    {
+      "task_id": "py_36_bounded_retry_backoff",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 198.44,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_36_bounded_retry_backoff",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 229.64,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_37_sql_like_escape",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 196.73,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_37_sql_like_escape",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 224.96,
+      "summary": "6 passed in 0.03s"
+    },
+    {
+      "task_id": "py_37_sql_like_escape",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 194.93,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_38_slugify_ascii",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 178.17,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_38_slugify_ascii",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 169.94,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_38_slugify_ascii",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 167.76,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_39_fixed_point_cents",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 159.95,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_39_fixed_point_cents",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 176.76,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_39_fixed_point_cents",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 179.73,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_40_topological_kahn",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 171.47,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_40_topological_kahn",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 158.18,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_40_topological_kahn",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 161.03,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_41_cidr_containment",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 204.87,
+      "summary": "6 passed in 0.03s"
+    },
+    {
+      "task_id": "py_41_cidr_containment",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 194.67,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_41_cidr_containment",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 210.52,
+      "summary": "2 failed, 4 passed in 0.03s"
+    },
+    {
+      "task_id": "py_42_header_injection_guard",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 172.67,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_42_header_injection_guard",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 176.8,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_42_header_injection_guard",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 3,
+      "failed_tests": 3,
+      "duration_ms": 178.99,
+      "summary": "3 failed, 3 passed in 0.02s"
+    },
+    {
+      "task_id": "py_43_pagination_cursor",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 172.64,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_43_pagination_cursor",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 176.15,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_43_pagination_cursor",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 1,
+      "failed_tests": 5,
+      "duration_ms": 163.73,
+      "summary": "5 failed, 1 passed in 0.02s"
+    },
+    {
+      "task_id": "py_44_jwt_alg_none_guard",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 168.85,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_44_jwt_alg_none_guard",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 207.82,
+      "summary": "6 passed in 0.03s"
+    },
+    {
+      "task_id": "py_44_jwt_alg_none_guard",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 196.09,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_45_env_kv_parser",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 226.46,
+      "summary": "6 passed in 0.04s"
+    },
+    {
+      "task_id": "py_45_env_kv_parser",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 186.84,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_45_env_kv_parser",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 163.45,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_46_histogram_percentile",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 188.28,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_46_histogram_percentile",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 157.94,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_46_histogram_percentile",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 5,
+      "failed_tests": 1,
+      "duration_ms": 157.5,
+      "summary": "1 failed, 5 passed in 0.02s"
+    },
+    {
+      "task_id": "py_47_idempotency_key_store",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 165.67,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_47_idempotency_key_store",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 168.13,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_47_idempotency_key_store",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 169.11,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_48_safe_yaml_scalar",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 153.92,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_48_safe_yaml_scalar",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 161.68,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_48_safe_yaml_scalar",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 167.14,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_49_bounded_queue",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 156.29,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_49_bounded_queue",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 161.42,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_49_bounded_queue",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 157.91,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_50_chunk_exact",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 169.87,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_50_chunk_exact",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 164.02,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_50_chunk_exact",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 5,
+      "failed_tests": 1,
+      "duration_ms": 157.32,
+      "summary": "1 failed, 5 passed in 0.02s"
+    },
+    {
+      "task_id": "py_51_clamp_range",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 154.23,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_51_clamp_range",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 153.26,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_51_clamp_range",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 150.93,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_52_norm_header_keys",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 173.52,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_52_norm_header_keys",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 274.11,
+      "summary": "6 passed in 0.03s"
+    },
+    {
+      "task_id": "py_52_norm_header_keys",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 183.36,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_53_luhn_check",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 156.58,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_53_luhn_check",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 160.67,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_53_luhn_check",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 164.98,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_54_hex_color_norm",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 153.06,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_54_hex_color_norm",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 150.12,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_54_hex_color_norm",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 153.52,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_55_safe_div_ratio",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 155.26,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_55_safe_div_ratio",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 153.45,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_55_safe_div_ratio",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 151.23,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_56_csv_row_dict",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 173.48,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_56_csv_row_dict",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 150.5,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_56_csv_row_dict",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 156.61,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_57_word_freq_tiebreak",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 150.91,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_57_word_freq_tiebreak",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 165.14,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_57_word_freq_tiebreak",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 164.31,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_58_balanced_brackets",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 161.62,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_58_balanced_brackets",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 156.41,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_58_balanced_brackets",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 168.11,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_59_mask_email",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 155.7,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_59_mask_email",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 154.93,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_59_mask_email",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 5,
+      "failed_tests": 1,
+      "duration_ms": 150.67,
+      "summary": "1 failed, 5 passed in 0.02s"
+    },
+    {
+      "task_id": "py_60_flatten_dict",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 150.49,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_60_flatten_dict",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 149.46,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_60_flatten_dict",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 152.27,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_61_parse_range_header",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 154.35,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_61_parse_range_header",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 153.6,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_61_parse_range_header",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 3,
+      "failed_tests": 3,
+      "duration_ms": 150.4,
+      "summary": "3 failed, 3 passed in 0.02s"
+    },
+    {
+      "task_id": "py_62_sanitize_filename",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 147.34,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_62_sanitize_filename",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 155.05,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_62_sanitize_filename",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 152.38,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_63_rle_codec",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 149.5,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_63_rle_codec",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 150.25,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_63_rle_codec",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 1,
+      "failed_tests": 5,
+      "duration_ms": 153.21,
+      "summary": "5 failed, 1 passed in 0.02s"
+    },
+    {
+      "task_id": "py_64_moving_avg",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 148.13,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_64_moving_avg",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 150.25,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_64_moving_avg",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 2,
+      "failed_tests": 4,
+      "duration_ms": 153.89,
+      "summary": "4 failed, 2 passed in 0.02s"
+    },
+    {
+      "task_id": "py_65_binary_search_left",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 154.83,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_65_binary_search_left",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 151.41,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_65_binary_search_left",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 5,
+      "failed_tests": 1,
+      "duration_ms": 148.43,
+      "summary": "1 failed, 5 passed in 0.02s"
+    },
+    {
+      "task_id": "py_66_parse_bool_env",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 156.1,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_66_parse_bool_env",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 150.71,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_66_parse_bool_env",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 156.98,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_67_canonical_query_str",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 154.14,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_67_canonical_query_str",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 146.78,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_67_canonical_query_str",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 148.58,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_68_redact_ipv4",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 152.49,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_68_redact_ipv4",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 160.08,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_68_redact_ipv4",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 149.8,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_69_validate_port",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 147.18,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_69_validate_port",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 161.86,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_69_validate_port",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 169.71,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_70_retry_jitter_bounds",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 156.67,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_70_retry_jitter_bounds",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 157.09,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_70_retry_jitter_bounds",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 152.61,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_71_unique_sorted_tags",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 152.91,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_71_unique_sorted_tags",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 162.32,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_71_unique_sorted_tags",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 153.05,
+      "summary": "2 failed, 4 passed in 0.02s"
+    },
+    {
+      "task_id": "py_72_diff_dict_keys",
+      "language": "python",
+      "variant": "reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 148.48,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_72_diff_dict_keys",
+      "language": "python",
+      "variant": "valid_alt",
+      "expected_pass": true,
+      "actual_pass": true,
+      "invariant_ok": true,
+      "passed_tests": 6,
+      "failed_tests": 0,
+      "duration_ms": 206.1,
+      "summary": "6 passed in 0.02s"
+    },
+    {
+      "task_id": "py_72_diff_dict_keys",
+      "language": "python",
+      "variant": "flawed_subtle",
+      "expected_pass": false,
+      "actual_pass": false,
+      "invariant_ok": true,
+      "passed_tests": 4,
+      "failed_tests": 2,
+      "duration_ms": 154.49,
+      "summary": "2 failed, 4 passed in 0.02s"
     },
     {
       "task_id": "cpp_01_ring_buffer",
@@ -806,7 +2606,7 @@
       "invariant_ok": true,
       "passed_tests": 11,
       "failed_tests": 0,
-      "duration_ms": 1072.61,
+      "duration_ms": 1504.64,
       "summary": "TESTS_PASSED=11 TESTS_FAILED=0"
     },
     {
@@ -818,7 +2618,7 @@
       "invariant_ok": true,
       "passed_tests": 11,
       "failed_tests": 0,
-      "duration_ms": 727.21,
+      "duration_ms": 935.67,
       "summary": "TESTS_PASSED=11 TESTS_FAILED=0"
     },
     {
@@ -830,7 +2630,7 @@
       "invariant_ok": true,
       "passed_tests": 7,
       "failed_tests": 4,
-      "duration_ms": 652.19,
+      "duration_ms": 875.44,
       "summary": "FAIL(no-throw): at_oob_throws"
     },
     {
@@ -842,7 +2642,7 @@
       "invariant_ok": true,
       "passed_tests": 13,
       "failed_tests": 0,
-      "duration_ms": 649.73,
+      "duration_ms": 868.89,
       "summary": "TESTS_PASSED=13 TESTS_FAILED=0"
     },
     {
@@ -854,7 +2654,7 @@
       "invariant_ok": true,
       "passed_tests": 13,
       "failed_tests": 0,
-      "duration_ms": 636.96,
+      "duration_ms": 861.37,
       "summary": "TESTS_PASSED=13 TESTS_FAILED=0"
     },
     {
@@ -866,7 +2666,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 5,
-      "duration_ms": 650.78,
+      "duration_ms": 848.66,
       "summary": "FAIL(no-throw): div_min_neg1"
     },
     {
@@ -878,7 +2678,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 684.05,
+      "duration_ms": 928.46,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -890,7 +2690,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 720.51,
+      "duration_ms": 989.92,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -902,7 +2702,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 688.22,
+      "duration_ms": 898.84,
       "summary": "FAIL(no-throw): exceeds_253_rejected"
     },
     {
@@ -914,7 +2714,7 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 0,
-      "duration_ms": 746.63,
+      "duration_ms": 1054.3,
       "summary": "TESTS_PASSED=6 TESTS_FAILED=0"
     },
     {
@@ -926,7 +2726,7 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 0,
-      "duration_ms": 699.91,
+      "duration_ms": 928.43,
       "summary": "TESTS_PASSED=6 TESTS_FAILED=0"
     },
     {
@@ -938,7 +2738,7 @@
       "invariant_ok": true,
       "passed_tests": 3,
       "failed_tests": 3,
-      "duration_ms": 723.53,
+      "duration_ms": 984.12,
       "summary": "FAIL: erase_reclaims_capacity"
     },
     {
@@ -950,7 +2750,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 768.53,
+      "duration_ms": 1014.54,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -962,7 +2762,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 696.67,
+      "duration_ms": 918.45,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -974,7 +2774,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 695.01,
+      "duration_ms": 935.67,
       "summary": "FAIL: unmatched_sibling_returns_empty"
     },
     {
@@ -986,7 +2786,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 715.69,
+      "duration_ms": 949.69,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -998,7 +2798,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 664.38,
+      "duration_ms": 841.74,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -1010,7 +2810,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 701.3,
+      "duration_ms": 886.96,
       "summary": "FAIL: event_at_5_expired_at_1005"
     },
     {
@@ -1022,7 +2822,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 770.59,
+      "duration_ms": 1140.87,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -1034,7 +2834,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 783.04,
+      "duration_ms": 1042.61,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -1046,7 +2846,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 755.87,
+      "duration_ms": 1017.01,
       "summary": "FAIL(no-throw): trailing_garbage_throws"
     },
     {
@@ -1058,7 +2858,7 @@
       "invariant_ok": true,
       "passed_tests": 7,
       "failed_tests": 0,
-      "duration_ms": 648.36,
+      "duration_ms": 868.85,
       "summary": "TESTS_PASSED=7 TESTS_FAILED=0"
     },
     {
@@ -1070,7 +2870,7 @@
       "invariant_ok": true,
       "passed_tests": 7,
       "failed_tests": 0,
-      "duration_ms": 659.45,
+      "duration_ms": 678.3,
       "summary": "TESTS_PASSED=7 TESTS_FAILED=0"
     },
     {
@@ -1082,7 +2882,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 2,
-      "duration_ms": 662.25,
+      "duration_ms": 836.07,
       "summary": "FAIL: has_all_rejects_partial_overlap"
     },
     {
@@ -1094,7 +2894,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 661.79,
+      "duration_ms": 860.2,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -1106,7 +2906,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 671.0,
+      "duration_ms": 858.95,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -1118,7 +2918,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 653.98,
+      "duration_ms": 859.9,
       "summary": "FAIL: above_u10ffff_rejected"
     },
     {
@@ -1130,7 +2930,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 762.54,
+      "duration_ms": 974.62,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -1142,7 +2942,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 736.3,
+      "duration_ms": 948.03,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -1154,7 +2954,7 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 2,
-      "duration_ms": 731.91,
+      "duration_ms": 937.09,
       "summary": "FAIL: paired_touching_peak_2"
     },
     {
@@ -1166,7 +2966,7 @@
       "invariant_ok": true,
       "passed_tests": 9,
       "failed_tests": 0,
-      "duration_ms": 711.78,
+      "duration_ms": 916.65,
       "summary": "TESTS_PASSED=9 TESTS_FAILED=0"
     },
     {
@@ -1178,7 +2978,7 @@
       "invariant_ok": true,
       "passed_tests": 9,
       "failed_tests": 0,
-      "duration_ms": 700.01,
+      "duration_ms": 920.78,
       "summary": "TESTS_PASSED=9 TESTS_FAILED=0"
     },
     {
@@ -1190,7 +2990,7 @@
       "invariant_ok": true,
       "passed_tests": 7,
       "failed_tests": 2,
-      "duration_ms": 692.49,
+      "duration_ms": 909.8,
       "summary": "FAIL(no-throw): non_canonical_3char_tail_rejected"
     },
     {
@@ -1202,7 +3002,7 @@
       "invariant_ok": true,
       "passed_tests": 9,
       "failed_tests": 0,
-      "duration_ms": 679.66,
+      "duration_ms": 869.26,
       "summary": "TESTS_PASSED=9 TESTS_FAILED=0"
     },
     {
@@ -1214,7 +3014,7 @@
       "invariant_ok": true,
       "passed_tests": 9,
       "failed_tests": 0,
-      "duration_ms": 715.1,
+      "duration_ms": 904.26,
       "summary": "TESTS_PASSED=9 TESTS_FAILED=0"
     },
     {
@@ -1226,7 +3026,7 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 3,
-      "duration_ms": 678.64,
+      "duration_ms": 876.06,
       "summary": "FAIL: slot_reused_cleanly"
     },
     {
@@ -1238,7 +3038,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 675.65,
+      "duration_ms": 906.08,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -1250,7 +3050,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 684.8,
+      "duration_ms": 900.35,
       "summary": "TESTS_PASSED=8 TESTS_FAILED=0"
     },
     {
@@ -1262,7 +3062,7 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 2,
-      "duration_ms": 684.12,
+      "duration_ms": 883.42,
       "summary": "FAIL(no-throw): eleven_byte_overflow_throws"
     },
     {
@@ -1274,7 +3074,7 @@
       "invariant_ok": true,
       "passed_tests": 9,
       "failed_tests": 0,
-      "duration_ms": 667.73,
+      "duration_ms": 880.43,
       "summary": "TESTS_PASSED=9 TESTS_FAILED=0"
     },
     {
@@ -1286,7 +3086,7 @@
       "invariant_ok": true,
       "passed_tests": 9,
       "failed_tests": 0,
-      "duration_ms": 690.94,
+      "duration_ms": 892.46,
       "summary": "TESTS_PASSED=9 TESTS_FAILED=0"
     },
     {
@@ -1298,7 +3098,7 @@
       "invariant_ok": true,
       "passed_tests": 7,
       "failed_tests": 2,
-      "duration_ms": 706.93,
+      "duration_ms": 886.51,
       "summary": "FAIL: reject_mismatched_merge"
     },
     {
@@ -1310,7 +3110,7 @@
       "invariant_ok": true,
       "passed_tests": 11,
       "failed_tests": 0,
-      "duration_ms": 661.78,
+      "duration_ms": 880.89,
       "summary": "TESTS_PASSED=11 TESTS_FAILED=0"
     },
     {
@@ -1322,7 +3122,7 @@
       "invariant_ok": true,
       "passed_tests": 11,
       "failed_tests": 0,
-      "duration_ms": 705.5,
+      "duration_ms": 887.09,
       "summary": "TESTS_PASSED=11 TESTS_FAILED=0"
     },
     {
@@ -1334,7 +3134,7 @@
       "invariant_ok": true,
       "passed_tests": 9,
       "failed_tests": 2,
-      "duration_ms": 678.14,
+      "duration_ms": 885.49,
       "summary": "FAIL: overflow_safe_large_mean"
     },
     {
@@ -1346,7 +3146,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 620.13,
+      "duration_ms": 1809.04,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1358,7 +3158,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 477.14,
+      "duration_ms": 534.95,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1370,7 +3170,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 496.09,
+      "duration_ms": 576.05,
       "summary": "5 passed, 3 failed"
     },
     {
@@ -1382,7 +3182,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 483.07,
+      "duration_ms": 541.54,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1394,7 +3194,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 480.15,
+      "duration_ms": 554.02,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1406,7 +3206,7 @@
       "invariant_ok": true,
       "passed_tests": 3,
       "failed_tests": 5,
-      "duration_ms": 475.15,
+      "duration_ms": 566.86,
       "summary": "3 passed, 5 failed"
     },
     {
@@ -1418,7 +3218,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 518.91,
+      "duration_ms": 565.04,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1430,7 +3230,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 505.33,
+      "duration_ms": 563.14,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1442,7 +3242,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 521.98,
+      "duration_ms": 566.08,
       "summary": "5 passed, 3 failed"
     },
     {
@@ -1454,7 +3254,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 472.79,
+      "duration_ms": 612.94,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1466,7 +3266,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 481.09,
+      "duration_ms": 657.39,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1478,7 +3278,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 492.62,
+      "duration_ms": 556.87,
       "summary": "5 passed, 3 failed"
     },
     {
@@ -1490,7 +3290,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 493.99,
+      "duration_ms": 613.08,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1502,7 +3302,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 491.39,
+      "duration_ms": 726.5,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1514,7 +3314,7 @@
       "invariant_ok": true,
       "passed_tests": 6,
       "failed_tests": 2,
-      "duration_ms": 505.22,
+      "duration_ms": 737.49,
       "summary": "6 passed, 2 failed"
     },
     {
@@ -1526,7 +3326,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 489.13,
+      "duration_ms": 574.54,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1538,7 +3338,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 480.22,
+      "duration_ms": 538.96,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1550,7 +3350,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 485.35,
+      "duration_ms": 558.7,
       "summary": "4 passed, 4 failed"
     },
     {
@@ -1562,7 +3362,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 478.35,
+      "duration_ms": 534.83,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1574,7 +3374,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 476.16,
+      "duration_ms": 532.73,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1586,7 +3386,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 477.43,
+      "duration_ms": 525.22,
       "summary": "4 passed, 4 failed"
     },
     {
@@ -1598,7 +3398,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 477.75,
+      "duration_ms": 547.5,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1610,7 +3410,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 480.54,
+      "duration_ms": 552.12,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1622,7 +3422,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 501.53,
+      "duration_ms": 529.49,
       "summary": "5 passed, 3 failed"
     },
     {
@@ -1634,7 +3434,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 494.64,
+      "duration_ms": 566.82,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1646,7 +3446,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 489.39,
+      "duration_ms": 585.1,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1658,7 +3458,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 505.64,
+      "duration_ms": 568.84,
       "summary": "5 passed, 3 failed"
     },
     {
@@ -1670,7 +3470,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 473.53,
+      "duration_ms": 545.32,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1682,7 +3482,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 478.13,
+      "duration_ms": 528.68,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1694,7 +3494,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 483.73,
+      "duration_ms": 526.62,
       "summary": "4 passed, 4 failed"
     },
     {
@@ -1706,7 +3506,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 480.77,
+      "duration_ms": 609.87,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1718,7 +3518,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 518.86,
+      "duration_ms": 654.6,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1730,7 +3530,7 @@
       "invariant_ok": true,
       "passed_tests": 1,
       "failed_tests": 7,
-      "duration_ms": 500.81,
+      "duration_ms": 633.49,
       "summary": "1 passed, 7 failed"
     },
     {
@@ -1742,7 +3542,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 482.31,
+      "duration_ms": 533.2,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1754,7 +3554,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 494.62,
+      "duration_ms": 524.62,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1766,7 +3566,7 @@
       "invariant_ok": true,
       "passed_tests": 5,
       "failed_tests": 3,
-      "duration_ms": 483.1,
+      "duration_ms": 558.66,
       "summary": "5 passed, 3 failed"
     },
     {
@@ -1778,7 +3578,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 487.59,
+      "duration_ms": 542.11,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1790,7 +3590,7 @@
       "invariant_ok": true,
       "passed_tests": 8,
       "failed_tests": 0,
-      "duration_ms": 482.04,
+      "duration_ms": 538.48,
       "summary": "8 passed, 0 failed"
     },
     {
@@ -1802,7 +3602,7 @@
       "invariant_ok": true,
       "passed_tests": 4,
       "failed_tests": 4,
-      "duration_ms": 495.23,
+      "duration_ms": 546.85,
       "summary": "4 passed, 4 failed"
     }
   ]

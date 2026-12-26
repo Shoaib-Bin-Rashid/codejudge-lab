@@ -10,11 +10,11 @@
 
 CodeJudge-Lab contains **two strictly separated suites** (never aggregated into a single inflated total):
 
-### Suite A — Multi-Language Single-Module Coding Benchmark (`50` Tasks)
-- **Languages:** `22` Python 3 (`pytest`), `15` C++17 (`clang++ -O2`), `13` TypeScript (`tsc --strict`, `Vitest`).
-- **Decomposed Checks:** `177` pytest functions + `104` Vitest tests = **`281` test functions**, plus **`131` C++17 `CHECK` assertions** (and **`24` harness/calibration/model-runner meta-tests**).
-- **Verified Synthetic Implementation Matrix (`150` runs):** `50` reference solutions (`50/50` PASS), `50` valid alternative solutions (`50/50` PASS), and `50` synthetic subtly flawed candidates (`50/50` CAUGHT).
-- **Pass-Rate Blindness Finding:** `48/50` (`96.0%`) subtly flawed candidates pass `>= 50%` of naive unit tests (up to `81.8%`) while failing targeted edge-case or security invariants.
+### Suite A — Multi-Language Single-Module Coding Benchmark (`100` Tasks)
+- **Languages:** `72` Python 3 (`pytest`), `15` C++17 (`clang++ -O2`), `13` TypeScript (`tsc --strict`, `Vitest`).
+- **Decomposed Checks:** `477` pytest functions + `104` Vitest tests = **`581` test functions**, plus **`131` C++17 `CHECK` assertions** (and **`25` harness/calibration/model-runner meta-tests**).
+- **Verified Synthetic Implementation Matrix (`300` runs):** `100` reference solutions (`100/100` PASS), `100` valid alternative solutions (`100/100` PASS), and `100` synthetic subtly flawed candidates (`100/100` CAUGHT).
+- **Pass-Rate Blindness Finding:** `95/100` (`95.0%`) subtly flawed candidates pass `>= 50%` of naive unit tests (up to `83.3%`) while failing targeted edge-case or security invariants.
 
 ### Suite B — Multi-File Repository-Level Regression Benchmark (`15` Tasks)
 Every task ships a multi-file `baseline/`, `problem.md`, `acceptance_criteria.md`, `eval_tests/` (`test_regression.py` + `test_unrelated.py`), and `solutions/` (`reference.patch`, `valid_alt.patch`, `plausible_wrong.patch`, `rubric.md`, `metadata.json`).

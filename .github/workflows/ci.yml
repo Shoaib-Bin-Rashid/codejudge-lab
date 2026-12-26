@@ -32,7 +32,7 @@ jobs:
       - name: TypeScript strict typecheck
         run: npm run typecheck
 
-      - name: Run full 50-task / 150-implementation benchmark verification
+      - name: Run full 100-task / 300-implementation benchmark verification
         run: python3 runner/evaluate.py --all --output results/summary.json --report BENCHMARK_REPORT.md
 
       - name: Run inter-rater & bias calibration audit

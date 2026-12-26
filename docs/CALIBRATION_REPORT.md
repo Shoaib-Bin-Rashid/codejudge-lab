@@ -25,22 +25,22 @@ Generated deterministically by `runner/calibration.py` from `data/calibration_an
 
 Demonstrates why evaluating AI-generated code solely by aggregate test pass percentage fails: subtle defects frequently pass >50% of unit tests while violating a critical correctness or security invariant.
 
-- **Flawed Candidates Audited:** `50`
-- **Flawed Candidates Passing >= 50% of Tests:** `48/50` (`96.0%`)
-- **Mean Flawed Candidate Test Pass Ratio:** `60.8%`
-- **Highest Flawed Candidate Test Pass Ratio:** `81.8%`
+- **Flawed Candidates Audited:** `100`
+- **Flawed Candidates Passing >= 50% of Tests:** `95/100` (`95.0%`)
+- **Mean Flawed Candidate Test Pass Ratio:** `62.6%`
+- **Highest Flawed Candidate Test Pass Ratio:** `83.3%`
 
 ### Top Deceptive Subtle Failures (High Test Pass Rate, Still Caught by Invariant Tests)
 
 | Task ID | Language | Tests Passed by Flawed Candidate | Naive Pass Ratio |
 | :--- | :---: | :---: | :---: |
+| `py_46_histogram_percentile` | `python` | `5/6` | `83.3%` |
+| `py_50_chunk_exact` | `python` | `5/6` | `83.3%` |
+| `py_59_mask_email` | `python` | `5/6` | `83.3%` |
+| `py_65_binary_search_left` | `python` | `5/6` | `83.3%` |
 | `cpp_15_monotonic_percentile_tracker` | `cpp` | `9/11` | `81.8%` |
 | `cpp_11_base64url_codec` | `cpp` | `7/9` | `77.8%` |
 | `cpp_14_bloom_filter_double_hash` | `cpp` | `7/9` | `77.8%` |
 | `py_01_idempotent_tx_sync` | `python` | `7/9` | `77.8%` |
 | `cpp_10_interval_tree_overlap` | `cpp` | `6/8` | `75.0%` |
 | `cpp_13_varint_leb128_codec` | `cpp` | `6/8` | `75.0%` |
-| `py_02_token_bucket_rate_limiter` | `python` | `6/8` | `75.0%` |
-| `py_04_lru_ttl_cache` | `python` | `6/8` | `75.0%` |
-| `py_16_merkle_tree_verifier` | `python` | `6/8` | `75.0%` |
-| `py_17_cron_next_trigger` | `python` | `6/8` | `75.0%` |

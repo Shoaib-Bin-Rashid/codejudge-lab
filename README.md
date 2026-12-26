@@ -11,10 +11,10 @@ Every task in CodeJudge-Lab pairs a realistic software engineering problem with:
 - A complete **problem specification** (`problem.md`) with explicit constraints and edge-case contracts
 - A verified **reference implementation** (`reference.*`)
 - A comprehensive **automated test suite** covering both happy paths and subtle edge cases
-- **Two candidate implementations** per task (`valid_alt.*` and `flawed_subtle.*`) — 100 evaluated candidate solutions total
+- **Two candidate implementations** per task (`valid_alt.*` and `flawed_subtle.*`) — 200 evaluated candidate solutions total
 - A structured **grading rubric** (`rubric.md`) with objective point allocation and fail-closed criteria
-- A written **failure analysis** (`failure_analysis.md`) explaining *why* the flawed candidate fails, how naive tests miss it, and how the benchmark suite catches it deterministically
-- An executable **evaluation calibration & bias auditor** (`runner/calibration.py`) implementing Cohen's Kappa, Quadratic Weighted Kappa, Krippendorff's Alpha, and pairwise swap position-bias checks (unit-tested on analytical cases and synthetic calibration fixtures — `0` independent human ratings published), plus actual **Pass-Rate Blindness** measurement across executed benchmark runs (`48/50 = 96.0%` of synthetic `flawed_subtle` candidates pass `>= 50%` of task unit tests yet fail discriminative invariants)
+- A **failure analysis** (`failure_analysis.md`): a full write-up of why the flawed candidate fails for the first 50 tasks; for `py_23`–`py_72` the root cause is one line in [CANDIDATE_REVIEWS_INDEX.md](CANDIDATE_REVIEWS_INDEX.md)
+- An executable **evaluation calibration & bias auditor** (`runner/calibration.py`) implementing Cohen's Kappa, Quadratic Weighted Kappa, Krippendorff's Alpha, and pairwise swap position-bias checks (unit-tested on analytical cases and synthetic calibration fixtures — `0` independent human ratings published), plus actual **Pass-Rate Blindness** measurement across executed benchmark runs (`95/100 = 95.0%` of synthetic `flawed_subtle` candidates pass `>= 50%` of task unit tests yet fail discriminative invariants)
 
 ---
 
@@ -22,10 +22,12 @@ Every task in CodeJudge-Lab pairs a realistic software engineering problem with:
 
 | Language | Tasks | Reference Sols | Candidate Sols | Automated Tests | Toolchain |
 | :--- | ---: | ---: | ---: | ---: | :--- |
-| **Python 3** | 22 | 22 | 44 (22 valid alt + 22 flawed) | 177 (`pytest`) | Python 3.10+, `pytest` |
+| **Python 3** | 72 | 72 | 144 (72 valid alt + 72 flawed) | 477 (`pytest`) | Python 3.10+, `pytest` |
 | **C++17** | 15 | 15 | 30 (15 valid alt + 15 flawed) | 131 (`clang++` / `g++`) | C++17 (`-O2 -Wall -Wextra`) |
 | **TypeScript** | 13 | 13 | 26 (13 valid alt + 13 flawed) | 104 (`vitest`) | Node 20+, `tsc --strict`, `vitest` |
-| **Total** | **50** | **50** | **100** | **412** (+20 harness & calibration tests) | **150 Verified Runs** |
+| **Total** | **100** | **100** | **200** | **712** (+25 harness & calibration tests) | **300 Verified Runs** |
+
+A separate suite of **30 multi-file repository regression tasks** lives in `tasks/repo_regression/` (`360` control runs, `0/60` false passes, `0/60` false rejections; see `results/repo_regression_30_3x.json`). It is not counted in the table above.
 
 ---
 
@@ -39,7 +41,7 @@ codejudge-lab/
 │   ├── generate_candidate_index.py
 │   └── generate_dashboard.py    # Interactive standalone HTML benchmark matrix builder
 ├── tasks/
-│   ├── python/                  # 22 original Python engineering tasks
+│   ├── python/                  # 72 original Python engineering tasks
 │   │   └── py_01_idempotent_tx_sync/
 │   │       ├── problem.md
 │   │       ├── reference.py
@@ -50,7 +52,8 @@ codejudge-lab/
 │   │       ├── rubric.md
 │   │       └── failure_analysis.md
 │   ├── cpp/                     # 15 original C++17 systems & algorithmic tasks
-│   └── typescript/              # 13 original strict TypeScript tasks
+│   ├── typescript/              # 13 original strict TypeScript tasks
+│   └── repo_regression/         # 30 multi-file repository regression tasks (separate suite)
 ├── data/
 │   └── calibration_annotations.jsonl  # 3-rater + A/B swap calibration dataset
 ├── docs/
@@ -64,9 +67,9 @@ codejudge-lab/
 ├── results/
 │   └── summary.json             # Machine-readable verified benchmark output
 ├── BENCHMARK_REPORT.md          # Auto-generated human-readable verification report
-├── CANDIDATE_REVIEWS_INDEX.md   # Complete audit ledger of all 100 candidate reviews
+├── CANDIDATE_REVIEWS_INDEX.md   # Complete audit ledger of all 200 candidate reviews
 ├── Dockerfile                   # Reproducible multi-language execution container
-└── .github/workflows/ci.yml     # Automated CI verification across all 150 runs + calibration
+└── .github/workflows/ci.yml     # Automated CI verification across all 300 runs + calibration
 ```
 
 ---
@@ -78,7 +81,7 @@ codejudge-lab/
 # 1. Install TypeScript runner dependencies
 npm ci
 
-# 2. Run all 50 tasks x 3 implementations (150 deterministic runs)
+# 2. Run all 100 tasks x 3 implementations (300 deterministic runs)
 python3 runner/evaluate.py --all --output results/summary.json --report BENCHMARK_REPORT.md
 
 # 3. Run inter-rater agreement, position-bias & pass-rate blindness calibration
@@ -104,7 +107,7 @@ docker run --rm codejudge-lab
 
 ## Expected Verification Invariant
 
-Every run of `runner/evaluate.py` enforces a strict **discriminative validity check** on all 50 tasks:
+Every run of `runner/evaluate.py` enforces a strict **discriminative validity check** on all 100 tasks:
 1. **`reference` MUST PASS 100%** of automated tests.
 2. **`valid_alt` MUST PASS 100%** of automated tests (proving tests check behavior, not brittle implementation details).
 3. **`flawed_subtle` MUST FAIL** at least one targeted edge-case test (proving the suite catches real AI-style subtle defects).
@@ -114,8 +117,8 @@ If any task violates any of these three invariants, `runner/evaluate.py` exits w
 ---
 
 ## Documentation
-- [BENCHMARK_REPORT.md](BENCHMARK_REPORT.md) — Verified execution matrix across all 50 tasks and 150 runs
-- [CANDIDATE_REVIEWS_INDEX.md](CANDIDATE_REVIEWS_INDEX.md) — Complete audit ledger of all 100 candidate reviews (50 approved alternatives + 50 rejected subtle failures)
+- [BENCHMARK_REPORT.md](BENCHMARK_REPORT.md) — Verified execution matrix across all 100 tasks and 300 runs
+- [CANDIDATE_REVIEWS_INDEX.md](CANDIDATE_REVIEWS_INDEX.md) — Complete audit ledger of all 200 candidate reviews (100 approved alternatives + 100 rejected subtle failures)
 - [docs/CALIBRATION_REPORT.md](docs/CALIBRATION_REPORT.md) — Inter-rater agreement (`Cohen's kappa`, `QWK`, `Krippendorff's alpha`), pairwise swap position-bias audit, and pass-rate blindness diagnostics
 - [docs/benchmark-matrix.html](docs/benchmark-matrix.html) — Standalone interactive dark-mode benchmark dashboard
 - [docs/ERROR_TAXONOMY.md](docs/ERROR_TAXONOMY.md) — Taxonomy of subtle failure modes tested across Python, C++17, and TypeScript

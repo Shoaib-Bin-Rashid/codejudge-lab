@@ -1,15 +1,15 @@
 # CodeJudge-Lab — Verified Benchmark Execution Report
 
-- **Generated (UTC):** `2026-12-18 08:25:30 UTC`
-- **Total Original Tasks:** `50`
-- **Total Automated Tests (Reference Suite):** `412`
-- **Total Candidate + Reference Runs:** `150` (`150/150` discriminative invariants verified)
+- **Generated (UTC):** `2026-12-26 10:39:16 UTC`
+- **Total Original Tasks:** `100`
+- **Total Automated Tests (Reference Suite):** `712`
+- **Total Candidate + Reference Runs:** `300` (`300/300` discriminative invariants verified)
 
 ## Language Breakdown
 
 | Language | Tasks | Automated Tests | Verified Runs |
 | :--- | ---: | ---: | ---: |
-| `python` | 22 | 177 | 66/66 |
+| `python` | 72 | 477 | 216/216 |
 | `cpp` | 15 | 131 | 45/45 |
 | `typescript` | 13 | 104 | 39/39 |
 
@@ -54,6 +54,56 @@
 | `py_20_streaming_ndjson_framer` | `python` | PASS (8/8) | PASS (8/8) | CAUGHT (2 failed / 6 passed) | PASS |
 | `py_21_cidr_acl_firewall` | `python` | PASS (8/8) | PASS (8/8) | CAUGHT (3 failed / 5 passed) | PASS |
 | `py_22_oauth_pkce_verifier` | `python` | PASS (8/8) | PASS (8/8) | CAUGHT (2 failed / 6 passed) | PASS |
+| `py_23_constant_time_hmac_verify` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_24_rfc3339_utc_parser` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_25_csv_formula_escape` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_26_safe_path_join` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_27_token_bucket_limiter` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_28_lru_cache_ttl` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_29_semver_sort` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (3 failed / 3 passed) | PASS |
+| `py_30_interval_merge` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_31_ipv4_private_filter` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_32_json_depth_guard` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_33_redact_bearer_tokens` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_34_stable_dedupe_order` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_35_monotonic_seq_gap` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_36_bounded_retry_backoff` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_37_sql_like_escape` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_38_slugify_ascii` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_39_fixed_point_cents` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_40_topological_kahn` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_41_cidr_containment` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_42_header_injection_guard` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (3 failed / 3 passed) | PASS |
+| `py_43_pagination_cursor` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (5 failed / 1 passed) | PASS |
+| `py_44_jwt_alg_none_guard` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_45_env_kv_parser` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_46_histogram_percentile` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (1 failed / 5 passed) | PASS |
+| `py_47_idempotency_key_store` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_48_safe_yaml_scalar` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_49_bounded_queue` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_50_chunk_exact` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (1 failed / 5 passed) | PASS |
+| `py_51_clamp_range` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_52_norm_header_keys` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_53_luhn_check` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_54_hex_color_norm` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_55_safe_div_ratio` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_56_csv_row_dict` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_57_word_freq_tiebreak` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_58_balanced_brackets` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_59_mask_email` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (1 failed / 5 passed) | PASS |
+| `py_60_flatten_dict` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_61_parse_range_header` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (3 failed / 3 passed) | PASS |
+| `py_62_sanitize_filename` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_63_rle_codec` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (5 failed / 1 passed) | PASS |
+| `py_64_moving_avg` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (4 failed / 2 passed) | PASS |
+| `py_65_binary_search_left` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (1 failed / 5 passed) | PASS |
+| `py_66_parse_bool_env` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_67_canonical_query_str` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_68_redact_ipv4` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_69_validate_port` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_70_retry_jitter_bounds` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_71_unique_sorted_tags` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
+| `py_72_diff_dict_keys` | `python` | PASS (6/6) | PASS (6/6) | CAUGHT (2 failed / 4 passed) | PASS |
 | `ts_01_lww_sync_engine` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (3 failed / 5 passed) | PASS |
 | `ts_02_api_contract_guard` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (5 failed / 3 passed) | PASS |
 | `ts_03_async_request_coalescer` | `typescript` | PASS (8/8) | PASS (8/8) | CAUGHT (3 failed / 5 passed) | PASS |
