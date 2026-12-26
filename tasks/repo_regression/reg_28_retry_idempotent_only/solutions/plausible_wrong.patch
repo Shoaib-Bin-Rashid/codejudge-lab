@@ -2,5 +2,5 @@
 +++ b/modpkg/client.py
 @@ -1,2 +1,2 @@
  def should_retry(method: str, status: int) -> bool:
--    return status in (429, 502, 503)  # BUG: retries non-idempotent POST!
+-    return status in (429, 502, 503)
 +    return method.upper() != 'PATCH' and status in (429, 502, 503)

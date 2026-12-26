@@ -2,9 +2,6 @@ from __future__ import annotations
 
 
 def resolve_allowed_ports(rules: list[tuple[str, int, int]]) -> list[tuple[int, int]]:
-    # Subtle bugs:
-    # 1. Uses `< pe` instead of `<= pe + 1` when merging, failing to merge adjacent ranges like (80,80)+(81,82)
-    # 2. Subtracts only overlapping denies where d_s >= a_s, failing when a deny starts before a_s and cuts the left side
     allows = []
     denies = []
     for action, start, end in rules:
@@ -18,7 +15,7 @@ def resolve_allowed_ports(rules: list[tuple[str, int, int]]) -> list[tuple[int, 
     merged = [allows[0]]
     for s, e in allows[1:]:
         ps, pe = merged[-1]
-        if s <= pe:  # misses adjacent s == pe + 1
+        if s <= pe:
             merged[-1] = (ps, max(pe, e))
         else:
             merged.append((s, e))
@@ -36,7 +33,6 @@ def resolve_allowed_ports(rules: list[tuple[str, int, int]]) -> list[tuple[int, 
             elif d_s > a_s:
                 nxt.append((a_s, d_s - 1))
             else:
-                # Off-by-one bug: forgets +1, leaving denied port d_e still allowed!
                 nxt.append((d_e, a_e))
         merged = nxt
     return merged

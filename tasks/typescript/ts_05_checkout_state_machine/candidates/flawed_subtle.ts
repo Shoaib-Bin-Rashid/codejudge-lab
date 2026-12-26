@@ -1,9 +1,6 @@
 import type { PaymentEvent, PaymentState } from "../reference";
 
 export function transitionPayment(state: PaymentState, event: PaymentEvent): PaymentState {
-  // Subtle financial bugs:
-  // 1. Allows REFUND over-refunding when multiple partial refunds sum > capturedMinor (only checks event.amountMinor <= capturedMinor)!
-  // 2. Allows VOID on CAPTURED payments!
   if (event.type === "AUTHORIZE" && state.status === "PENDING") {
     return { status: "AUTHORIZED", authorizedMinor: state.authorizedMinor };
   }

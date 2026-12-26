@@ -1,8 +1,6 @@
-diff --git a/cfgstore/store.py b/cfgstore/store.py
-index 49df0f2..d32861b 100644
 --- a/cfgstore/store.py
 +++ b/cfgstore/store.py
-@@ -1,9 +1,20 @@
+@@ -1,7 +1,20 @@
  from __future__ import annotations
  import json
 +import os
@@ -10,8 +8,6 @@ index 49df0f2..d32861b 100644
  from pathlib import Path
  
  def save_config(path: Path, data: dict) -> None:
--    # BUG 1: open('w') truncates existing valid file before json.dump finishes
--    # BUG 2: default allow_nan=True allows non-RFC-8259 NaN/Infinity
 -    with path.open('w', encoding='utf-8') as fh:
 -        json.dump(data, fh)
 +    payload = json.dumps(data, allow_nan=False, sort_keys=True)

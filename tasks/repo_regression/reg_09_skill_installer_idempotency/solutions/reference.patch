@@ -1,12 +1,9 @@
-diff --git a/skillinst/installer.py b/skillinst/installer.py
-index 5bf3b46..68c64e2 100644
 --- a/skillinst/installer.py
 +++ b/skillinst/installer.py
-@@ -6,10 +6,9 @@ from skillinst.frontmatter import is_valid_skill_dir
+@@ -6,9 +6,9 @@
  def install_skills(src_root: Path, dst_root: Path) -> list[str]:
      dst_root.mkdir(parents=True, exist_ok=True)
      installed: list[str] = []
--    # BUG 1: hardcoded subset; BUG 2: copytree crashes on re-run
 -    for name in ('teamform', 'hard-review'):
 -        sdir = src_root / name
 -        if sdir.is_dir() and is_valid_skill_dir(sdir):

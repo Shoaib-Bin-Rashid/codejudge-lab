@@ -7,8 +7,6 @@ def _format(val: object) -> str:
     if isinstance(val, (int, float)) and not isinstance(val, bool):
         return str(val)
     s = str(val)
-    # Subtle security bug 1: only checks s[0], bypassed by leading whitespace "   =HYPERLINK(...)"
-    # Subtle bug 2: forgets to escape embedded quotes as "" when wrapping in quotes
     if s and s[0] in ("=", "+", "-", "@"):
         s = "'" + s
     if "," in s or "\n" in s:

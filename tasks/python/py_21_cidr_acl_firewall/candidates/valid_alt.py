@@ -1,5 +1,3 @@
-"""Valid alternative implementation using sorted version-partitioned rule tables."""
-
 from __future__ import annotations
 
 import ipaddress

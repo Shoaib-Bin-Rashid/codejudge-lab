@@ -18,7 +18,6 @@ public:
     }
 
     void push_overwrite(int v) {
-        // Subtle bug 1: writes to tail_ and advances tail_, but forgets to advance head_ when full!
         buf_[tail_] = v;
         tail_ = (tail_ + 1) % cap_;
         if (count_ < cap_) ++count_;
@@ -34,7 +33,6 @@ public:
 
     int at(std::size_t index) const {
         if (index >= count_) throw std::out_of_range("oob");
-        // Subtle bug 2: forgets `% cap_` wrap-around on `head_ + index`!
         return buf_[(head_ + index) < cap_ ? (head_ + index) : 0];
     }
 

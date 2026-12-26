@@ -22,7 +22,6 @@ class TokenBucket:
         self._last_time = float(start_time)
 
     def _refill(self, now: float) -> None:
-        # Subtle bug 1: does not guard against backward clock skew (now < _last_time)
         elapsed = now - self._last_time
         self._tokens = min(self._capacity, self._tokens + elapsed * self._rate)
         self._last_time = now
@@ -46,7 +45,6 @@ class TokenBucket:
         avail = self.tokens_available(now)
         if avail >= cost:
             return 0.0
-        # Subtle bug 2: fails to return inf when cost > capacity (returns finite impossible wait)
         if self._rate == 0:
             return math.inf
         return (cost - avail) / self._rate

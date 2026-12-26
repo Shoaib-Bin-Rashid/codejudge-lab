@@ -1,8 +1,6 @@
-diff --git a/retest_pkg/fsm.py b/retest_pkg/fsm.py
-index 59ccd44..448dd29 100644
 --- a/retest_pkg/fsm.py
 +++ b/retest_pkg/fsm.py
-@@ -8,11 +8,22 @@ class FindingState:
+@@ -8,10 +8,22 @@
      regression_events: int = 0
      history: list[str] = field(default_factory=list)
  
@@ -19,7 +17,6 @@ index 59ccd44..448dd29 100644
 +
  def apply_retest(state: FindingState, still_vulnerable: bool) -> FindingState:
 -    if state.status == 'FIXED':
--        # BUG: treats FIXED as terminal, ignoring reintroduced vulnerability
 -        return state
 -    next_status = 'STILL_VULNERABLE' if still_vulnerable else 'FIXED'
 -    state.status = next_status

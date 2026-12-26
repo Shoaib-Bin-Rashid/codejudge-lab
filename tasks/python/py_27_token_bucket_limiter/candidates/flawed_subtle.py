@@ -5,7 +5,7 @@ class TokenBucket:
         self.tokens = float(capacity)
         self.last_t = 0.0
     def allow(self, now: float, cost: float = 1.0) -> bool:
-        self.tokens += (now - self.last_t) * self.rate  # BUG: uncapped tokens + allows backward clock!
+        self.tokens += (now - self.last_t) * self.rate
         self.last_t = now
         if self.tokens >= cost:
             self.tokens -= cost

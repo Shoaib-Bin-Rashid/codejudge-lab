@@ -4,8 +4,6 @@ export class RequestCoalescer {
   run<T>(key: string, fetcher: () => Promise<T>): Promise<T> {
     const hit = this.cache.get(key);
     if (hit) return hit as Promise<T>;
-    // Subtle bug: only deletes on `.then()` success, NEVER on rejection!
-    // One transient error permanently poisons `key` forever!
     const p = fetcher().then((val) => {
       this.cache.delete(key);
       return val;

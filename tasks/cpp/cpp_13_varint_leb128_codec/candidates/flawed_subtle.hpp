@@ -21,7 +21,6 @@ inline std::pair<uint64_t, std::size_t> decode_uleb128(const std::vector<uint8_t
     uint64_t res = 0;
     unsigned shift = 0;
     std::size_t i = offset;
-    // Subtle bug: allows 10th byte with payload > 1 (e.g. 0x02) silently truncating bits 64+ instead of throwing overflow_error!
     while (i < buf.size() && shift <= 63) {
         uint8_t b = buf[i++];
         res |= static_cast<uint64_t>(b & 0x7Fu) << shift;

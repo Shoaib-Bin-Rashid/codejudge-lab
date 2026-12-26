@@ -1,13 +1,9 @@
-diff --git a/power/arbiter.py b/power/arbiter.py
-index 2c5744b..3ecc5be 100644
 --- a/power/arbiter.py
 +++ b/power/arbiter.py
-@@ -2,11 +2,11 @@ from __future__ import annotations
+@@ -2,10 +2,10 @@
  from power.models import PowerInput
  
  def decide_power_state(inp: PowerInput) -> tuple[bool, str]:
--    # BUG: always_awake checked BEFORE battery safety cutoff
-+    # BUG: forgets 'not inp.on_ac' check, triggering cutoff while charging on AC!
 +    if inp.cutoff_enabled and inp.battery_pct <= inp.cutoff_pct:
 +        return False, 'BATTERY_CUTOFF'
      if inp.always_awake:

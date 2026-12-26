@@ -1,7 +1,4 @@
 export function isSafeExternalUrl(rawUrl: string): boolean {
-  // Subtle SSRF bypasses:
-  // 1. Only checks string prefixes `127.` / `10.` / `localhost` -> bypassed by IPv4-mapped IPv6 `[::ffff:127.0.0.1]` & `[::ffff:169.254.169.254]`!
-  // 2. Forgets to reject embedded credentials (`user:pass@`) and `sub.localhost`!
   let u: URL;
   try {
     u = new URL(rawUrl);

@@ -36,5 +36,4 @@ class ConsistentHashRing:
             raise LookupError("empty")
         keys = [x[0] for x in self._ring]
         idx = bisect.bisect_left(keys, _h(key))
-        # Subtle replication bug: returns consecutive VIRTUAL nodes without deduplicating physical node IDs!
         return [self._ring[(idx + i) % len(self._ring)][1] for i in range(min(count, len(self._ring)))]

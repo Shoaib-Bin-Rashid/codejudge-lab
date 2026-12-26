@@ -1,8 +1,6 @@
-diff --git a/ctfaudit/scorer.py b/ctfaudit/scorer.py
-index 9c77e6d..ed7c529 100644
 --- a/ctfaudit/scorer.py
 +++ b/ctfaudit/scorer.py
-@@ -1,8 +1,18 @@
+@@ -1,7 +1,18 @@
  from __future__ import annotations
  from ctfaudit.schema import ChallengeAuditInput
  
@@ -17,7 +15,6 @@ index 9c77e6d..ed7c529 100644
  def score_challenge(item: ChallengeAuditInput) -> dict:
      vals = list(item.dimension_scores.values())
 -    avg = round(sum(vals) / len(vals), 2) if vals else 0.0
--    # BUG: ignores flag_leaked_in_prompt and deterministic_verify fail-closed triggers
 -    return {'challenge_id': item.challenge_id, 'final_score': avg, 'verdict': 'APPROVE' if avg >= 75.0 else 'REJECT', 'fail_closed_reasons': []}
 +    raw = round(sum(vals) / len(vals), 2) if vals else 0.0
 +    reasons = _violations(item)

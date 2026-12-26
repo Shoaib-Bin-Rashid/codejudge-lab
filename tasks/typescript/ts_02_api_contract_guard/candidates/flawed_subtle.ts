@@ -1,10 +1,6 @@
 import type { Currency, ParseResult } from "../reference";
 
 export function parseTransferRequest(raw: unknown): ParseResult {
-  // Subtle bugs:
-  // 1. Allows extra unknown properties (mass-assignment risk, e.g. `isAdmin: true`)
-  // 2. Uses `Number(amountMinor) > 0` -> accepts floats (10.5) and strings ("100")!
-  // 3. Allows self-transfers (`fromAccount === toAccount`)!
   if (typeof raw !== "object" || raw === null || Array.isArray(raw)) {
     return { ok: false, error: "Not object" };
   }

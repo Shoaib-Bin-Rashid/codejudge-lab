@@ -10,8 +10,6 @@ public:
     }
 
     std::string match(const std::string& path) const {
-        // Subtle security/routing bug: raw character-prefix match without checking '/' segment boundary!
-        // "/api" wrongly matches "/apiv2" and "/api-admin"!
         std::string best;
         std::size_t best_len = 0;
         for (const auto& kv : routes_) {

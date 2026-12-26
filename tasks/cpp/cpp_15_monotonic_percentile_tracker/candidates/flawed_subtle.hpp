@@ -14,7 +14,6 @@ public:
         }
         last_ts_ = timestamp_ns;
         samples_.push_back(latency_ns);
-        // BUG 1: raw uint64_t sum wraps around modulo 2^64 on large values near 1e19
         raw_sum_ += latency_ns;
     }
 
@@ -29,7 +28,6 @@ public:
         }
         std::vector<std::uint64_t> sorted = samples_;
         std::sort(sorted.begin(), sorted.end());
-        // BUG 2: integer floor (p * n / 100) instead of ceil((p * n) / 100) - 1 shifts nearest-rank downward
         std::size_t idx = (static_cast<std::size_t>(p) * sorted.size()) / 100U;
         if (idx >= sorted.size()) {
             idx = sorted.size() - 1U;

@@ -12,9 +12,6 @@ export class EventBus<T> {
   }
 
   emit(event: string, payload: T): Error[] {
-    // Subtle bugs:
-    // 1. Iterates live array directly -> self-unsubscribe via splice shifts indices and SKIPS the next handler!
-    // 2. Does not isolate handler exceptions -> one throw aborts all remaining subscribers!
     const arr = this.listeners.get(event);
     if (!arr) return [];
     for (let i = 0; i < arr.length; i++) {

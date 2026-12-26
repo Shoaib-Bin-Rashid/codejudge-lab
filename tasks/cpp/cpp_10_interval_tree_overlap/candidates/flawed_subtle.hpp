@@ -17,7 +17,6 @@ inline int max_concurrent_overlap(const std::vector<Interval>& intervals) {
         ev.emplace_back(iv.start, +1);
         ev.emplace_back(iv.end, -1);
     }
-    // Subtle tie-break bug: sorts +1 BEFORE -1 at equal timestamps, counting touching [0,10)+[10,20) as overlap 2!
     std::sort(ev.begin(), ev.end(), [](const auto& a, const auto& b) {
         if (a.first != b.first) return a.first < b.first;
         return a.second > b.second;

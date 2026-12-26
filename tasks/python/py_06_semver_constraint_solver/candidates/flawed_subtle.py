@@ -9,9 +9,6 @@ def parse_semver(version: str) -> tuple[int, int, int, tuple[int | str, ...]]:
     m = _RE.match(version.strip())
     if not m:
         raise ValueError("bad semver")
-    # Subtle bugs:
-    # 1. Allows leading zeros (e.g. "01.2.3")
-    # 2. Keeps pre-release identifiers as raw strings -> "alpha.10" < "alpha.2"!
     pre = tuple(m.group(4).split(".")) if m.group(4) else ()
     return int(m.group(1)), int(m.group(2)), int(m.group(3)), pre
 
@@ -34,7 +31,6 @@ def satisfies(version: str, constraint: str) -> bool:
     for tok in constraint.split():
         if tok.startswith("^"):
             base = parse_semver(tok[1:])
-            # Subtle bug 3: ^0.2.3 wrongly allows up to <1.0.0 instead of <0.3.0!
             upper = f"{base[0] + 1}.0.0"
             if compare_semver(version, tok[1:]) < 0 or compare_semver(version, upper) >= 0:
                 return False

@@ -38,7 +38,6 @@ export class OCCStore<T> {
     if (!rec || rec.version !== expectedVersion) {
       return { ok: false };
     }
-    // BUG 1: hard-deletes entry so version resets to 0, breaking tombstone fencing
     this.store.delete(key);
     return { ok: true, version: expectedVersion + 1 };
   }
@@ -46,7 +45,6 @@ export class OCCStore<T> {
   commitBatch(ops: readonly BatchOp<T>[]): BatchResult {
     const seen = new Set<string>();
     const versions: Record<string, number> = {};
-    // BUG 2: mutates state eagerly in the loop without pre-validation/rollback
     for (const op of ops) {
       if (seen.has(op.key)) {
         return { ok: false, conflictKey: op.key };

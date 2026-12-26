@@ -20,8 +20,6 @@ public:
 
     void deallocate(int slot) {
         if (slot < 0 || static_cast<std::size_t>(slot) >= cap_) throw std::out_of_range("oob");
-        // Classic memory allocator CVE: pushes slot onto free_list_ WITHOUT checking if already free!
-        // Causes double-free corruption and hands the same slot out twice simultaneously!
         free_list_.push_back(slot);
     }
 

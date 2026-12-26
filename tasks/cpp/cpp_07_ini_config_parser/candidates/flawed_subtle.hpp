@@ -17,8 +17,6 @@ inline std::map<std::string, std::map<std::string, std::string>> parse_ini(const
     std::istringstream iss(text);
     std::string line;
     while (std::getline(iss, line)) {
-        // Subtle bug: strips '#' and ';' comments BEFORE checking quotes!
-        // `secret = "abc#123"` gets truncated to `"abc`!
         auto cpos = line.find_first_of("#;");
         if (cpos != std::string::npos) line = line.substr(0, cpos);
         line = trim(line);

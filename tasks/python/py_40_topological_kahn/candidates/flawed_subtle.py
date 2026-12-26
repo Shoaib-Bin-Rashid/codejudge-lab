@@ -8,4 +8,4 @@ def topo_sort(nodes: list[str], edges: list[tuple[str, str]]) -> list[str]:
         for v in adj[u]:
             indeg[v] -= 1
             if indeg[v] == 0: q.append(v)
-    return out  # BUG: silently drops cyclic nodes & non-lexicographic!
+    return out

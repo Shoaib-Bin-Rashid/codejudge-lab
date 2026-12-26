@@ -1,5 +1,3 @@
-"""Subtly flawed candidate: permits plain downgrade and fails to burn redeemed codes against replay."""
-
 from __future__ import annotations
 
 import base64
@@ -24,7 +22,6 @@ class PKCEStore:
     def register(self, auth_code: str, code_challenge: str, method: str, expires_at: int) -> None:
         if not auth_code or auth_code in self._grants:
             raise ValueError("Invalid or duplicate auth_code")
-        # BUG 1: allows 'plain' downgrade instead of enforcing S256 only
         if method not in ("S256", "plain"):
             raise ValueError("Unsupported method")
         if method == "S256" and len(code_challenge) != 43:
@@ -42,5 +39,4 @@ class PKCEStore:
             derived = compute_s256_challenge(code_verifier) if method == "S256" else code_verifier
         except ValueError:
             return False
-        # BUG 2: does not burn auth_code after successful redemption (replay vulnerability)
         return hmac.compare_digest(derived, challenge)

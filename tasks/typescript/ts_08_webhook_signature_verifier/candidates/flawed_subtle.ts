@@ -7,10 +7,6 @@ export function verifyWebhookSignature(
   nowSec: number,
   toleranceSec: number,
 ): boolean {
-  // Subtle security bugs:
-  // 1. Only checks `nowSec - ts <= toleranceSec` (allows far-future timestamps!)
-  // 2. Only checks the FIRST v1= signature (breaks key rotation with multiple v1 headers!)
-  // 3. Uses raw string equality instead of timingSafeEqual and skips timestamp binding when payload alone matches!
   if (!secret || !sigHeader || toleranceSec < 0) return false;
   const map = new Map<string, string>();
   for (const p of sigHeader.split(",")) {

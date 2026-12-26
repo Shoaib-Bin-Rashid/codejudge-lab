@@ -1,2 +1,2 @@
 def clamp(x: float, lo: float, hi: float) -> float:
-    return max(lo, min(hi, x))  # BUG: allows NaN & inverted bounds!
+    return max(lo, min(hi, x))

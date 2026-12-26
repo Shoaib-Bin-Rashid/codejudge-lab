@@ -1,6 +1,6 @@
 --- a/modpkg/cache.py
 +++ b/modpkg/cache.py
-@@ -1,7 +1,8 @@
+@@ -1,6 +1,7 @@
 +_MISS = object()
  def cached_get(store: dict, k: str, loader):
 -    val = store.get(k)
@@ -10,5 +10,3 @@
          return val
      val = loader(k)
      store[k] = val
--    return val  # BUG: treats 0/False/None as cache miss!
-+    return val
