@@ -11,3 +11,12 @@ or `"DENY"` and `0 <= start <= end <= 65535`, compute the minimal sorted list of
 - **Validation:** Raise `ValueError` if `action not in {"ALLOW", "DENY"}` or `not (0 <= start <= end <= 65535)`.
 
 Implement `resolve_allowed_ports(rules: list[tuple[str, int, int]]) -> list[tuple[int, int]]`.
+
+The result is a list of `(start, end)` tuples sorted by `start`. A port is allowed only if at least one
+`"ALLOW"` rule covers it and no `"DENY"` rule does; return `[]` when no port is allowed (including empty `rules`).
+
+## Examples
+```python
+resolve_allowed_ports([("ALLOW", 1, 100), ("DENY", 22, 23), ("ALLOW", 101, 110)])  # [(1, 21), (24, 110)]
+resolve_allowed_ports([("DENY", 443, 443), ("ALLOW", 440, 445)])                   # [(440, 442), (444, 445)]
+```
