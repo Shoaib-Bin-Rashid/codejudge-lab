@@ -20,13 +20,11 @@ class CircuitBreaker:
         st = self.state(now)
         if st == "OPEN":
             return False
-        # Subtle bug 1: in HALF_OPEN, allows unlimited concurrent probes (thundering herd)!
         if st == "HALF_OPEN":
             self._state = "HALF_OPEN"
         return True
 
     def record_success(self, now: float) -> None:
-        # Subtle bug 2: forgets to reset _failures counter on success!
         self._state = "CLOSED"
         self._opened_at = None
 

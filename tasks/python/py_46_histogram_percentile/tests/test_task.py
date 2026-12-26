@@ -10,3 +10,4 @@ def test_unsorted(): assert percentile([30, 10, 20], 50) == 20.0
 def test_p95_20(): assert percentile(list(range(1, 21)), 95) == 19.0
 def test_empty_raises():
     with pytest.raises(ValueError): percentile([], 50)
+def test_p95_of_10(): assert percentile(list(range(1, 11)), 95) == 10.0

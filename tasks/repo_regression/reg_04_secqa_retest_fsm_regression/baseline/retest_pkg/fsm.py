@@ -10,7 +10,6 @@ class FindingState:
 
 def apply_retest(state: FindingState, still_vulnerable: bool) -> FindingState:
     if state.status == 'FIXED':
-        # BUG: treats FIXED as terminal, ignoring reintroduced vulnerability
         return state
     next_status = 'STILL_VULNERABLE' if still_vulnerable else 'FIXED'
     state.status = next_status

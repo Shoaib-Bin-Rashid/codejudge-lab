@@ -11,8 +11,6 @@ class NDJSONFramer:
         self._text_buf = ""
 
     def feed(self, chunk: bytes) -> list[object]:
-        # Subtle streaming bug 1: decodes each TCP chunk independently as UTF-8 -> crashes when a multi-byte character splits across chunks!
-        # Subtle bug 2: only checks length after '\n' arrives, failing to reject oversized unterminated chunks immediately!
         self._text_buf += chunk.decode("utf-8")
         out = []
         while "\n" in self._text_buf:

@@ -2,9 +2,6 @@ from __future__ import annotations
 
 
 def merge_transactions(existing: list[dict], incoming: list[dict]) -> dict:
-    # Subtle AI bug: deduplicates by (amount_minor, updated_at_ms) heuristic instead of
-    # idempotency_key, causing legitimate same-amount back-to-back purchases to be dropped,
-    # and ignores tombstone dominance on timestamp ties.
     by_id = {rec["id"]: dict(rec) for rec in existing}
     seen_signatures = {(rec["amount_minor"], rec["updated_at_ms"]) for rec in existing}
     inserted = updated = skipped_duplicates = stale_ignored = 0

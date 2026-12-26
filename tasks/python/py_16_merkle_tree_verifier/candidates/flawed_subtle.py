@@ -4,7 +4,6 @@ import hashlib
 
 
 def _h(data: bytes) -> bytes:
-    # Classic Merkle second-preimage CVE: NO 0x00 / 0x01 domain separation between leaves and internal nodes!
     return hashlib.sha256(data).digest()
 
 

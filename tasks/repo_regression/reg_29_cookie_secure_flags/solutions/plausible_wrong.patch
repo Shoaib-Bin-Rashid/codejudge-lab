@@ -2,5 +2,5 @@
 +++ b/modpkg/cookies.py
 @@ -1,2 +1,2 @@
  def build_session_cookie(val: str) -> str:
--    return f'sid={val}; Path=/'  # BUG: missing HttpOnly, Secure, SameSite!
+-    return f'sid={val}; Path=/'
 +    return f'sid={val}; Path=/; HttpOnly'

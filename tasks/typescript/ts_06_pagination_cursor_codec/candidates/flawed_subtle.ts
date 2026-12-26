@@ -1,7 +1,6 @@
 import type { CursorPayload } from "../reference";
 
 export function encodeCursor(payload: CursorPayload, _secret: string): string {
-  // Subtle security bug: base64url encodes payload with NO HMAC integrity signature and ignores sortKey binding!
   return Buffer.from(JSON.stringify(payload), "utf8").toString("base64url");
 }
 

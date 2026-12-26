@@ -4,9 +4,6 @@ from collections import deque
 
 
 def schedule_tasks(tasks: dict[str, list[str]], priorities: dict[str, int] | None = None) -> dict:
-    # Subtle bugs:
-    # 1. Does NOT deduplicate raw_deps -> duplicate dep ["A", "A"] increments indegree twice while A decrements once -> false cycle!
-    # 2. Uses FIFO deque instead of priority queue for serial order -> ignores newly unblocked higher-priority tasks!
     prio = priorities or {}
     indeg = {t: 0 for t in tasks}
     adj = {t: [] for t in tasks}

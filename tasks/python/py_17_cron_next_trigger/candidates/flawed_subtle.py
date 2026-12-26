@@ -33,9 +33,6 @@ def next_cron_trigger(expr: str, after: datetime) -> datetime:
     mons = _parse(parts[3], 1, 12)
     dows = _parse(parts[4], 0, 7)
 
-    # Subtle bugs:
-    # 1. Uses AND instead of Vixie Cron OR when both DOM and DOW are restricted!
-    # 2. Only searches 366 days ahead -> fails on leap-year Feb 29 (2025 -> 2028)!
     cur = after.replace(second=0, microsecond=0) + timedelta(minutes=1)
     end = cur + timedelta(days=366)
     while cur <= end:

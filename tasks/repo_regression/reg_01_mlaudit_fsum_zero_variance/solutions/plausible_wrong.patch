@@ -1,12 +1,9 @@
-diff --git a/pkg/calibration.py b/pkg/calibration.py
-index aad94b0..83f88f6 100644
 --- a/pkg/calibration.py
 +++ b/pkg/calibration.py
-@@ -13,5 +13,6 @@ def summarize_probabilities(probs: list[float]) -> dict[str, float | bool]:
+@@ -13,5 +13,5 @@
      n = len(probs)
      mean = _naive_sum(probs) / n
      var = _naive_sum([(p - mean) ** 2 for p in probs]) / n
 -    std = math.sqrt(var)
-+    # BUG: fixed rounding masks legitimate small spread (~1e-7)
 +    std = round(math.sqrt(var), 6)
      return {'mean': mean, 'std': std, 'collapsed': std == 0.0}

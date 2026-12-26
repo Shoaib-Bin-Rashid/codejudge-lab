@@ -4,8 +4,6 @@
 #include <vector>
 
 inline bool is_valid_utf8(const std::vector<uint8_t>& data) {
-    // Classic security bug: validates continuation bit prefixes ONLY,
-    // accepting overlong '/' (0xC0 0xAF), UTF-16 surrogates (0xED 0xA0 0x80), and > U+10FFFF!
     std::size_t i = 0;
     while (i < data.size()) {
         uint8_t b = data[i];

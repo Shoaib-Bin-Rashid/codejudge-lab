@@ -8,7 +8,6 @@ Walks `cur = cur[seg]` directly across JavaScript's prototype chain with no own-
 
 ## Failing Benchmark Tests
 - `blocks __proto__ traversal`
-- `blocks constructor.name traversal`
 - `blocks inherited Object.prototype methods like toString`
 - `matches explicit undefined own property only if own`
 

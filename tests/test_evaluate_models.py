@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT / "runner"))
 
 import evaluate_models as em  # noqa: E402
 
-PYTEST_EXE = shutil.which("pytest") or "/Users/shoaib/Workspace/hack-the-env/bin/pytest"
+PYTEST_EXE = shutil.which("pytest") or str(Path(sys.executable).parent / "pytest")
 
 
 def test_build_candidate_prompt_excludes_solution_leaks():

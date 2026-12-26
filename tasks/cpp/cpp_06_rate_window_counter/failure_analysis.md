@@ -6,7 +6,7 @@ Computes `uint64_t cutoff = ts_ms - window_ + 1`. Whenever `ts_ms < window_` (e.
 ## Why Naive Tests Miss It
 - All tests using large timestamps (`ts_ms = 5000`, `window = 50`) pass (`4/8` checks pass).
 
-## Failing Benchmark Checks
+## Failing Benchmark Tests
 - `no_uint64_underflow_near_zero`
 - `exact_boundary_included`
 - `event_at_0_expired_at_1000`

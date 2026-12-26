@@ -20,6 +20,11 @@ Invariants enforced per task across N clean isolated runs (default 3):
   5. Distinguishes RUNNER_ERROR (patch apply failure / import syntax crash / exit >= 2)
      from TEST_FAILURE (exit == 1) and PASS (exit == 0).
   6. Reports exact false-pass and false-rejection counts with denominators, plus 3-run agreement.
+  7. Before any run, solver-visible files (problem.md, acceptance_criteria.md, baseline/) are
+     scanned with runner/leak_check.py; a defect label or answer reference aborts the run.
+
+Exit code is 0 only if every fixture satisfies invariants 1-4 in every repeat, no valid patch is
+rejected, no negative control is accepted, and there are no runner errors or leaks.
 """
 
 from __future__ import annotations
@@ -34,6 +39,9 @@ import time
 from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import leak_check  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO_REG_DIR = ROOT / "tasks" / "repo_regression"
@@ -122,6 +130,10 @@ def evaluate_variant(task_dir: Path, variant: str, run_index: int, pytest_exe: s
         )
 
 
+class LeakError(RuntimeError):
+    """A solver-visible fixture file labels its defect or references the answer files."""
+
+
 def run_all(repeats: int = 3, pytest_exe: str = "pytest") -> dict[str, Any]:
     task_dirs = sorted(d for d in REPO_REG_DIR.iterdir() if d.is_dir() and not d.name.startswith("_"))
     variants = ("baseline", "reference", "valid_alt", "plausible_wrong")
@@ -137,12 +149,12 @@ def run_all(repeats: int = 3, pytest_exe: str = "pytest") -> dict[str, Any]:
     unrelated_regressions = 0
     agreements = 0
 
+    leaks = [msg for tdir in task_dirs for msg in leak_check.scan_fixture(tdir)]
+    if leaks:
+        raise LeakError("\n".join(leaks))
+
     for tdir in task_dirs:
         meta = json.loads((tdir / "solutions" / "metadata.json").read_text(encoding="utf-8"))
-        # Verify answers do not leak into candidate-facing files
-        for cfile in (tdir / "problem.md", tdir / "acceptance_criteria.md"):
-            txt = cfile.read_text(encoding="utf-8")
-            assert "plausible_wrong" not in txt and "reference.patch" not in txt, f"Answer leak in {cfile}"
 
         task_runs: dict[str, list[RunOutcome]] = {v: [] for v in variants}
         for run_idx in range(1, repeats + 1):
@@ -203,6 +215,19 @@ def run_all(repeats: int = 3, pytest_exe: str = "pytest") -> dict[str, Any]:
             "task_ok": task_ok,
         }
 
+    # Per-variant counts over every repeat (not only the first run of each fixture).
+    breakdown: dict[str, dict[str, Any]] = {}
+    for v in variants:
+        runs = [o for o in outcomes if o.variant == v]
+        breakdown[v] = {
+            "expected_regression_result": "PASS" if v in ("reference", "valid_alt") else "TEST_FAILURE",
+            "runs": len(runs),
+            "regression_tests_passed": sum(1 for o in runs if o.regression_status == "PASS"),
+            "regression_tests_failed": sum(1 for o in runs if o.regression_status == "TEST_FAILURE"),
+            "unrelated_tests_passed": sum(1 for o in runs if o.unrelated_status == "PASS"),
+            "runner_errors": sum(1 for o in runs if "RUNNER_ERROR" in (o.regression_status, o.unrelated_status)),
+        }
+
     return {
         "total_tasks": len(task_dirs),
         "repeats_per_variant": repeats,
@@ -213,6 +238,7 @@ def run_all(repeats: int = 3, pytest_exe: str = "pytest") -> dict[str, Any]:
         "false_passes": f"{false_passes}/{invalid_total}",
         "runner_errors": runner_errors,
         "unrelated_regressions": unrelated_regressions,
+        "variant_breakdown_all_repeats": breakdown,
         "per_task": per_task,
         "runs": [asdict(o) for o in outcomes],
     }
@@ -221,11 +247,15 @@ def run_all(repeats: int = 3, pytest_exe: str = "pytest") -> dict[str, Any]:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Run isolated repo-level regression benchmark.")
     parser.add_argument("--repeats", type=int, default=3)
-    parser.add_argument("--pytest", default=shutil.which("pytest") or "/Users/shoaib/Workspace/hack-the-env/bin/pytest")
-    parser.add_argument("--output", type=Path, default=ROOT / "results" / "repo_regression_summary.json")
+    parser.add_argument("--pytest", default=shutil.which("pytest") or "pytest", help="pytest executable (absolute path if it is not on PATH)")
+    parser.add_argument("--output", type=Path, default=ROOT / "results" / "repo_regression_30_3x.json")
     args = parser.parse_args(argv)
 
-    summary = run_all(repeats=args.repeats, pytest_exe=args.pytest)
+    try:
+        summary = run_all(repeats=args.repeats, pytest_exe=args.pytest)
+    except LeakError as exc:
+        print(f"LEAK CHECK FAILED:\n{exc}", file=sys.stderr)
+        return 2
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(summary, indent=2), encoding="utf-8")
 
@@ -237,6 +267,8 @@ def main(argv: list[str] | None = None) -> int:
     )
     ok = (
         summary["tasks_passed"] == summary["total_tasks"]
+        and summary["false_rejections"].startswith("0/")
+        and summary["false_passes"].startswith("0/")
         and summary["runner_errors"] == 0
         and summary["unrelated_regressions"] == 0
     )

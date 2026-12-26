@@ -3,4 +3,4 @@ def parse_scalar(raw: str):
     if s == 'true': return True
     if s == 'false': return False
     try: return int(s)
-    except ValueError: return s  # BUG: misses null/~ and case-insensitive True/False!
+    except ValueError: return s

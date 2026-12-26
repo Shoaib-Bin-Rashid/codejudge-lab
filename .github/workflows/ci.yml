@@ -1,4 +1,4 @@
-name: CodeJudge-Lab Benchmark CI
+name: CI
 
 on:
   push:
@@ -7,8 +7,10 @@ on:
     branches: [main]
 
 jobs:
-  evaluate-benchmark:
+  core-tasks:
+    name: Core tasks (300 control runs) and harness tests
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -27,16 +29,57 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Install Node dependencies
-        run: npm install --no-audit --no-fund
+        run: npm ci --no-audit --no-fund
 
       - name: TypeScript strict typecheck
         run: npm run typecheck
 
-      - name: Run full 50-task / 150-implementation benchmark verification
-        run: python3 runner/evaluate.py --all --output results/summary.json --report BENCHMARK_REPORT.md
+      - name: Leak check (no defect labels or answer references in solver-visible files)
+        run: python3 runner/leak_check.py
 
-      - name: Run inter-rater & bias calibration audit
-        run: python3 runner/calibration.py
+      - name: Run 100 tasks x 3 solutions (reference and valid alternative must pass, flawed must fail)
+        run: python3 runner/evaluate.py --all --output "$RUNNER_TEMP/summary.json" --report "$RUNNER_TEMP/BENCHMARK_REPORT.md"
 
-      - name: Run harness & calibration meta-tests
+      - name: Compare regenerated results with committed results/summary.json
+        run: python3 runner/compare_results.py results/summary.json "$RUNNER_TEMP/summary.json"
+
+      - name: Agreement-statistics self-check (synthetic input) and flawed-solution pass ratios
+        run: python3 runner/calibration.py --markdown-out "$RUNNER_TEMP/CALIBRATION_REPORT.md"
+
+      - name: Harness unit tests
         run: pytest tests/ -v
+
+  fixture-controls:
+    name: Fixture control runs (30 fixtures x 4 variants x 3 repeats)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run 360 fixture control runs
+        run: python3 runner/evaluate_repo_regression.py --repeats 3 --output "$RUNNER_TEMP/repo_regression.json"
+
+      - name: Require 0 valid patches rejected and 0 negative controls accepted
+        run: |
+          python3 - <<'PY'
+          import json, os
+          d = json.load(open(os.path.join(os.environ["RUNNER_TEMP"], "repo_regression.json")))
+          b = d["variant_breakdown_all_repeats"]
+          print(json.dumps({k: v for k, v in d.items() if k not in ("per_task", "runs")}, indent=2))
+          assert d["total_tasks"] == 30 and d["total_isolated_runs"] == 360, "unexpected run count"
+          assert d["false_rejections"] == "0/60", d["false_rejections"]
+          assert d["false_passes"] == "0/60", d["false_passes"]
+          assert d["runner_errors"] == 0 and d["clean_run_agreement"] == "30/30"
+          assert b["reference"]["regression_tests_passed"] == 90 and b["valid_alt"]["regression_tests_passed"] == 90
+          assert b["plausible_wrong"]["regression_tests_passed"] == 0 and b["baseline"]["regression_tests_passed"] == 0
+          print("OK: 0 of 60 valid patches rejected, 0 of 60 negative controls accepted")
+          PY

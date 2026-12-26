@@ -1,5 +1,3 @@
-"""Valid alternative implementation using explicit charset validation and burned-code set."""
-
 from __future__ import annotations
 
 import base64

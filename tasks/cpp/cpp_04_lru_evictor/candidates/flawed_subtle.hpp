@@ -15,7 +15,6 @@ public:
     void put(const std::string& k, int v) {
         auto it = index_.find(k);
         if (it != index_.end()) {
-            // Subtle bug 1: updates value in place WITHOUT moving key to MRU!
             it->second->second = v;
             return;
         }
@@ -41,7 +40,6 @@ public:
     }
 
     bool erase(const std::string& k) {
-        // Subtle bug 2: erases from map without erasing from list -> capacity leak!
         return index_.erase(k) > 0;
     }
 

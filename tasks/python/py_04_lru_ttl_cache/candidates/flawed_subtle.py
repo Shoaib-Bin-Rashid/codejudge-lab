@@ -13,7 +13,6 @@ class LRUTTLCache:
     def put(self, key: str, value: object, ttl: float, now: float) -> None:
         if ttl <= 0:
             raise ValueError("ttl must be > 0")
-        # Subtle bug 1: evicts LRU BEFORE purging expired entries, unnecessarily dropping a live key!
         if key in self._data:
             self._data.move_to_end(key)
         elif len(self._data) >= self._cap:
@@ -31,7 +30,6 @@ class LRUTTLCache:
         return val
 
     def peek(self, key: str, now: float) -> object | None:
-        # Subtle bug 2: delegates to get(), accidentally mutating LRU recency order!
         return self.get(key, now)
 
     def size(self, now: float) -> int:

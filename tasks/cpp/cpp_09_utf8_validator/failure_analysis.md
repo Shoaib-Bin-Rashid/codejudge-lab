@@ -6,7 +6,7 @@ Checks only leading/continuation bit masks (`110xxxxx 10xxxxxx`), accepting over
 ## Why Naive Tests Miss It
 - Empty buffers, ASCII, valid 2/3/4-byte UTF-8, and truncated sequences all pass (`4/8` checks pass).
 
-## Failing Benchmark Checks
+## Failing Benchmark Tests
 - `overlong_slash_rejected`
 - `overlong_3byte_rejected`
 - `utf16_surrogate_rejected`

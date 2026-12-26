@@ -1,29 +1,54 @@
-# Actual AI Model Evaluation Runner & Provenance Status
+# Exploratory model runs (arms differ in temperature and repeats; not a controlled comparison)
 
-- **Combined Genuine Evaluation Status:** **`330` genuine open-weight model outputs across `6` distinct models and `2` patch harnesses (`0` fabricated outputs, `0` blind human reviews yet)**
-  - **Harness v1 — Raw Unified `-p1` Git Diff (`240` outputs):** `60` local Apple M1 (`Q4_K_M`, `1.5B–3B`) + `180` Kaggle GPU (`4-bit NF4`, `6.7B–14B`).
-  - **Harness v2 — Full-File Python Rewrite (`90` outputs):** Same `3` stronger Kaggle GPU models (`4-bit NF4`, greedy `temp=0.0`, `reg_01..reg_30`, `results/kaggle_fullfile_eval/fullfile_eval_merged.json`).
+**No solve rate is claimed from these runs, and no human review of any model output exists.** This file documents raw outputs that are kept in `results/` so that the recorded numbers can be traced; it is not a result of the benchmark.
 
-## 1. Controlled Harness Ablation: Raw Unified Diff vs. Full-File Rewrite (`6.7B–14B` NF4, `30` Tasks)
+## Why these numbers must not be quoted as a result
 
-| Model (`4-bit NF4`, Kaggle GPU) | v1: Raw `-p1` Diff (`60` runs) | v2: Full-File Rewrite (`30` runs) | v2 Unrelated Regressions | v2 Runner/Syntax Errs | Delta |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **`Qwen2.5-Coder-14B-Instruct`** | `0/60` (`0.0%`, `58` format errs) | **`22/30` (`73.3%`, `0` format errs)** | `0` | `0` | **`+73.3 pts`** |
-| **`Qwen2.5-Coder-7B-Instruct`** | `0/60` (`0.0%`, `58` format errs) | **`15/30` (`50.0%`, `0` format errs)** | `1` | `0` | **`+50.0 pts`** |
-| **`DeepSeek-Coder-6.7B-Instruct`** | `0/60` (`0.0%`, `60` format errs) | **`14/30` (`46.7%`, `0` format errs)** | `2` | `3` | **`+46.7 pts`** |
-| **Combined (`3` Models)** | **`0/180` (`0.0%`)** | **`51/90` (`56.7%`, `90/90` extracted)** | **`3`** | **`3`** | **`+56.7 pts`** |
+1. **Contaminated inputs.** When the runs were recorded, the baseline source of 20 of the 30 fixtures (`reg_04`-`reg_10`, `reg_16`, `reg_17`, `reg_19`-`reg_24`, `reg_26`-`reg_30`) contained a comment such as `# BUG: ...` on or next to the defective line, and the prompt includes the baseline source. Every pass recorded on those fixtures is contaminated. The labels have since been removed and `runner/leak_check.py` now rejects them, but the runs have not been repeated.
+2. **The arms are not comparable.** The two prompt formats were run with different settings, so a difference between them cannot be attributed to the prompt format:
 
-## 2. Full Harness v1 Summary (`240` Outputs, `6` Models, Raw `-p1` Diff)
+   | | Arm A: unified diff | Arm B: full-file rewrite |
+   | :--- | :--- | :--- |
+   | Temperature | 0.2 | 0.0 |
+   | Samples per fixture and model | 2 | 1 |
+   | Outputs per model (30 fixtures) | 60 | 30 |
+   | Extra information in the prompt | all baseline files, no location hint | only the one file to rewrite, which the script picks from `reference.patch`, so the defect location is given to the model |
 
-| Model | Env / Quant | Outputs | Patch Applied | Format Errors | Runner Errors | Resolved | Repeat Consistency |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `Qwen2.5-Coder-3B-Instruct` | M1 `Q4_K_M` | `20` | `5/20` (`25.0%`) | `15` | `0` | `0/20` | `10/10` |
-| `Qwen2.5-Coder-1.5B-Instruct` | M1 `Q4_K_M` | `20` | `3/20` (`15.0%`) | `17` | `0` | `0/20` | `10/10` |
-| `Llama-3.2-3B-Instruct` | M1 `Q4_K_M` | `20` | `0/20` (`0.0%`) | `20` | `0` | `0/20` | `10/10` |
-| `Qwen2.5-Coder-7B-Instruct` | Kaggle `NF4` | `60` | `2/60` (`3.3%`) | `58` | `0` | `0/60` | `30/30` |
-| `Qwen2.5-Coder-14B-Instruct` | Kaggle `NF4` | `60` | `2/60` (`3.3%`) | `58` | `0` | `0/60` | `30/30` |
-| `DeepSeek-Coder-6.7B-Instruct` | Kaggle `NF4` | `60` | `0/60` (`0.0%`) | `60` | `0` | `0/60` | `30/30` |
+3. **Small models, small fixtures.** Models are 1.5B-14B open-weight models with 4-bit quantisation. Fixtures are a few files each with one or two regression tests.
+4. **No review.** Outputs were graded only by the fixture tests. Nobody has read them.
 
-## 3. Key Evaluation Engineering Finding & Limitations
-- **Why Harness Choice Dominates Scores:** Raw unified `-p1` diff prompting confounded formatting compliance with coding ability (`0.0%` across `240` outputs). Switching to full-file Python rewrites eliminated format errors (`0/90`) and recovered clear model ranking (`14B` `73.3%` > `7B` `50.0%` > `6.7B` `46.7%`).
-- **Scope Limitations:** Tested on single-file targets inside 30 multi-file repo fixtures with compact-to-mid open-weight `4-bit` models (`1.5B–14B`). Does **not** measure frontier cloud models, multi-file coordinated edits, or independent human blind reviews (`0/2` engineers collected yet).
+## What was recorded
+
+All counts below are copied from the committed files and are raw data only.
+
+**Arm A, unified diff, temperature 0.2, 2 samples.** Files: `results/genuine_eval_60_merged.json` (3 models, fixtures `reg_01`-`reg_10`, llama-cli on an 8 GB M1) and `results/kaggle_gpu_eval/kaggle_eval_merged.json` (3 models, 30 fixtures, Kaggle GPU).
+
+| Model | Quantisation | Outputs | Patch applied | Passed fixture tests |
+| :--- | :--- | ---: | ---: | ---: |
+| Qwen2.5-Coder-3B-Instruct | Q4_K_M | 20 | 5 | 0 |
+| Qwen2.5-Coder-1.5B-Instruct | Q4_K_M | 20 | 3 | 0 |
+| Llama-3.2-3B-Instruct | Q4_K_M | 20 | 0 | 0 |
+| Qwen2.5-Coder-7B-Instruct | NF4 | 60 | 2 | 0 |
+| Qwen2.5-Coder-14B-Instruct | NF4 | 60 | 2 | 0 |
+| DeepSeek-Coder-6.7B-Instruct | NF4 | 60 | 0 | 0 |
+
+Almost all outputs in this arm failed before any test ran (no diff extracted, or `git apply` failed), so this arm mostly measured whether the model emits a well-formed diff.
+
+**Arm B, full-file rewrite, temperature 0.0, 1 sample.** File: `results/kaggle_fullfile_eval/fullfile_eval_merged.json` (3 models, 30 fixtures, Kaggle GPU).
+
+| Model | Outputs | Passed fixture tests | Of those, on fixtures whose baseline carried a defect label |
+| :--- | ---: | ---: | ---: |
+| Qwen2.5-Coder-14B-Instruct | 30 | 22 | 16 |
+| Qwen2.5-Coder-7B-Instruct | 30 | 15 | 13 |
+| DeepSeek-Coder-6.7B-Instruct | 30 | 14 | 14 |
+| All three | 90 | 51 | 43 |
+
+Across the three models, 43 of the 51 passes are on the 20 fixtures whose baseline carried a defect label (43 of 60 outputs passed there), and 8 are on the 10 fixtures without a label (8 of 30 outputs). This split is why the pass counts are treated as contaminated.
+
+## What would be needed for a real measurement
+
+- Re-run on the current, label-free baselines.
+- Use the same temperature, the same number of samples and the same information in the prompt for every arm.
+- Report per-fixture outcomes with confidence intervals, and have a second person review a sample of passing and failing outputs.
+
+None of this has been done.

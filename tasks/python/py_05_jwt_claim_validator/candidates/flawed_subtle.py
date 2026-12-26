@@ -2,10 +2,6 @@ from __future__ import annotations
 
 
 def validate_jwt_policy(header: dict, claims: dict, policy: dict, now: int) -> tuple[bool, list[str]]:
-    # Subtle security bugs:
-    # 1. Checks `expected_aud in aud` without checking type -> substring bypass when aud is str ("api-admin" matches "api")!
-    # 2. Checks `alg == "none"` case-sensitively, allowing "None" if policy check order slips, and forgets `crit` header!
-    # 3. `isinstance(True, int)` is True in Python, accepting bool exp/nbf!
     errors = set()
     allowed = set(policy.get("allowed_algs", []))
     skew = policy.get("max_clock_skew_sec", 0)

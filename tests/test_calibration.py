@@ -1,4 +1,4 @@
-"""Unit tests for runner/calibration.py inter-rater agreement and bias detection."""
+"""Unit tests for the agreement statistics and position-swap check in runner/calibration.py."""
 
 from __future__ import annotations
 
@@ -139,8 +139,8 @@ def test_batch_audit_on_repo_dataset_and_markdown_render(tmp_path: Path):
     assert res.pass_rate_blindness.total_flawed_candidates >= 45
 
     md = calibration.render_markdown_report(res)
-    assert "Inter-Rater Agreement" in md
-    assert "Pass-Rate Blindness Analysis" in md
+    assert "not measurements of human reviewers" in md
+    assert "Share of tests passed by the deliberately flawed solutions" in md
 
     out_md = tmp_path / "cal.md"
     assert calibration.main(["--annotations", str(annotations), "--summary", str(summary), "--markdown-out", str(out_md)]) == 0

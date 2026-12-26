@@ -5,5 +5,6 @@
 1. **PKCE Method Downgrade:** Accepting `method="plain"` lets a man-in-the-middle intercepting the authorization request recover the raw verifier directly from `code_challenge`.
 2. **Authorization Code Replay:** Failing to burn `auth_code` after first successful redemption permits unbounded token re-issuance before `expires_at`.
 
-## Failing Benchmark Tests & Remediation
-Caught deterministically by `test_rejects_plain_downgrade_attack` and `test_single_use_prevents_authorization_code_replay`.
+## Failing Benchmark Tests
+- `test_rejects_plain_downgrade_attack`
+- `test_single_use_prevents_authorization_code_replay`

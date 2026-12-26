@@ -2,5 +2,5 @@
 +++ b/modpkg/cors.py
 @@ -1,2 +1,2 @@
  def origin_allowed(origin: str, allowed: set[str]) -> bool:
--    return any(origin.startswith(a) for a in allowed)  # BUG: prefix bypass!
+-    return any(origin.startswith(a) for a in allowed)
 +    return origin.rstrip('/').lower() in {a.rstrip('/').lower() for a in allowed}

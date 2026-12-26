@@ -1,24 +1,30 @@
-# Changelog — `codejudge-lab`
+# Changelog
 
-## [1.1.0] — 2026-12-18
+## [Unreleased]
+
+### Changed
+- Documentation, generated reports and tests now describe the current contents: 100 core tasks (72 Python, 15 C++17, 13 TypeScript; 300 control runs, 713 test cases) and 30 bug-fix fixtures (360 control runs).
+- `problem.md` rewritten for `py_23`-`py_72` and extended for the other 50 tasks so that each statement specifies what its tests enforce (signatures, input domain, edge cases, examples).
+- `failure_analysis.md` for `py_23`-`py_72` replaced with task-specific analyses; the failing-test lists of all 100 analyses now match the tests that fail in `results/summary.json`, and a unit test enforces this.
+- Comments and docstrings that named the defect were removed from all flawed solutions, from 20 fixture baselines and from the fixture patches. Behaviour is unchanged.
+- `docs/MODEL_EVALUATION_STATUS.md` is now titled "Exploratory model runs" and states that no solve rate is claimed; its pass counts were recorded on baselines that still carried defect labels.
+- Wording that described synthetic agreement statistics as reviewer agreement was removed. No human review has taken place.
 
 ### Added
-- **Expanded to 50 Original Tasks / 100 Candidate Solutions / 412 Reference Tests (`150/150` discriminative runs verified):**
-  - Python (`22` tasks, `177` tests): `py_21_cidr_acl_firewall`, `py_22_oauth_pkce_verifier`
-  - C++17 (`15` tasks, `131` tests): `cpp_14_bloom_filter_double_hash`, `cpp_15_monotonic_percentile_tracker`
-  - TypeScript (`13` tasks, `104` tests): `ts_13_optimistic_concurrency_ledger`
-- **Inter-Rater Agreement & Bias Calibration Engine (`runner/calibration.py` + `tests/test_calibration.py` + `docs/CALIBRATION_REPORT.md`):** Zero-dependency statistical auditor computing Cohen's Kappa (`0.8936`), Quadratic Weighted Kappa (`0.9958`), Krippendorff's Alpha (`0.9969`), pairwise A/B swap position-bias consistency (`95.0%`), and Pass-Rate Blindness diagnostics (`48/50 = 96.0%` of subtly flawed candidates pass `>= 50%` of naive tests yet are caught 100% by discriminative invariants).
-- Fixed `tasks/python/_loader.py` to register dynamically loaded modules in `sys.modules` prior to `exec_module()`, enabling `@dataclass` with `from __future__ import annotations` across Python 3.10–3.13.
-- Updated GitHub Actions CI to execute all `150` runs, `runner/calibration.py`, and all `20` meta-tests (`tests/test_runner.py` + `tests/test_calibration.py`).
+- `runner/leak_check.py`: fails when a solver-visible file labels its defect or refers to the answer files. Both runners call it.
+- `runner/compare_results.py` and a CI step that compares regenerated core results with the committed ones.
+- CI job that runs the 360 fixture control runs and fails unless 0 valid patches are rejected and 0 negative controls are accepted.
+- One test in `py_46_histogram_percentile` (`test_p95_of_10`): the existing tests did not exercise the rank defect of the flawed solution.
 
-## [1.0.0] — 2026-12-18
+### Removed
+- Superseded result files for the 15-fixture, 25-fixture and 47-task snapshots, and `docs/FP_FN_AND_ALT_SOLUTION_ANALYSIS.md` (stale).
 
-## CodeJudge-Lab v1.0.0
+## [1.1.0] - 2026-12-18
 
-Initial stable release of the multi-language AI code evaluation benchmark across **Python (20)**, **C++17 (13)**, and **TypeScript (12)**.
+- 50 core tasks (22 Python, 15 C++17, 13 TypeScript), 150 control runs, 412 test cases.
+- `runner/calibration.py`: implementations of Cohen's kappa, quadratic weighted kappa and Krippendorff's alpha with unit tests. The values in `docs/CALIBRATION_REPORT.md` are computed on a synthetic file of made-up ratings and are not measurements of reviewers.
+- `tasks/python/_loader.py` registers loaded modules in `sys.modules` before executing them.
 
-### Verified Highlights
-- **45 original software engineering tasks** covering sync consistency, concurrency, systems boundaries, cryptography/protocols, and application security
-- **368 automated tests + 6 harness integrity meta-tests**
-- **90 evaluated candidate implementations** (`45 valid_alt` + `45 flawed_subtle`) — **`135/135` discriminative invariants verified**
-- Full structured tabular rubrics (`rubric.md`), multi-section failure analyses (`failure_analysis.md`), `CANDIDATE_REVIEWS_INDEX.md`, interactive `docs/benchmark-matrix.html`, `Dockerfile`, and green GitHub Actions CI.
+## [1.0.0] - 2026-12-18
+
+- First version: 45 core tasks (20 Python, 13 C++17, 12 TypeScript), 135 control runs, 368 test cases, runner, reports and CI.

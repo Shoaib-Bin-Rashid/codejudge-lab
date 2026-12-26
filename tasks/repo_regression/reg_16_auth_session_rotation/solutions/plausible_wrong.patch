@@ -6,6 +6,6 @@
      if not user: raise ValueError('invalid')
 -    new_sid = sid + '_next'
 -    store[new_sid] = user
--    return new_sid  # BUG: fails to revoke old sid
+-    return new_sid
 +    store[sid + '_next'] = user
-+    return sid + '_next'  # STILL leaves old sid active
++    return sid + '_next'

@@ -27,7 +27,6 @@ inline std::vector<uint8_t> b64url_decode(const std::string& input) {
     std::vector<uint8_t> out;
     uint32_t acc = 0;
     int bits = 0;
-    // Subtle security bug: ignores non-zero trailing pad bits (RFC 4648 Section 3.5 malleability)!
     for (char ch : input) {
         auto pos = tbl.find(ch);
         if (pos == std::string::npos) throw std::invalid_argument("bad char");

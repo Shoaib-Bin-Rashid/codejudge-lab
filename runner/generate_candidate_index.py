@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Generate CANDIDATE_REVIEWS_INDEX.md documenting all 60 evaluated candidate implementations."""
+"""Generate CANDIDATE_REVIEWS_INDEX.md: test outcome and defect summary for every candidate solution.
+
+Test outcomes come from results/summary.json. The defect summaries in TAXONOMY are written by
+the task author; the per-task detail is in each task's failure_analysis.md.
+"""
 
 from __future__ import annotations
 
@@ -58,6 +62,56 @@ TAXONOMY = {
     "ts_12_event_bus_ordering": ("ERR-05", "Live-array splice skips next subscriber on self-unsubscribe; uncaught throw aborts remaining listeners"),
     "py_21_cidr_acl_firewall": ("ERR-03", "Insertion-order first-match lets broad /8 allow shadow /32 deny; skips IPv4-mapped IPv6 normalization"),
     "py_22_oauth_pkce_verifier": ("ERR-03", "Permits plain PKCE downgrade attack and fails to burn redeemed authorization codes against replay"),
+    "py_23_constant_time_hmac_verify": ("ERR-03", "Prefix match with startswith() accepts a one-character signature; not constant time"),
+    "py_24_rfc3339_utc_parser": ("ERR-06", "Timestamps without an offset are silently treated as UTC; lowercase z is rejected"),
+    "py_25_csv_formula_escape": ("ERR-03", "Misses formulas behind leading spaces and cells starting with tab or CR"),
+    "py_26_safe_path_join": ("ERR-03", "Normalizes the path but never checks it stays under base, so ../ escapes"),
+    "py_27_token_bucket_limiter": ("ERR-07", "Refill is not capped at capacity; backward clock and negative cost are accepted"),
+    "py_28_lru_cache_ttl": ("ERR-07", "get() does not refresh recency; entry is still live at the exact expiry instant"),
+    "py_29_semver_sort": ("ERR-06", "Ignores prerelease precedence and accepts leading zeros"),
+    "py_30_interval_merge": ("ERR-02", "Leaves touching intervals unmerged; keeps empty and accepts inverted intervals"),
+    "py_31_ipv4_private_filter": ("ERR-03", "String-prefix check misses 172.16.0.0/12 and 169.254.0.0/16 and accepts invalid IPs"),
+    "py_32_json_depth_guard": ("ERR-03", "max_depth is never enforced"),
+    "py_33_redact_bearer_tokens": ("ERR-03", "Replaces one literal token only; any other token or header casing leaks"),
+    "py_34_stable_dedupe_order": ("ERR-01", "Dict comprehension keeps the last duplicate instead of the first"),
+    "py_35_monotonic_seq_gap": ("ERR-02", "Reports only the first missing number of each gap and assumes sorted input"),
+    "py_36_bounded_retry_backoff": ("ERR-07", "Backoff is not capped at cap_ms; negative attempts are accepted"),
+    "py_37_sql_like_escape": ("ERR-03", "Does not escape the escape character itself, so wildcards can be re-enabled"),
+    "py_38_slugify_ascii": ("ERR-06", "Leaves punctuation, accents and repeated dashes in the slug"),
+    "py_39_fixed_point_cents": ("ERR-04", "Float multiplication truncates 19.99 to 1998 cents; sub-cent input is accepted"),
+    "py_40_topological_kahn": ("ERR-07", "Drops nodes in a cycle without an error; order is not lexicographic among ready nodes"),
+    "py_41_cidr_containment": ("ERR-03", "Compares text prefixes instead of network bits, so non-/24 masks match wrongly"),
+    "py_42_header_injection_guard": ("ERR-03", "Lets CR and NUL through and rewrites LF instead of rejecting the value"),
+    "py_43_pagination_cursor": ("ERR-02", ">= returns the cursor row twice; a next cursor is returned on the last page"),
+    "py_44_jwt_alg_none_guard": ("ERR-03", "Blocks only lowercase none and never checks the allowed algorithm list"),
+    "py_45_env_kv_parser": ("ERR-06", "Keeps quotes and padding; silently skips malformed lines"),
+    "py_46_histogram_percentile": ("ERR-04", "Uses a floored linear index instead of nearest rank; no input validation"),
+    "py_47_idempotency_key_store": ("ERR-01", "Returns the stored result when the same key arrives with a different payload"),
+    "py_48_safe_yaml_scalar": ("ERR-06", "Does not recognize null, ~ or mixed-case booleans"),
+    "py_49_bounded_queue": ("ERR-07", "When full, drops the newest item instead of evicting the oldest"),
+    "py_50_chunk_exact": ("ERR-02", "Drops the trailing partial chunk"),
+    "py_51_clamp_range": ("ERR-04", "Accepts NaN and inverted bounds"),
+    "py_52_norm_header_keys": ("ERR-06", "Header lookup is case-sensitive"),
+    "py_53_luhn_check": ("ERR-06", "Sums the digits without doubling every second one"),
+    "py_54_hex_color_norm": ("ERR-06", "Does not expand #abc shorthand or reject invalid colors"),
+    "py_55_safe_div_ratio": ("ERR-04", "Inf and NaN operands pass through instead of returning the default"),
+    "py_56_csv_row_dict": ("ERR-06", "zip() silently drops extra columns; duplicate headers overwrite each other"),
+    "py_57_word_freq_tiebreak": ("ERR-06", "Counts punctuation as part of words; ties are in input order, not alphabetical"),
+    "py_58_balanced_brackets": ("ERR-06", "Compares bracket counts only, so wrong nesting order passes"),
+    "py_59_mask_email": ("ERR-03", "Exposes a single-character local part; domain case and format are not handled"),
+    "py_60_flatten_dict": ("ERR-06", "Loses top-level scalars and flattens only two levels"),
+    "py_61_parse_range_header": ("ERR-06", "Fails on suffix ranges and does not check bounds"),
+    "py_62_sanitize_filename": ("ERR-03", "Leaves ../ and path separators in the name"),
+    "py_63_rle_codec": ("ERR-02", "Never emits the final run"),
+    "py_64_moving_avg": ("ERR-02", "Off-by-one omits the last window"),
+    "py_65_binary_search_left": ("ERR-02", "Returns any matching index, not the leftmost"),
+    "py_66_parse_bool_env": ("ERR-06", "bool('false') is True, so every non-empty string enables the flag"),
+    "py_67_canonical_query_str": ("ERR-03", "Parameters are neither sorted nor percent-encoded"),
+    "py_68_redact_ipv4": ("ERR-03", "Redacts one hardcoded address only"),
+    "py_69_validate_port": ("ERR-02", "Accepts 0, 99999 and the boolean True"),
+    "py_70_retry_jitter_bounds": ("ERR-02", "Accepts pct above 1 and a negative base, giving negative delays"),
+    "py_71_unique_sorted_tags": ("ERR-01", "No trimming or lowercasing, so equivalent tags are kept as separate entries"),
+    "py_72_diff_dict_keys": ("ERR-01", "Always reports no changed values"),
     "cpp_14_bloom_filter_double_hash": ("ERR-06", "Hashes NUL-terminated c_str() (truncating binary keys) and silently merges mismatched filter parameters"),
     "cpp_15_monotonic_percentile_tracker": ("ERR-04", "Raw uint64_t accumulator overflows on large ns values; floor index shifts nearest-rank percentiles"),
     "ts_13_optimistic_concurrency_ledger": ("ERR-05", "Hard-delete resets tombstone version to 0 (zombie resurrection); non-atomic batch leaves partial writes"),
@@ -72,16 +126,17 @@ def main() -> int:
 
     total_tasks = len(by_task)
     total_candidates = total_tasks * 2
+    alt_ok = sum(1 for v in by_task.values() if v["valid_alt"]["actual_pass"])
+    flawed_caught = sum(1 for v in by_task.values() if not v["flawed_subtle"]["actual_pass"])
     lines = [
-        f"# Candidate Solution Reviews Index ({total_candidates} Evaluated Candidates)",
+        f"# Candidate Solution Index ({total_candidates} candidates)",
         "",
-        f"Complete audit ledger of all **{total_candidates} candidate implementations** (`{total_tasks} valid_alt` + `{total_tasks} flawed_subtle`) evaluated across all {total_tasks} tasks in CodeJudge-Lab.",
+        f"Generated by `runner/generate_candidate_index.py` from `results/summary.json`. Lists the {total_candidates} author-written candidate solutions (`{total_tasks} valid_alt` + `{total_tasks} flawed_subtle`) of the {total_tasks} tasks with their test outcome. The defect summaries are written by the task author; no independent review has taken place.",
         "",
-        f"- **Total Candidate Solutions Reviewed:** `{total_candidates}`",
-        f"- **Valid Alternative Solutions Approved:** `{total_tasks}/{total_tasks}` (100% test pass rate — proving zero test overfitting)",
-        f"- **Subtle Flawed Solutions Rejected:** `{total_tasks}/{total_tasks}` (100% caught on targeted edge-case tests while passing baseline happy paths)",
+        f"- Valid alternatives passing every test of their task: `{alt_ok}/{total_tasks}`",
+        f"- Deliberately flawed solutions failing at least one test of their task: `{flawed_caught}/{total_tasks}`",
         "",
-        "| # | Task ID | Lang | Candidate Variant | Test Outcome | Verdict | Error Code | Root-Cause Review Summary |",
+        "| # | Task ID | Lang | Candidate | Test outcome | Expected | Defect class | Defect summary (author-written) |",
         "| :---: | :--- | :--- | :--- | :--- | :---: | :---: | :--- |",
     ]
 
@@ -96,7 +151,7 @@ def main() -> int:
         lines.append(
             f"| {idx} | `{tid}` | `{lang}` | `valid_alt` | "
             f"PASS ({alt['passed_tests']}/{alt['passed_tests'] + alt['failed_tests']}) | "
-            f"**APPROVE** | `—` | Distinct valid algorithm/structure passes all contract & edge-case checks |"
+            f"{'as expected' if alt['actual_pass'] else 'UNEXPECTED'} | `-` | Different implementation of the same contract |"
         )
 
         flw = vmap["flawed_subtle"]
@@ -104,11 +159,11 @@ def main() -> int:
         lines.append(
             f"| {idx} | `{tid}` | `{lang}` | `flawed_subtle` | "
             f"FAIL ({flw['passed_tests']}P / {flw['failed_tests']}F) | "
-            f"**REJECT** | `{err_code}` | {reason} |"
+            f"{'as expected' if not flw['actual_pass'] else 'UNEXPECTED'} | `{err_code}` | {reason} |"
         )
 
     OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"Wrote {OUT} with {idx} candidate reviews.")
+    print(f"Wrote {OUT} with {idx} candidates.")
     return 0
 
 

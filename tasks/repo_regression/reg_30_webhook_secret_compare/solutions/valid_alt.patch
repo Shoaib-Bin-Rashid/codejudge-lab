@@ -3,6 +3,6 @@
 @@ -1,2 +1,4 @@
 +import hmac
  def verify_token(given: str, expected: str) -> bool:
--    return given.startswith(expected[:4])  # BUG: prefix check!
+-    return given.startswith(expected[:4])
 +    if not expected or not given: return False
 +    return hmac.compare_digest(given.encode(), expected.encode())
